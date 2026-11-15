@@ -523,7 +523,7 @@ body.no-scroll {
     /* Softened brand gradient: deeper crimson -> muted red -> warm terracotta, plus a faint highlight */
     background:
       radial-gradient(ellipse 60% 70% at 88% 8%, rgba(255, 255, 255, .10), transparent 70%),
-      linear-gradient(146deg, rgba(177,13,40,1) 40%, rgba(255,28,64,1) 77%, rgba(245,129,32,1) 100%);
+      linear-gradient(146deg, rgba(177,13,40,1) 40%, rgba(255,28,64,1) 100%);
   }
 
   /* Stacked grid: every layer shares one cell, so the box height never changes */
