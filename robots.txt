@@ -1,4 +1,9 @@
+# robots.txt - www.histack.rs
+
 User-agent: *
 Allow: /
+
+# Template partials (not standalone pages)
+Disallow: /wp-includes/theme-parts/
 
 Sitemap: https://www.histack.rs/sitemap.xml

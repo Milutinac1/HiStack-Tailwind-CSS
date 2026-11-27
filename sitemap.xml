@@ -1,208 +1,403 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
-<!-- ===================== HOME ===================== -->
+  <!-- SR – Home and main pages -->
+  <url>
+    <loc>https://www.histack.rs/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/kontakt.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/kontakt.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/o-nama.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/o-nama.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/o-nama.html"/>
+  </url>
 
-<url>
-  <loc>https://www.histack.rs/</loc>
-  <lastmod>2026-04-13T15:03:23+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
+  <!-- SR – Digi svet -->
+  <url>
+    <loc>https://www.histack.rs/digi-svet/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/digi-svet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/digi-world/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/digi-svet/"/>
+  </url>
 
-<url>
-  <loc>https://www.histack.rs/en/</loc>
-  <lastmod>2026-04-13T15:03:23+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
+  <!-- SR – Projects -->
+  <url>
+    <loc>https://www.histack.rs/projekti/aca-japanac.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/aca-japanac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/aca-japanac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/aca-japanac.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/projekti/alm-pellets.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/alm-pellets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/alm-pellets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/alm-pellets.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/projekti/belgrade-beyond.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/belgrade-beyond.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/belgrade-beyond.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/belgrade-beyond.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/projekti/glas-kosova.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/glas-kosova.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/voice-of-kosovo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/glas-kosova.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/projekti/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/projekti/nirvana.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/nirvana.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/nirvana.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/nirvana.html"/>
+  </url>
 
-<!-- ===================== CORE PAGES ===================== -->
+  <!-- SR – Resources -->
+  <url>
+    <loc>https://www.histack.rs/resursi/eu-integracije.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/eu-integracije.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/eu-integration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/eu-integracije.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/expo-2027-belgrade.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/expo-2027-belgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/expo-2027-belgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/expo-2027-belgrade.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/fondacija.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/fondacija.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/foundation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/fondacija.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/karijera.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/karijera.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/careers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/karijera.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/kolacici.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/kolacici.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/kolacici.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/partnerstvo.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/partnerstvo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/partnership.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/partnerstvo.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/politika-privatnosti.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/politika-privatnosti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/politika-privatnosti.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/pravne-informacije.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/pravne-informacije.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/legal-information.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/pravne-informacije.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/proces-saradnje.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/proces-saradnje.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/collaboration-process.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/proces-saradnje.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/uslovi-koriscenja.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/uslovi-koriscenja.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/uslovi-koriscenja.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/resursi/vodic-za-koriscenje-platforme.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/vodic-za-koriscenje-platforme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/platform-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/vodic-za-koriscenje-platforme.html"/>
+  </url>
 
-<url>
-  <loc>https://www.histack.rs/nase-usluge</loc>
-  <priority>0.90</priority>
-</url>
+  <!-- SR – Services -->
+  <url>
+    <loc>https://www.histack.rs/usluge/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/usluge/razvoj-digitalnih-proizvoda.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/razvoj-digitalnih-proizvoda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/digital-product-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/razvoj-digitalnih-proizvoda.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/usluge/razvoj-mobilnih-aplikacija.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/razvoj-mobilnih-aplikacija.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/mobile-app-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/razvoj-mobilnih-aplikacija.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/usluge/resenja-za-e-trgovinu.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/resenja-za-e-trgovinu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/ecommerce-solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/resenja-za-e-trgovinu.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/usluge/web-razvoj.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/web-razvoj.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/web-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/web-razvoj.html"/>
+  </url>
 
-<url>
-  <loc>https://www.histack.rs/o-nama</loc>
-  <priority>0.90</priority>
-</url>
+  <!-- EN – Home and main pages -->
+  <url>
+    <loc>https://www.histack.rs/en/about.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/o-nama.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/o-nama.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/contact.html</loc>
+    <lastmod>2026-11-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/kontakt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/kontakt.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/"/>
+  </url>
 
-<url>
-  <loc>https://www.histack.rs/nasi-projekti</loc>
-  <priority>0.90</priority>
-</url>
+  <!-- EN – Digi World -->
+  <url>
+    <loc>https://www.histack.rs/en/digi-world/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/digi-svet/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/digi-world/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/digi-svet/"/>
+  </url>
 
-<url>
-  <loc>https://www.histack.rs/cene-i-paketi</loc>
-  <priority>0.85</priority>
-</url>
+  <!-- EN – Projects -->
+  <url>
+    <loc>https://www.histack.rs/en/projects/aca-japanac.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/aca-japanac.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/aca-japanac.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/aca-japanac.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/projects/alm-pellets.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/alm-pellets.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/alm-pellets.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/alm-pellets.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/projects/belgrade-beyond.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/belgrade-beyond.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/belgrade-beyond.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/belgrade-beyond.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/projects/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/projects/nirvana.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/nirvana.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/nirvana.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/nirvana.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/projects/voice-of-kosovo.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/projekti/glas-kosova.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/projects/voice-of-kosovo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/projekti/glas-kosova.html"/>
+  </url>
 
-<!-- CONTACT (bitan ali ne core SEO) -->
-<url>
-  <loc>https://www.histack.rs/kontakt</loc>
-  <priority>0.80</priority>
-</url>
+  <!-- EN – Resources -->
+  <url>
+    <loc>https://www.histack.rs/en/resources/careers.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/karijera.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/careers.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/karijera.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/collaboration-process.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/proces-saradnje.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/collaboration-process.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/proces-saradnje.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/cookie-policy.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/kolacici.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/cookie-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/kolacici.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/eu-integration.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/eu-integracije.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/eu-integration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/eu-integracije.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/expo-2027-belgrade.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/expo-2027-belgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/expo-2027-belgrade.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/expo-2027-belgrade.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/foundation.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/fondacija.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/foundation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/fondacija.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/legal-information.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/pravne-informacije.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/legal-information.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/pravne-informacije.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/partnership.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/partnerstvo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/partnership.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/partnerstvo.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/platform-guide.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/vodic-za-koriscenje-platforme.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/platform-guide.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/vodic-za-koriscenje-platforme.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/privacy-policy.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/politika-privatnosti.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/privacy-policy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/politika-privatnosti.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/resources/terms-of-use.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/resursi/uslovi-koriscenja.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/resources/terms-of-use.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/resursi/uslovi-koriscenja.html"/>
+  </url>
 
-<!-- ===================== SERVICES (INDIVIDUAL) ===================== -->
-
-<url>
-  <loc>https://www.histack.rs/web-dizajn-razvoj</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/wordpress-razvoj</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/e-commerce-resenja</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/seo-digitalni-marketing</loc>
-  <priority>0.70</priority>
-</url>
-
-<!-- ===================== PROJECTS (INDIVIDUAL) ===================== -->
-
-<url>
-  <loc>https://www.histack.rs/glas-kosova</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/aca-japanac</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/alm-pellets</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/nirvana</loc>
-  <priority>0.70</priority>
-</url>
-
-<!-- ===================== SUPPORT / BLOG ===================== -->
-
-<url>
-  <loc>https://www.histack.rs/pomoc</loc>
-  <priority>0.30</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/blog</loc>
-  <priority>0.30</priority>
-</url>
-
-<!-- ===================== SPECIAL PAGES ===================== -->
-
-<url>
-  <loc>https://www.histack.rs/histack-fondacija</loc>
-  <priority>0.80</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/expo-2027-belgrade</loc>
-  <priority>0.85</priority>
-</url>
-
-<!-- ===================== EN VERSION ===================== -->
-
-<url>
-  <loc>https://www.histack.rs/en/our-services</loc>
-  <priority>0.90</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/about-us</loc>
-  <priority>0.90</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/our-projects</loc>
-  <priority>0.90</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/pricing-and-packages</loc>
-  <priority>0.85</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/contact</loc>
-  <priority>0.80</priority>
-</url>
-
-<!-- EN SERVICES -->
-<url>
-  <loc>https://www.histack.rs/en/web-design-development</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/wordpress-development</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/ecommerce-solutions</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/seo-digital-marketing</loc>
-  <priority>0.70</priority>
-</url>
-
-<!-- EN PROJECTS -->
-<url>
-  <loc>https://www.histack.rs/en/voice-of-kosovo</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/jpn-motorworks</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/alm-pellets</loc>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/nirvana</loc>
-  <priority>0.70</priority>
-</url>
-
-<!-- SUPPORT EN -->
-<url>
-  <loc>https://www.histack.rs/en/support</loc>
-  <priority>0.30</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/blog</loc>
-  <priority>0.30</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/histack-foundation</loc>
-  <priority>0.80</priority>
-</url>
-
-<url>
-  <loc>https://www.histack.rs/en/expo-2027-belgrade</loc>
-  <priority>0.85</priority>
-</url>
+  <!-- EN – Services -->
+  <url>
+    <loc>https://www.histack.rs/en/services/digital-product-development.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/razvoj-digitalnih-proizvoda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/digital-product-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/razvoj-digitalnih-proizvoda.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/services/ecommerce-solutions.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/resenja-za-e-trgovinu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/ecommerce-solutions.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/resenja-za-e-trgovinu.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/services/</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/services/mobile-app-development.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/razvoj-mobilnih-aplikacija.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/mobile-app-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/razvoj-mobilnih-aplikacija.html"/>
+  </url>
+  <url>
+    <loc>https://www.histack.rs/en/services/web-development.html</loc>
+    <lastmod>2026-11-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="sr" href="https://www.histack.rs/usluge/web-razvoj.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.histack.rs/en/services/web-development.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.histack.rs/usluge/web-razvoj.html"/>
+  </url>
 
 </urlset>

@@ -6,865 +6,1084 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="robots" content="index, follow">
 
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Contact us for professional services in web development, WordPress development, SEO optimization, and digital marketing. We’re here for you.">
-  <meta name="keywords" content="contact, HiStack, web development, WordPress development, SEO optimization, digital marketing, contact information">
+  <meta name="description" content="Contact HiStack about building a website, digital product, mobile app or online store. Send an inquiry or book a consultation.">
   <meta name="author" content="HiStack">
 
   <!-- Hreflang -->
-  <link rel="alternate" hreflang="sr" href="https://www.histack.rs/kontakt">
-  <link rel="alternate" hreflang="en" href="https://www.histack.rs/en/contact">
-  <link rel="alternate" hreflang="x-default" href="https://www.histack.rs/">
+  <link rel="alternate" hreflang="sr" href="https://www.histack.rs/kontakt.html">
+  <link rel="alternate" hreflang="en" href="https://www.histack.rs/en/contact.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.histack.rs/kontakt.html">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Contact - HiStack">
-  <meta property="og:description" content="Contact us for professional services in web development, WordPress development, SEO optimization, and digital marketing. We’re here for you.">
-  <meta property="og:url" content="https://www.histack.rs/en/contact">
+  <meta property="og:title" content="Contact – HiStack">
+  <meta property="og:description" content="Send an inquiry or book a consultation. We reply within 12 hours.">
+  <meta property="og:url" content="https://www.histack.rs/en/contact.html">
   <meta property="og:image" content="https://www.histack.rs/wp-content/uploads/2025/01/histack-open-graph-highlight-en.webp">
+  <meta property="og:image:alt" content="HiStack – custom digital solutions">
   <meta property="og:site_name" content="HiStack">
   <meta property="og:locale" content="en_US">
-  <meta property="og:country-name" content="Serbia">
+  <meta property="og:locale:alternate" content="sr_RS">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Contact - HiStack">
-  <meta name="twitter:description" content="Contact us for professional services in web development, WordPress development, SEO optimization, and digital marketing. We’re here for you.">
+  <meta name="twitter:title" content="Contact – HiStack">
+  <meta name="twitter:description" content="Send an inquiry or book a consultation. We reply within 12 hours.">
   <meta name="twitter:image" content="https://www.histack.rs/wp-content/uploads/2025/01/histack-open-graph-highlight-en.webp">
   <meta name="twitter:site" content="@HiStackRS">
 
-  <!-- Contact Information (Schema.org) -->
+  <!-- Organization, page and breadcrumbs (Schema.org) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "HiStack",
-    "url": "https://www.histack.rs/",
-    "logo": "https://www.histack.rs/wp-content/uploads/2025/01/histack-red-logo-v2.png",
-    "description": "HiStack is your trusted digital agency for web and WordPress development, e-commerce solutions, digital marketing, and SEO services.",
-    "sameAs": [
-      "https://www.instagram.com/histack.rs/",
-      "https://www.facebook.com/people/HiStack-Development/pfbid02m2bfaPQEZFR4rDbjxqGkSgd21cwaEBZk6oy1v8HE4SnzW11aJJ6PZ6kLRB7uT4gKl/",
-      "https://www.linkedin.com/in/histack-development/"
-    ],
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "email": "contact@histack.rs",
-      "contactType": "customer service"
-    }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.histack.rs/#organization",
+        "name": "HiStack",
+        "url": "https://www.histack.rs/en/",
+        "logo": "https://www.histack.rs/wp-content/uploads/2025/01/histack-red-logo-v2.png",
+        "description": "A digital partner for web development, digital product development, mobile apps and e-commerce solutions.",
+        "sameAs": [
+          "https://www.instagram.com/histack.rs/",
+          "https://www.linkedin.com/in/histack-development/"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "contact@histack.rs",
+          "contactType": "customer service",
+          "availableLanguage": [
+            "sr",
+            "en"
+          ]
+        }
+      },
+      {
+        "@type": "ContactPage",
+        "@id": "https://www.histack.rs/en/contact.html#webpage",
+        "url": "https://www.histack.rs/en/contact.html",
+        "name": "Contact – HiStack",
+        "description": "Contact HiStack about building a website, digital product, mobile app or online store. Send an inquiry or book a consultation.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@id": "https://www.histack.rs/#website"
+        },
+        "about": {
+          "@id": "https://www.histack.rs/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://www.histack.rs/en/contact.html#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.histack.rs/en/contact.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.histack.rs/en/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://www.histack.rs/en/contact.html"
+          }
+        ]
+      }
+    ]
   }
   </script>
 
   <!-- Favicon -->
-  <link rel="icon" href="../wp-content/uploads/2025/01/favicon-red.png" type="image/x-icon">
+  <link rel="icon" href="/wp-content/uploads/2025/01/favicon-red.png" type="image/png">
   <link rel="manifest" href="/site.webmanifest">
 
   <!-- Performance -->
-  <link rel="preconnect" href="https://cdn.jsdelivr.net">
-  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
-  <link rel="canonical" href="https://www.histack.rs/en/contact">
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="canonical" href="https://www.histack.rs/en/contact.html">
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
 
   <!-- Custom CSS -->
-  <link rel="stylesheet" href="../wp-content/themes/HiStack/style.css">
-  <link rel="stylesheet" href="../wp-content/themes/HiStack/assets/css/font-awesome-pro.css">
+  <link rel="stylesheet" href="/wp-content/themes/HiStack/style.css">
+  <link rel="stylesheet" href="/wp-content/themes/HiStack/assets/css/font-awesome-pro.css">
 
   <!-- External Plugins -->
-  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
   <!-- Title -->
-  <title>Contact - HiStack</title>
+  <title>Contact – HiStack</title>
 </head>
 
-<body class="bg-[#fef7f8] wp-singular page-template-elegant-red page page-id-216 wp-custom-logo wp-theme-histack">
-    
-    <!-- Section generated by: 'load-header-primary.php' -->
-    <!-- Header Primary section start -->
-    <header class="sticky top-0 bg-white bg-opacity-70 transition-all duration-300 backdrop-blur-xl shadow-[0_6px_17px_rgba(0,0,0,0.04)] text-[#333333] z-50">
-        <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
-        <div class="xl:container flex justify-between items-center mx-auto py-3 md:py-4 px-5">
-            <div class="flex items-center gap-9 2xl:gap-11">
-                <div class="flex flex-row items-center gap-3 xl:gap-0">
-                    <a href="javascript:void(0)" id="mobileMenu-iconOpen">
-                        <img src="../wp-content/uploads/2025/01/menu-icon.png" alt="Menu Icon" class="block xl:hidden h-5 w-auto object-contain opacity-50">
-                    </a>
-                    <a href="/en/index.html">
-                        <img src="../wp-content/uploads/2025/01/histack-red-logo-v2.png" alt="HiStack Logo" class="h-10 md:h-12 2xl:h-14 w-auto object-contain">
-                    </a>
-                </div>
-                <div>
-                    <ul class="hidden xl:flex gap-8 2xl:gap-11 font-semibold">
-                        <li><a href="/en/index.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100">Home</a></li>
-                        <li class="hoverElement relative group icon-rotate-header-primary">
-                          <a href="/en/our-services.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100">Our services <i class="far fa-chevron-down ml-1 i-rotate-custom"></i></a>
-                          <div class="hoverContent fixed t-0 left-1/2 transform -translate-x-1/2 w-full max-w-screen-xl opacity-0 visibility-hidden pointer-events-none group-hover:opacity-100 group-hover:visibility-visible group-hover:pointer-events-auto transition-all duration-300 z-50">
-                            <div class="mt-12 bg-white shadow-2xl rounded-2xl p-5">
-                              <div class="flex py-6 px-6">
-                                <div class="flex-1 flex-col">
-                                  <span class="text-red-500 text-[24px] ms-4">Services</span>
-                                  <ul class="text-gray-500 mt-4">
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl w-4/5">
-                                      <a href="/en/web-design-development.html" class="flex gap-4 items-center">
-                                        <img src="../wp-content/uploads/2025/01/laptop-web-dev.png" alt="" class="h-14">
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Web design and development</span>
-                                          <p class="text-sm">We create visually appealing and highly functional<br>websites using the latest technologies.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl w-4/5">
-                                      <a href="/en/wordpress-development.html" class="flex gap-4 items-center">
-                                        <img src="../wp-content/uploads/2025/01/laptop-wp.png" alt="" class="h-14">
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Wordpress website</span>
-                                          <p class="text-sm">Powerful, flexible solutions that enable<br>easy content management.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl w-4/5">
-                                      <a href="/en/ecommerce-solutions.html" class="flex gap-4 items-center">
-                                        <img src="../wp-content/uploads/2025/01/laptop-e-comm.png" alt="" class="h-14">
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">E-commerce: Online store</span>
-                                          <p class="text-sm">Reliable and secure e-commerce solutions<br>that boost conversions and profitability.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl w-4/5">
-                                      <a href="/en/seo-digital-marketing.html" class="flex gap-4 items-center">
-                                        <img src="../wp-content/uploads/2025/01/laptop-smm.png" alt="" class="h-14">
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">SEO and digital marketing</span>
-                                          <p class="text-sm">Increase visibility, engagement, and sales<br>through optimization and social media.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                  </ul>
-                                  <a href="/en/our-services.html" class="ms-4 inline-flex w-[77%] gap-2 items-center bg-transparent border-2 border-red-500 text-[#333333] text-base py-4 px-8 rounded-full font-semibold hover:bg-red-100 transition duration-300 mt-10">
-                                    <img src="../wp-content/uploads/2025/01/favicon-red.png" alt class="w-5">
-                                    Browse all our services <i class="far fa-long-arrow-right ms-auto"></i>
-                                  </a>
+<body class="bg-[#fef7f8] wp-singular page-template-elegant-red page page-id-116 wp-custom-logo wp-theme-histack">
+
+    <!-- Section generated by: 'load-header-secondary.php' -->
+    <!-- Header secondary section start -->
+    <header class="sticky w-full top-0 bg-white bg-opacity-70 transition-all duration-300 backdrop-blur-xl shadow-[0_6px_17px_rgba(0,0,0,0.04)] text-[#333333] z-50">
+      <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
+      <div class="container flex justify-between items-center mx-auto py-3 md:py-4 px-5">
+        <div class="flex items-center gap-9 2xl:gap-11">
+          <div class="flex flex-row items-center gap-1 xl:gap-0">
+            <button type="button" id="mobileMenu-iconOpen" aria-label="Open menu" class="xl:hidden -ml-2 p-2">
+              <img src="/wp-content/uploads/2025/01/menu-icon.png" alt="" class="block h-5 w-auto object-contain opacity-50">
+            </button>
+            <a href="/en/">
+              <img src="/wp-content/uploads/2025/01/histack-red-logo-v2.png" alt="HiStack" class="h-10 md:h-12 2xl:h-[3.3rem] w-auto object-contain">
+            </a>
+          </div>
+          <div>
+            <ul class="hidden xl:flex gap-8 xl:gap-10 2xl:gap-11 font-semibold">
+              <li><a href="/en/" class="text-[17px] hover:text-[#d81535] transition duration-100">Home</a></li>
+              <li class="hoverElement relative group icon-rotate-header-primary">
+                <a href="/en/services/" class="text-[17px] hover:text-[#d81535] transition duration-100">Services <i class="far fa-chevron-down ml-1 i-rotate-custom"></i></a>
+                <div class="hoverContent fixed t-0 left-1/2 transform -translate-x-1/2 w-full max-w-[1200px] opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-has-[:focus-visible]:opacity-100 group-has-[:focus-visible]:pointer-events-auto transition-opacity duration-300 z-50">
+                  <div class="mt-12 bg-white shadow-2xl rounded-2xl p-7">
+                    <div class="grid grid-cols-[minmax(0,9fr)_minmax(0,10fr)] gap-14">
+                      <div class="flex flex-col">
+                        <p class="ps-3 mb-2 text-[20px] leading-[30px] font-semibold text-secondary-red">Our services</p>
+                        <ul class="space-y-2">
+                        <li>
+                          <a href="/en/services/web-development.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                            <img src="/wp-content/uploads/2026/10/laptop-web-dev.png" alt="" width="500" height="289" class="shrink-0 h-[52px] w-auto">
+                            <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Web development</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2 [text-wrap:balance]">We design and build websites, web applications, portals and complex web platforms, from the first concept to launch.</span></span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="/en/services/digital-product-development.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                            <img src="/wp-content/uploads/2026/10/digital-product-dev-icon.png" alt="" width="500" height="289" class="shrink-0 h-[52px] w-auto">
+                            <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Digital product development</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2 [text-wrap:balance]">We build SaaS platforms, custom digital products and MVP solutions that are ready for the market and further development.</span></span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="/en/services/mobile-app-development.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                            <img src="/wp-content/uploads/2026/10/mobile-app-dev-icon.png" alt="" width="500" height="289" class="shrink-0 h-[52px] w-auto">
+                            <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Mobile app development</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2 [text-wrap:balance]">We build iOS, Android and cross-platform apps tailored to your users and your business, from design to app store release.</span></span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="/en/services/ecommerce-solutions.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                            <img src="/wp-content/uploads/2026/10/laptop-e-comm.png" alt="" width="500" height="289" class="shrink-0 h-[52px] w-auto">
+                            <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">E-commerce solutions</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2 [text-wrap:balance]">We build online stores and integrated e-commerce solutions for managing sales, inventory, payments and customers.</span></span>
+                          </a>
+                        </li>
+                        </ul>
+                        <div class="mt-4 mx-3 pt-4 border-t border-gray-200 flex items-center justify-between">
+                          <a href="/en/services/" class="group/cta inline-flex items-center gap-2 text-[15px] font-semibold text-[#D81535] transition-[gap] duration-200 hover:gap-3 focus-visible:outline-none focus-visible:underline underline-offset-4">All services <i class="far fa-long-arrow-right" aria-hidden="true"></i></a>
+                          <a href="https://app.histack.rs/en/" target="_blank" rel="noopener noreferrer" class="group/cta inline-flex items-center gap-2 text-[15px] font-semibold text-[#D81535] transition-[gap] duration-200 hover:gap-3 focus-visible:outline-none focus-visible:underline underline-offset-4">Report an issue <i class="far fa-long-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                      </div>
+                      <div class="flex flex-col">
+                        <p class="ps-3 mb-5 text-[20px] leading-[30px] font-semibold text-secondary-red">HiStack portal</p>
+                        <p class="ps-3 pe-3 mb-5 text-[13px] leading-[18px] font-normal text-gray-500">Sign in to the portal with the unique ID you received when your project was completed.<br>Track the status of your reports and explore everything our portal offers.</p>
+                        <div data-portal-demo data-fit="contain" data-id="acme-048213-25" data-password="••••••••••" data-email="ana@company.com" data-offset-y="-22" data-code="482913" role="img" aria-label="Animated preview of signing in to the HiStack portal with an ID and password and with a code sent by email" class="pd pd--menu flex-1 min-h-[300px] mx-3 rounded-xl ring-1 ring-black/5 pd--en">
+                          <div class="pd-fit" aria-hidden="true">
+                            <div class="pd-cam">
+                              <div class="pd-band"></div>
+                              <div class="pd-card">
+                                <div class="pd-head">
+                                  <img src="/wp-content/uploads/2025/01/histack-red-logo-v2.png" alt="" class="pd-logo">
+                                  <span class="pd-lang"><img src="/wp-content/uploads/2025/05/EN-United-Kingdom-Flag-icon.png" alt="" class="pd-flag">EN<svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 3.5 5 6.5 8 3.5" stroke="#333" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
                                 </div>
-                                <div class="flex-1 flex-col">
-                                  <span class="text-red-500 text-[24px] ms-4">Contact center</span>
-                                  <ul class="text-gray-500 mt-4">
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/contact.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-user-headset text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Got a project in mind?</span>
-                                          <p class="text-sm">
-                                            Contact us to discuss your project details, explore options, and get
-                                             the best pricing for you. We’ll get back to you within 12 hours.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="https://app.histack.rs/en/" target="_blank" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-exclamation-triangle text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Report a problem</span>
-                                          <p class="text-sm">Report an issue with our services using your unique ID.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li>
-                                  </ul>
-                                  <div class="flex pl-4 pt-4">
-                                    <a href="/en/platform-user-guide.html">
-                                      <img src="../wp-content/uploads/2025/05/platform-user-guide-thumbnail-1.webp" loading="lazy" alt class="rounded-2xl shadow-xl hover:ring-2 hover:ring-red-600 transition-all duration-300">
-                                    </a>
-                                  </div>
+                                <div class="pd-title">Sign in to the portal</div>
+                                <p class="pd-intro">Access to the HiStack portal is restricted to authorized users. Choose one of the following sign-in methods:</p>
+                                <ul class="pd-list">
+                                  <li>with the ID and password assigned to you by HiStack;</li>
+                                  <li>with a one-time code sent to the email address linked to your account.</li>
+                                </ul>
+                                <div class="pd-tab pd-tab-1 is-active"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D81535" stroke-width="1.5"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="10" r="3.2"/><path d="M6.2 18.6c1.3-2.3 3.4-3.6 5.8-3.6s4.5 1.3 5.8 3.6"/></svg><span>ID and password</span></div>
+                                <div class="pd-tab pd-tab-2"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D81535" stroke-width="1.5"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></svg><span>Code by email</span></div>
+                                <!-- ID and password -->
+                                <div class="pd-form pd-form-1 is-active">
+                                  <span class="pd-label pd-l1">ID <b>*</b></span>
+                                  <div class="pd-input pd-i1" data-field="id"><span class="pd-ph">Enter your ID (xxxx-012345-yy)</span><span class="pd-value"></span></div>
+                                  <span class="pd-label pd-l2">Password <b>*</b></span>
+                                  <span class="pd-link">Forgot password?</span>
+                                  <div class="pd-input pd-i2" data-field="password"><span class="pd-ph">Enter your password</span><span class="pd-value pd-dots"></span><svg class="pd-eye" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#D81535" stroke-width="1.6" stroke-linecap="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 8.5 4.5 9.5 7a13 13 0 0 1-2.6 3.7M6.2 6.6C4.2 8 2.9 10 2.5 12c1 2.5 4.5 7 9.5 7 1.7 0 3.2-.5 4.5-1.2"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></div>
+                                  <span class="pd-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 7"/></svg></span><span class="pd-remember">Remember me</span>
+                                  <div class="pd-btn" data-btn="login"><span class="pd-btn-label">Sign in</span><span class="pd-spin"></span><span class="pd-ok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 7"/></svg>Signed in</span></div>
+                                </div>
+                                <!-- One-time code by e-mail -->
+                                <div class="pd-form pd-form-2">
+                                  <span class="pd-label pd-l1">Email <b>*</b></span>
+                                  <div class="pd-input pd-i3" data-field="email"><span class="pd-ph">Enter your email address</span><span class="pd-value"></span></div>
+                                  <div class="pd-send" data-btn="send"><span class="pd-send-label">Send code</span><span class="pd-send-ok">Code sent</span></div>
+                                  <span class="pd-label pd-l2">One-time code <b>*</b></span>
+                                  <div class="pd-codes"><span class="pd-code"></span><span class="pd-code"></span><span class="pd-code"></span><span class="pd-code"></span><span class="pd-code"></span><span class="pd-code"></span></div>
+                                  <span class="pd-check"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 7"/></svg></span><span class="pd-remember">Remember me</span>
+                                  <div class="pd-btn" data-btn="login"><span class="pd-btn-label">Sign in</span><span class="pd-spin"></span><span class="pd-ok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17.5 19 7"/></svg>Signed in</span></div>
+                                </div>
+                                <div class="pd-foot">
+                                  <p class="pd-foot-1">Don't have access credentials? <span>Contact us</span></p>
+                                  <p class="pd-foot-2"><svg width="21" height="14" viewBox="0 0 21 14"><rect width="21" height="14" fill="#003399"/><g fill="#FFCC00"><circle cx="10.5" cy="3" r=".9"/><circle cx="13.5" cy="4" r=".9"/><circle cx="14.5" cy="7" r=".9"/><circle cx="13.5" cy="10" r=".9"/><circle cx="10.5" cy="11" r=".9"/><circle cx="7.5" cy="10" r=".9"/><circle cx="6.5" cy="7" r=".9"/><circle cx="7.5" cy="4" r=".9"/></g></svg>Your data is protected in accordance with the GDPR.</p>
                                 </div>
                               </div>
-                            </div>
-                          </div>
-                        </li>
-                        <li><a href="/en/pricing-and-packages.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100">Pricing</a></li>
-                        <li><a href="/en/about-us.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100">About</a></li>
-                        <li><a href="/en/our-projects.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100">Our projects</a></li>
-                        <li class="hoverElement relative group icon-rotate-header-primary">
-                          <a href="/en/support.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100">Support <i class="far fa-chevron-down ml-1 i-rotate-custom"></i></a>
-                          <div class="hoverContent fixed t-0 left-1/2 transform -translate-x-1/2 w-full max-w-screen-xl opacity-0 visibility-hidden pointer-events-none group-hover:opacity-100 group-hover:visibility-visible group-hover:pointer-events-auto transition-all duration-300 z-50">
-                            <div class="mt-12 bg-white shadow-2xl rounded-2xl p-5">
-                              <div class="flex py-6 px-6 gap-8">
-                                <div class="flex-1 flex-col">
-                                  <span class="text-red-500 text-[24px] ms-4">Policies</span>
-                                  <ul class="text-gray-500 mt-4">
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/terms-of-use.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-file-alt text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Terms of use</span>
-                                          <p class="text-sm">Terms and conditions for using our services and platform.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/privacy-policy.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-fingerprint text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Privacy policy</span>
-                                          <p class="text-sm">Information on how we collect and process your personal data.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/cookies.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-cookie-bite text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Cookies</span>
-                                          <p class="text-sm">Information we collect within each category.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/legal-information.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                        <i class="fal fa-file-contract text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Legal information</span>
-                                          <p class="text-sm">Rules, obligations, and legal rights of users and service providers.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                  </ul>
-                                  <a href="/en/support.html" class="ms-4 inline-flex w-[95%] gap-2 items-center bg-transparent border-2 border-red-500 text-[#333333] text-base py-4 px-8 rounded-full font-semibold hover:bg-red-100 transition duration-300 mt-6">
-                                    <img src="../wp-content/uploads/2025/01/favicon-red.png" alt="" class="w-5">
-                                    Support Center <i class="far fa-long-arrow-right ms-auto"></i>
-                                  </a>
-                                </div>
-                                <div class="flex-1 flex-col">
-                                  <span class="text-red-500 text-[24px] ms-4">Why us?</span>
-                                  <ul class="text-gray-500 mt-4">
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/our-services.html#benefits" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-brain text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Our benefits</span>
-                                          <p class="text-sm">Discover the key reasons why we’re the right choice for your needs.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/our-projects.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-briefcase text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Our projects</span>
-                                          <p class="text-sm">Browse our past projects and get insight into the quality of our work.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/support.html#faq" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-question text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">FAQ</span>
-                                          <p class="text-sm">Find answers to the most frequently asked questions about our services.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/support.html#documentation" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                        <i class="fal fa-book text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Documentation</span>
-                                          <p class="text-sm">Access helpful resources and tools created for our clients.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/histack-foundation.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                        <i class="fal fa-hands-heart text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">HiStack Foundation</span>
-                                          <p class="text-sm">Learn how the HiStack Foundation supports impactful projects for free.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                  </ul>
-                                </div>
-                                <div class="flex-1 flex-col">
-                                  <span class="text-red-500 text-[24px] ms-4">Guides</span>
-                                  <ul class="text-gray-500 mt-4">
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/platform-user-guide.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-phone-laptop text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">HiStack platform</span>
-                                          <p class="text-sm">A brief guide on how to manage all HiStack platform features.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/marketing-guide.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-heart text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Marketing</span>
-                                          <p class="text-sm">How to define a marketing strategy for your project.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/design-guide.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-paint-brush text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Design</span>
-                                          <p class="text-sm">How to choose the right design for your brand.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/collaboration-guide.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-handshake-alt text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Collaboration</span>
-                                          <p class="text-sm">A guide on how to collaborate with our team and make the most of our services.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                    <li class="hover:bg-red-50 transition-all duration-100 p-4 rounded-xl">
-                                      <a href="/en/preparing-materials.html" class="flex gap-4 items-center">
-                                        <span class="shadow-[0_1px_10px_rgba(0,_0,_0,_0.1)] bg-white flex items-center justify-center w-16 h-16 rounded-full">
-                                          <i class="fal fa-folder-open text-red-500 text-[30px]"></i>
-                                        </span>
-                                        <div class="flex-1">
-                                          <span class="text-lg text-[#333333]">Preparing materials</span>
-                                          <p class="text-sm">Tips on how to prepare the materials needed to efficiently start your project.</p>
-                                        </div>
-                                      </a>
-                                    </li>
-                                  </ul>
-                                </div>
+                              <div class="pd-sitefoot">
+                                <p class="pd-sf-links"><span>Home</span><span>Portal guide</span><span>Contact</span><span>Privacy policy</span></p>
+                                <p class="pd-sf-copy"><span>© 2026 HiStack. All rights reserved.</span><span>Chief Executive Officer – Marko Lazić.</span></p>
                               </div>
+                              <svg class="pd-cursor" width="22" height="30" viewBox="0 0 22 30"><path d="M2 2v22l6-5.5 4 9 4-1.8-4-8.7h8z" fill="#111" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>
                             </div>
                           </div>
-                        </li>
-                        <li><a href="/en/blog.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100">Blog</a></li>
-                        <li><a href="/en/contact.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-            <div class="flex items-center gap-3 sm:gap-5 xl:gap-3 2xl:gap-5">
-                <a href="javascript:void(0)" class="border-r-[1px] border-[#333333] border-opacity-20 pr-3 sm:pr-5 xl:pr-3 2xl:pr-5" id="searchPopup-btnOpen">
-                    <svg width="20" height="20" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M8.6 16.2C12.7974 16.2 16.2 12.7974 16.2 8.6C16.2 4.40264 12.7974 1 8.6 1C4.40264 1 1 4.40264 1 8.6C1 12.7974 4.40264 16.2 8.6 16.2Z" stroke="#ed1a3b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                        <path d="M16.9999 17L15.3999 15.4" stroke="#ed1a3b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                    </svg>
-                </a>
-                <a href="https://app.histack.rs/en/" target="_blank" class="flex group items-center gap-2 xl:border-r-[1px] xl:border-[#333333] xl:border-opacity-20 xl:pr-3 2xl:pr-5">
-                    <svg width="18" height="20" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M7 8C8.92882 8 10.4924 6.433 10.4924 4.5C10.4924 2.567 8.92882 1 7 1C5.07118 1 3.50757 2.567 3.50757 4.5C3.50757 6.433 5.07118 8 7 8Z" stroke="#ed1a3b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                        <path d="M13 15C13 12.291 10.3108 10.1 7 10.1C3.68917 10.1 1 12.291 1 15" stroke="#ed1a3b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                    </svg>
-                    <span class="text-base lg:text-[17px] font-semibold group-hover:text-red-500 transition-all duration-100"> My ID</span>
-                </a>
-                <div class="hidden xl:block relative group icon-rotate-header-primary">
-                  <div class="text-[17px] hover:text-[#ed1a3b] transition duration-100 flex items-center gap-2 cursor-pointer">
-                    <img src="../wp-content/uploads/2025/05/EN-United-Kingdom-Flag-icon.png" alt class="h-5 shadow rounded">
-                    <span class="text-base lg:text-[17px] font-semibold"> ENG</span>
-                    <i class="far fa-chevron-down i-rotate-custom"></i>
-                  </div>
-                  <div class="fixed container t-0 left-1/2 transform -translate-x-1/2 opacity-0 visibility-hidden pointer-events-none group-hover:opacity-100 group-hover:visibility-visible group-hover:pointer-events-auto transition-all duration-300 z-50">
-                    <div class="mt-4 bg-gray-50 shadow border border-gray-50 rounded-lg p-5 max-w-[125px] ms-auto me-2 flex justify-center">
-                      <a href="/kontakt.html" class="text-[17px] hover:text-[#ed1a3b] transition duration-100 flex items-center gap-2">
-                        <img src="../wp-content/uploads/2025/05/RS-Serbia-Flag-icon.png" alt class="h-5 shadow rounded">
-                        <span class="text-base lg:text-[17px] font-semibold"> SRB</span>
-                      </a>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
-            </div>
-        </div>
-        <!-- Search popup start -->
-        <div class="fixed top-0 left-0 w-full h-screen bg-black bg-opacity-90 overflow-y-auto hidden" id="searchPopup">
-          <div class="container mx-auto p-5 flex justify-between items-center">
-            <a href="/en/index.html">
-              <img src="../wp-content/uploads/2025/01/logo-full-white.png" alt="Logo white" class="h-11 lg:h-12 w-auto">
-            </a>
-            <a href="javascript:void(0)" id="searchPopup-btnClose">
-              <img src="../wp-content/uploads/2025/01/cross-out.png" alt>
-            </a>
+              </li>
+              <li><a href="/en/about.html" class="text-[17px] hover:text-[#d81535] transition duration-100">About us</a></li>
+              <li><a href="/en/projects/" class="text-[17px] hover:text-[#d81535] transition duration-100">Projects</a></li>
+              <li class="hoverElement relative group icon-rotate-header-primary">
+                <a href="/en/resources/" class="text-[17px] hover:text-[#d81535] transition duration-100">Resources <i class="far fa-chevron-down ml-1 i-rotate-custom"></i></a>
+                <div class="hoverContent fixed t-0 left-1/2 transform -translate-x-1/2 w-full max-w-[1200px] opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto group-has-[:focus-visible]:opacity-100 group-has-[:focus-visible]:pointer-events-auto transition-opacity duration-300 z-50">
+                  <div class="mt-12 bg-white shadow-2xl rounded-2xl p-7">
+                    <div class="grid grid-cols-[minmax(0,1fr)_minmax(0,2fr)] gap-8">
+                      <div class="rounded-2xl bg-[#FEF7F8] p-4">
+                        <p class="ps-3 mb-2 text-[20px] leading-[30px] font-semibold text-secondary-red">Policies</p>
+                        <ul class="space-y-2">
+                          <li>
+                            <a href="/en/resources/terms-of-use.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                              <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-file-alt text-secondary-red text-[24px]"></i></span>
+                              <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Terms of use</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">Learn the rules for using our services, portal and available features.</span></span>
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en/resources/privacy-policy.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                              <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-fingerprint text-secondary-red text-[24px]"></i></span>
+                              <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Privacy policy</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">Find out how we collect, use, store and protect your personal data.</span></span>
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en/resources/cookie-policy.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                              <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-cookie-bite text-secondary-red text-[24px]"></i></span>
+                              <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Cookie policy</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">How we use cookies to run the website and measure visits.</span></span>
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en/resources/legal-information.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                              <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-file-contract text-secondary-red text-[24px]"></i></span>
+                              <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Legal information</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">Key legal information and the rights of users and the provider.</span></span>
+                            </a>
+                          </li>
+                        </ul>
+                      </div>
+                      <div class="flex flex-col py-4">
+                        <div class="grid grid-cols-2 gap-6">
+                          <div>
+                            <p class="ps-3 mb-2 text-[20px] leading-[30px] font-semibold text-secondary-red">Support</p>
+                            <ul class="space-y-2">
+                              <li>
+                                <a href="/en/resources/platform-guide.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                                  <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-phone-laptop text-secondary-red text-[24px]"></i></span>
+                                  <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">HiStack portal</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">A guide to all the features and options of our portal.</span></span>
+                                </a>
+                              </li>
+                              <li>
+                                <a href="/en/resources/collaboration-process.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                                  <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-handshake-alt text-secondary-red text-[24px]"></i></span>
+                                  <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Collaboration process</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">See what working with our team looks like, from the initial idea to delivery.</span></span>
+                                </a>
+                              </li>
+                              <li>
+                                <a href="/en/resources/foundation.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                                  <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-hands-heart text-secondary-red text-[24px]"></i></span>
+                                  <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">HiStack Foundation</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">Find out how we help projects with social impact through free technology support.</span></span>
+                                </a>
+                              </li>
+                            </ul>
+                          </div>
+                          <div>
+                            <p class="ps-3 mb-2 text-[20px] leading-[30px] font-semibold text-secondary-red">HiStack</p>
+                            <ul class="space-y-2">
+                              <li>
+                                <a href="/en/resources/eu-integration.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                                  <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true" class="text-secondary-red"><polygon points="20.60,9.75 21.20,11.18 22.74,11.30 21.56,12.31 21.92,13.82 20.60,13.01 19.28,13.82 19.64,12.31 18.46,11.30 20.00,11.18"/><polygon points="19.45,14.05 20.04,15.48 21.59,15.60 20.41,16.61 20.77,18.12 19.45,17.31 18.13,18.12 18.48,16.61 17.31,15.60 18.85,15.48"/><polygon points="16.30,17.20 16.90,18.63 18.44,18.75 17.26,19.76 17.62,21.27 16.30,20.46 14.98,21.27 15.34,19.76 14.16,18.75 15.70,18.63"/><polygon points="12.00,18.35 12.60,19.78 14.14,19.90 12.96,20.91 13.32,22.42 12.00,21.61 10.68,22.42 11.04,20.91 9.86,19.90 11.40,19.78"/><polygon points="7.70,17.20 8.30,18.63 9.84,18.75 8.66,19.76 9.02,21.27 7.70,20.46 6.38,21.27 6.74,19.76 5.56,18.75 7.10,18.63"/><polygon points="4.55,14.05 5.15,15.48 6.69,15.60 5.52,16.61 5.87,18.12 4.55,17.31 3.23,18.12 3.59,16.61 2.41,15.60 3.96,15.48"/><polygon points="3.40,9.75 4.00,11.18 5.54,11.30 4.36,12.31 4.72,13.82 3.40,13.01 2.08,13.82 2.44,12.31 1.26,11.30 2.80,11.18"/><polygon points="4.55,5.45 5.15,6.88 6.69,7.00 5.52,8.01 5.87,9.52 4.55,8.71 3.23,9.52 3.59,8.01 2.41,7.00 3.96,6.88"/><polygon points="7.70,2.30 8.30,3.73 9.84,3.86 8.66,4.87 9.02,6.37 7.70,5.56 6.38,6.37 6.74,4.87 5.56,3.86 7.10,3.73"/><polygon points="12.00,1.15 12.60,2.58 14.14,2.70 12.96,3.71 13.32,5.22 12.00,4.41 10.68,5.22 11.04,3.71 9.86,2.70 11.40,2.58"/><polygon points="16.30,2.30 16.90,3.73 18.44,3.86 17.26,4.87 17.62,6.37 16.30,5.56 14.98,6.37 15.34,4.87 14.16,3.86 15.70,3.73"/><polygon points="19.45,5.45 20.04,6.88 21.59,7.00 20.41,8.01 20.77,9.52 19.45,8.71 18.13,9.52 18.48,8.01 17.31,7.00 18.85,6.88"/></svg></span>
+                                  <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">EU integration</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">Find out how we align our services with European Union regulations and standards.</span></span>
+                                </a>
+                              </li>
+                              <li>
+                                <a href="/en/resources/careers.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                                  <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-briefcase text-secondary-red text-[24px]"></i></span>
+                                  <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Careers</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">See open engagements and how we work with specialists.</span></span>
+                                </a>
+                              </li>
+                              <li>
+                                <a href="/en/resources/partnership.html" class="group/item flex items-center gap-4 p-3 rounded-xl transition-colors duration-200 hover:bg-[#FEF7F8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40">
+                                  <span class="shrink-0 flex items-center justify-center w-[54px] h-[54px] rounded-full bg-white shadow-[0_1px_8px_rgba(0,0,0,0.08)]" aria-hidden="true"><i class="fal fa-user-friends text-secondary-red text-[24px]"></i></span>
+                                  <span class="flex-1 min-w-0"><span class="block text-[16px] leading-[21px] font-semibold text-[#333333] transition-colors duration-200 group-hover/item:text-[#D81535]">Partnership</span><span class="mt-px block text-[13px] leading-[18px] font-normal text-gray-500 line-clamp-2">Explore strategic collaboration and new business opportunities.</span></span>
+                                </a>
+                              </li>
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="mt-auto mx-3 pt-5 pb-3 border-t border-gray-200 flex items-center justify-between">
+                          <a href="/en/resources/" class="group/cta inline-flex items-center gap-2 text-[15px] font-semibold text-[#D81535] transition-[gap] duration-200 hover:gap-3 focus-visible:outline-none focus-visible:underline underline-offset-4">All resources <i class="far fa-long-arrow-right" aria-hidden="true"></i></a>
+                          <a href="mailto:contact@histack.rs" class="group/cta inline-flex items-center gap-2 text-[15px] font-semibold text-[#D81535] transition-[gap] duration-200 hover:gap-3 focus-visible:outline-none focus-visible:underline underline-offset-4">contact@histack.rs <i class="far fa-long-arrow-right" aria-hidden="true"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li><a href="/en/digi-world/" class="text-[17px] hover:text-[#d81535] transition duration-100">Digi World</a></li>
+              <li><a href="/en/contact.html" aria-current="page" class="text-[17px] text-[#d81535] transition duration-100">Contact</a></li>
+            </ul>
           </div>
-          <div class="relative container mx-auto mt-5 p-5">
-            <input type="text" id="search" placeholder="Type to search" class="w-full py-5 pl-5 pr-12 bg-transparent border-b text-white text-base lg:text-[20px] focus:border-red-500 outline-none transition-all duration-300 peer">
-            <button type="submit" class="absolute right-5 top-1/2 transform -translate-y-1/2">
-              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M9.55 18.1C14.272 18.1 18.1 14.272 18.1 9.55C18.1 4.82797 14.272 1 9.55 1C4.82797 1 1 4.82797 1 9.55C1 14.272 4.82797 18.1 9.55 18.1Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                <path d="M19.0002 19.0002L17.2002 17.2002" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-              </svg>
+        </div>
+
+        <div class="flex items-center gap-3 sm:gap-5 xl:gap-4 2xl:gap-5">
+          <button type="button" id="searchPopup-btnOpen" aria-label="Search" class="flex items-center h-6 border-r-[1px] border-[#333333] border-opacity-20 pr-3 sm:pr-5 xl:pr-4 2xl:pr-5">
+            <svg width="20" height="20" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M8.6 16.2C12.7974 16.2 16.2 12.7974 16.2 8.6C16.2 4.40264 12.7974 1 8.6 1C4.40264 1 1 4.40264 1 8.6C1 12.7974 4.40264 16.2 8.6 16.2Z" stroke="#D81534" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M16.9999 17L15.3999 15.4" stroke="#D81534" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+          <a href="https://app.histack.rs/en/" target="_blank" rel="noopener noreferrer" class="flex group items-center gap-2">
+            <svg width="18" height="20" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M7 8C8.92882 8 10.4924 6.433 10.4924 4.5C10.4924 2.567 8.92882 1 7 1C5.07118 1 3.50757 2.567 3.50757 4.5C3.50757 6.433 5.07118 8 7 8Z" stroke="#D81534" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M13 15C13 12.291 10.3108 10.1 7 10.1C3.68917 10.1 1 12.291 1 15" stroke="#D81534" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+            <span class="text-base lg:text-[17px] font-semibold group-hover:text-[#D81534] transition-all duration-100">My ID</span>
+          </a>
+
+          <!-- Language switcher (desktop) -->
+          <div class="hidden xl:block relative group">
+            <button type="button" aria-haspopup="true" aria-label="Change language"
+                    class="flex items-center gap-2 h-10 pl-2.5 pr-3 rounded-xl border border-[#333333] border-opacity-20
+                          text-[15px] font-semibold text-gray-800
+                          hover:border-[#D81534]/40 hover:text-[#D81534]
+                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81534]/40
+                          group-hover:border-[#D81534]/40 group-hover:text-[#D81534]
+                          transition-colors duration-150">
+              <img src="/wp-content/uploads/2025/05/EN-United-Kingdom-Flag-icon.png" alt="" class="h-4 w-6 object-cover rounded-[3px] ring-1 ring-black/10">
+              <span>EN</span>
+              <i class="far fa-chevron-down text-[11px] transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"></i>
             </button>
-          </div>
-          <div class="container mx-auto p-5 flex flex-col" id="searchResults">
-            <!-- Content dynamically loaded by: 'main.js' -->
-          </div>
-        </div>
-        <!-- Search popup end -->
-        <!-- Mobile menu start -->
-        <div class="fixed top-0 left-0 w-full min-h-screen bg-white z-50 flex flex-col hidden transition-all duration-300 ease-in-out transform -translate-x-full overflow-y-auto" id="mobileMenu">
-          <div class="flex justify-between items-center px-5 py-3 md:py-4 bg-[linear-gradient(146deg,_rgba(177,13,40,1)_40%,_rgba(255,28,64,1)_77%,_rgba(245,129,32,1)_100%)]">
-            <div class="flex gap-3 items-center">
-              <a href="/en/index.html">
-                <img src="../wp-content/uploads/2025/01/logo-full-white.png" alt="" class="h-10 md:h-12 w-auto object-contain">
-              </a>
-              <div class="relative group icon-rotate-header-primary flex items-center gap-2 pl-1 cursor-pointer text-white">
-                <img src="../wp-content/uploads/2025/05/EN-United-Kingdom-Flag-icon.png" alt class="h-5 shadow rounded">
-                <span class="text-base font-semibold leading-none">ENG</span>
-                <i class="far fa-chevron-down i-rotate-custom"></i>
-                <!-- Dropdown -->
-                <div class="absolute min-w-max overflow-hidden top-full left-1/2 transform -translate-x-1/2 mt-4 bg-white shadow-lg rounded-md opacity-0 group-hover:opacity-100 group-hover:translate-y-0 translate-y-2 transition-all duration-200 pointer-events-none group-hover:pointer-events-auto z-50">
-                  <a href="/kontakt.html" class="flex items-center gap-2 px-5 py-4 text-sm hover:bg-gray-100">
-                    <img src="../wp-content/uploads/2025/05/RS-Serbia-Flag-icon.png" alt class="h-5 shadow rounded">
-                    <span class="text-[#333333] text-base font-semibold leading-none">SRB</span>
+
+            <!-- Language dropdown -->
+            <div class="absolute right-0 top-full pt-3 z-50
+                        opacity-0 invisible -translate-y-1 pointer-events-none
+                        group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-hover:pointer-events-auto
+                        group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:pointer-events-auto
+                        transition duration-200 ease-out">
+              <ul class="w-48 p-1.5 rounded-xl bg-white border border-gray-100 shadow-[0_12px_32px_-8px_rgba(0,0,0,0.18)]">
+                <li>
+                  <a href="/kontakt.html" lang="sr" hreflang="sr" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-700 hover:bg-gray-50 hover:text-[#D81534]
+                            focus-visible:outline-none focus-visible:bg-gray-50 focus-visible:text-[#D81534] transition-colors duration-150">
+                    <img src="/wp-content/uploads/2025/05/RS-Serbia-Flag-icon.png" alt="" class="h-4 w-6 object-cover rounded-[3px] ring-1 ring-black/10">
+                    <span class="flex-1 text-[15px] font-medium">Srpski</span>
+                    <span class="text-xs font-medium text-gray-400">SR</span>
                   </a>
-                </div>
-              </div>
+                </li>
+                <li>
+                  <a href="/en/contact.html" lang="en" hreflang="en" aria-current="true" class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-[#D81534]/[0.07] text-[#D81534]">
+                    <img src="/wp-content/uploads/2025/05/EN-United-Kingdom-Flag-icon.png" alt="" class="h-4 w-6 object-cover rounded-[3px] ring-1 ring-black/10">
+                    <span class="flex-1 text-[15px] font-semibold">English</span>
+                    <i class="far fa-check text-xs"></i>
+                  </a>
+                </li>
+              </ul>
             </div>
-            
-            <a href="javascript:void(0)" id="mobileMenu-iconClose">
-              <img src="../wp-content/uploads/2025/01/x.png" alt="" class="h-6 w-auto object-contain">
-            </a>
-          </div>
-          <div class="py-5 mx-5 border-b">
-            <ul class="flex gap-5 text-red-500 font-semibold leading-none">
-              <li>
-                <a href="/en/support.html">Support Center</a>
-              </li>
-              <li class="w-[2px] bg-red-500"></li>
-              <li>
-                <a href="https://app.histack.rs/en/" target="_blank">Report an issue</a>
-              </li>
-            </ul>
-          </div>
-          <div class="px-5 font-semibold">
-            <ul>
-              <li class="flex border-b py-4"><a href="/en/index.html" class="w-full flex items-center">Home</a></li>
-              <li class="flex flex-col border-b py-4">
-                <div class="flex w-full justify-between items-center">
-                  <a href="/en/our-services.html" class="w-2/3">Our services</a>
-                  <i class="fal fa-chevron-down cursor-pointer transform transition-all duration-300 w-1/3 text-right" onclick="toggleMenu(event)"></i>
-                </div>
-                <ul class="hidden max-h-0 overflow-hidden transition-all pl-4">
-                  <li class="pt-6 pb-3 flex items-center gap-3 border-b">
-                    <img src="../wp-content/uploads/2025/01/laptop-web-dev.png" alt="" class="w-16">
-                    <a href="/en/web-design-development.html" class="block">Web design and development</a>
-                  </li>
-                  <li class="py-3 flex items-center gap-3 border-b">
-                    <img src="../wp-content/uploads/2025/01/laptop-wp.png" alt="" class="w-16">
-                    <a href="/en/wordpress-development.html" class="block">WordPress website</a>
-                  </li>
-                  <li class="py-3 flex items-center gap-3 border-b">
-                    <img src="../wp-content/uploads/2025/01/laptop-e-comm.png" alt="" class="w-16">
-                    <a href="/en/ecommerce-solutions.html" class="block">E-commerce: Online store</a>
-                  </li>
-                  <li class="pt-3 flex items-center gap-3">
-                    <img src="../wp-content/uploads/2025/01/laptop-smm.png" alt="" class="w-16">
-                    <a href="/en/seo-digital-marketing.html" class="block">SEO and digital marketing</a>
-                  </li>
-                </ul>
-              </li>
-              <li class="flex border-b py-4"><a href="/en/pricing-and-packages.html" class="w-full flex items-center">Pricing</a></li>
-              <li class="flex border-b py-4"><a href="/en/about-us.html" class="w-full flex items-center">About</a></li>
-              <li class="flex border-b py-4"><a href="/en/our-projects.html" class="w-full flex items-center">Our projects</a></li>
-              <li class="flex flex-col border-b py-4">
-                <div class="flex w-full justify-between items-center">
-                  <a href="/en/support.html" class="w-2/3">Support</a>
-                  <i class="fal fa-chevron-down cursor-pointer transform transition-all duration-300 w-1/3 text-right" onclick="toggleMenu(event)"></i>
-                </div>
-                <ul class="hidden max-h-0 overflow-hidden transition-all pl-4">
-                  <li class="pt-6 pb-3 flex items-center gap-3 border-b">
-                    <i class="fal fa-brain text-red-500 text-[24px]"></i>
-                    <a href="/en/our-services.html#benefits" class="block">Our benefits</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-question text-red-500 text-[24px]"></i>
-                    <a href="/en/support.html#faq" class="block">FAQ</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-book text-red-500 text-[24px]"></i>
-                    <a href="/en/support.html#documentation" class="block">Documentation</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-hands-heart text-red-500 text-[24px]"></i>
-                    <a href="/en/histack-foundation.html" class="block">HiStack Foundation</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-phone-laptop text-red-500 text-[24px]"></i>
-                    <a href="/en/platform-user-guide.html" class="block">HiStack platform</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-heart text-red-500 text-[24px]"></i>
-                    <a href="/en/marketing-guide.html" class="block">Marketing</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-paint-brush text-red-500 text-[24px]"></i>
-                    <a href="/en/design-guide.html" class="block">Design</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-handshake-alt text-red-500 text-[24px]"></i>
-                    <a href="/en/collaboration-guide.html" class="block">Collaboration</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-folder-open text-red-500 text-[24px]"></i>
-                    <a href="/en/preparing-materials.html" class="block">Preparing materials</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-file-alt text-red-500 text-[24px]"></i>
-                    <a href="/en/terms-of-use.html" class="block">Terms of use</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-fingerprint text-red-500 text-[24px]"></i>
-                    <a href="/en/privacy-policy.html" class="block">Privacy policy</a>
-                  </li>
-                  <li class="py-4 flex items-center gap-3 border-b">
-                    <i class="fal fa-cookie-bite text-red-500 text-[24px]"></i>
-                    <a href="/en/cookies.html" class="block">Cookies</a>
-                  </li>
-                  <li class="pt-4 flex items-center gap-3">
-                    <i class="fal fa-file-contract text-red-500 text-[24px]"></i>
-                    <a href="/en/legal-information.html" class="block">Legal information</a>
-                  </li>
-                </ul>
-              </li>
-              <li class="flex border-b py-4"><a href="/en/blog.html" class="w-full items-center">Blog</a></li>
-              <li class="flex py-4"><a href="/en/contact.html" class="w-full flex items-center">Contact</a></li>
-            </ul>
-          </div>
-          <div class="flex mt-auto p-5 bg-gray-100">
-            <ul class="flex gap-3 text-gray-400 leading-none">
-              <li>
-                <a href="mailto:contact@histack.rs" class="text-sm">contact@histack.rs</a>
-              </li>
-              <li class="w-[2px] bg-gray-300"></li>
-              <li>
-                <a href="https://calendly.com/histackdev" target="_blank" class="text-sm">Schedule a meeting</a>
-              </li>
-            </ul>
           </div>
         </div>
-        <!-- Mobile menu end -->
+      </div>
     </header>
-    <!-- Header Primary section end -->
+    <!-- Search popup start -->
+    <div class="fixed inset-0 z-[70] bg-black bg-opacity-90 overflow-y-auto hidden" id="searchPopup" role="dialog" aria-modal="true" aria-label="Search">
+      <div class="container mx-auto p-5 flex justify-between items-center">
+        <a href="/en/">
+          <img src="/wp-content/uploads/2025/01/logo-full-white.png" alt="HiStack" class="h-11 lg:h-12 w-auto">
+        </a>
+        <button type="button" id="searchPopup-btnClose" aria-label="Close search" class="p-2 -mr-2">
+          <img src="/wp-content/uploads/2025/01/cross-out.png" alt="">
+        </button>
+      </div>
+      <div class="relative container mx-auto mt-5 p-5">
+        <input type="text" id="search" placeholder="Type to search" aria-label="Search" autocomplete="off" class="w-full py-5 pl-5 pr-12 bg-transparent border-b text-white text-base lg:text-[20px] focus:border-[#D81535] outline-none transition-all duration-300 peer">
+        <button type="submit" aria-label="Search" class="absolute right-5 top-1/2 transform -translate-y-1/2">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M9.55 18.1C14.272 18.1 18.1 14.272 18.1 9.55C18.1 4.82797 14.272 1 9.55 1C4.82797 1 1 4.82797 1 9.55C1 14.272 4.82797 18.1 9.55 18.1Z" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M19.0002 19.0002L17.2002 17.2002" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="container mx-auto p-5 flex flex-col" id="searchResults">
+        <!-- Content dynamically loaded by: 'main.js' -->
+      </div>
+    </div>
+    <!-- Search popup end -->
+    <!-- Mobile menu start -->
+    <div id="mobileMenu-backdrop" class="fixed inset-0 z-[55] bg-black/50 hidden xl:hidden"></div>
+    <div class="fixed inset-y-0 left-0 z-[60] w-full sm:max-w-[420px] bg-[#FEF7F8] flex flex-col hidden xl:hidden shadow-2xl transition-all duration-300 ease-in-out transform -translate-x-full" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Main menu">
+
+      <!-- Top bar -->
+      <div class="shrink-0 flex justify-between items-center px-5 py-3 md:py-4 bg-[linear-gradient(146deg,_rgba(177,13,40,1)_40%,_rgba(255,28,64,1)_100%)]">
+        <div class="flex gap-3 items-center">
+          <a href="/en/">
+            <img src="/wp-content/uploads/2025/01/logo-full-white.png" alt="HiStack" class="h-10 md:h-12 w-auto object-contain">
+          </a>
+
+          <!-- Language switcher (mobile) -->
+          <details class="lang-switcher relative group text-white">
+            <summary aria-label="Change language"
+                    class="list-none [&::-webkit-details-marker]:hidden cursor-pointer select-none
+                            flex items-center gap-2 h-9 pl-2 pr-2.5 rounded-xl
+                            bg-white/15 border border-white/25 backdrop-blur-sm
+                            text-[15px] font-semibold leading-none
+                            active:bg-white/25 group-open:bg-white/25
+                            focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70
+                            transition-colors duration-150">
+              <img src="/wp-content/uploads/2025/05/EN-United-Kingdom-Flag-icon.png" alt="" class="h-4 w-6 object-cover rounded-[3px] ring-1 ring-black/10">
+              <span>EN</span>
+              <i class="far fa-chevron-down text-[10px] opacity-90 transition-transform duration-200 group-open:rotate-180"></i>
+            </summary>
+            <div class="absolute right-0 top-full mt-3 z-50">
+              <ul class="w-44 p-1.5 rounded-xl bg-white border border-gray-100 shadow-[0_16px_36px_-8px_rgba(0,0,0,0.35)]">
+                <li>
+                  <a href="/kontakt.html" lang="sr" hreflang="sr" class="flex items-center gap-3 px-3 py-3 rounded-lg text-gray-700 active:bg-gray-100 hover:bg-gray-50">
+                    <img src="/wp-content/uploads/2025/05/RS-Serbia-Flag-icon.png" alt="" class="h-4 w-6 object-cover rounded-[3px] ring-1 ring-black/10">
+                    <span class="flex-1 text-[15px] font-medium">Srpski</span>
+                    <span class="text-xs font-medium text-gray-400">SR</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="/en/contact.html" lang="en" hreflang="en" aria-current="true" class="flex items-center gap-3 px-3 py-3 rounded-lg bg-[#D81534]/[0.07] text-[#D81534]">
+                    <img src="/wp-content/uploads/2025/05/EN-United-Kingdom-Flag-icon.png" alt="" class="h-4 w-6 object-cover rounded-[3px] ring-1 ring-black/10">
+                    <span class="flex-1 text-[15px] font-semibold">English</span>
+                    <i class="far fa-check text-xs"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <button type="button" id="mobileMenu-iconClose" aria-label="Close menu" class="p-2 -mr-2">
+          <img src="/wp-content/uploads/2025/01/x.png" alt="" class="h-6 w-auto object-contain">
+        </button>
+      </div>
+
+      <!-- Scrollable area -->
+      <div class="flex-1 flex flex-col overflow-y-auto overscroll-contain">
+
+        <!-- Quick actions -->
+        <div class="mx-5 py-5 border-b flex flex-wrap gap-2">
+          <a href="/en/resources/" class="inline-flex items-center gap-2 rounded-full border border-[#D81534]/30 bg-[#D81534]/[0.05] px-4 py-2.5 text-sm font-semibold text-secondary-red active:bg-[#D81534]/10"> <i class="fal fa-life-ring text-base"></i>Support center </a> <a href="https://app.histack.rs/en/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-[#D81534]/30 bg-[#D81534]/[0.05] px-4 py-2.5 text-sm font-semibold text-secondary-red active:bg-[#D81534]/10"> <i class="fal fa-exclamation-circle text-base"></i>Report an issue </a>
+        </div>
+
+        <!-- Navigation -->
+        <nav aria-label="Mobile navigation" class="px-5 font-semibold">
+          <ul>
+            <li class="border-b"><a href="/en/" class="flex items-center py-4 text-base font-semibold active:text-[#D81535]">Home</a></li>
+
+            <!-- Services -->
+            <li class="border-b">
+              <details class="nav-acc group" name="mobile-nav">
+                <summary class="flex items-center justify-between py-4 text-base cursor-pointer select-none">
+                  <span class="text-base">Services</span>
+                  <i class="far fa-chevron-down text-sm text-gray-400 transition-transform duration-200 group-open:rotate-180 group-open:text-secondary-red"></i>
+                </summary>
+                <div class="nav-acc-body pb-5">
+                  <p class="text-secondary-red text-[15px] font-semibold mb-1">Our services</p>
+                  <ul>
+                    <li>
+                      <a href="/en/services/web-development.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <img src="/wp-content/uploads/2026/10/laptop-web-dev.png" alt="" class="w-[4.5rem] h-auto">
+                        <span class="text-[15px] font-semibold">Web development</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/services/digital-product-development.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <img src="/wp-content/uploads/2026/10/digital-product-dev-icon.png" alt="" class="w-[4.5rem] h-auto">
+                        <span class="text-[15px] font-semibold">Digital product development</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/services/mobile-app-development.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <img src="/wp-content/uploads/2026/10/mobile-app-dev-icon.png" alt="" class="w-[4.5rem] h-auto">
+                        <span class="text-[15px] font-semibold">Mobile app development</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/services/ecommerce-solutions.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <img src="/wp-content/uploads/2026/10/laptop-e-comm.png" alt="" class="w-[4.5rem] h-auto">
+                        <span class="text-[15px] font-semibold">E-commerce solutions</span>
+                      </a>
+                    </li>
+                  </ul>
+
+                  <div class="mt-4 flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
+                    <a href="/en/services/" class="inline-flex items-center gap-2 text-[15px] font-semibold text-[#D81535] active:gap-3 transition-[gap] duration-200">All services <i class="far fa-long-arrow-right" aria-hidden="true"></i></a>
+                    <a href="https://app.histack.rs/en/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-[15px] font-semibold text-[#D81535] active:gap-3 transition-[gap] duration-200">Report an issue <i class="far fa-long-arrow-right" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+              </details>
+            </li>
+
+            <li class="border-b"><a href="/en/about.html" class="flex items-center py-4 text-base active:text-[#D81535]">About us</a></li>
+            <li class="border-b"><a href="/en/projects/" class="flex items-center py-4 text-base active:text-[#D81535]">Projects</a></li>
+
+            <!-- Resources -->
+            <li class="border-b">
+              <details class="nav-acc group" name="mobile-nav">
+                <summary class="flex items-center justify-between py-4 text-base cursor-pointer select-none">
+                  <span class="text-base">Resources</span>
+                  <i class="far fa-chevron-down text-sm text-gray-400 transition-transform duration-200 group-open:rotate-180 group-open:text-secondary-red"></i>
+                </summary>
+                <div class="nav-acc-body pb-5">
+                  <p class="text-secondary-red text-[15px] font-semibold mb-1">Policies</p>
+                  <ul>
+                    <li>
+                      <a href="/en/resources/terms-of-use.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-file-alt text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">Terms of use</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/resources/privacy-policy.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-fingerprint text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">Privacy policy</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/resources/cookie-policy.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-cookie-bite text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">Cookie policy</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/resources/legal-information.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-file-contract text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">Legal information</span>
+                      </a>
+                    </li>
+                  </ul>
+
+                  <p class="text-secondary-red text-[15px] font-semibold mt-4 mb-1">Support</p>
+                  <ul>
+                    <li>
+                      <a href="/en/resources/platform-guide.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-phone-laptop text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">HiStack portal</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/resources/collaboration-process.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-handshake-alt text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">Collaboration process</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/resources/foundation.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-hands-heart text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">HiStack Foundation</span>
+                      </a>
+                    </li>
+                  </ul>
+
+                  <p class="text-secondary-red text-[15px] font-semibold mt-4 mb-1">HiStack</p>
+                  <ul>
+                    <li>
+                      <a href="/en/resources/eu-integration.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><svg viewBox="0 0 24 24" width="27" height="27" fill="currentColor" aria-hidden="true" class="text-secondary-red"><polygon points="20.60,9.75 21.20,11.18 22.74,11.30 21.56,12.31 21.92,13.82 20.60,13.01 19.28,13.82 19.64,12.31 18.46,11.30 20.00,11.18"/><polygon points="19.45,14.05 20.04,15.48 21.59,15.60 20.41,16.61 20.77,18.12 19.45,17.31 18.13,18.12 18.48,16.61 17.31,15.60 18.85,15.48"/><polygon points="16.30,17.20 16.90,18.63 18.44,18.75 17.26,19.76 17.62,21.27 16.30,20.46 14.98,21.27 15.34,19.76 14.16,18.75 15.70,18.63"/><polygon points="12.00,18.35 12.60,19.78 14.14,19.90 12.96,20.91 13.32,22.42 12.00,21.61 10.68,22.42 11.04,20.91 9.86,19.90 11.40,19.78"/><polygon points="7.70,17.20 8.30,18.63 9.84,18.75 8.66,19.76 9.02,21.27 7.70,20.46 6.38,21.27 6.74,19.76 5.56,18.75 7.10,18.63"/><polygon points="4.55,14.05 5.15,15.48 6.69,15.60 5.52,16.61 5.87,18.12 4.55,17.31 3.23,18.12 3.59,16.61 2.41,15.60 3.96,15.48"/><polygon points="3.40,9.75 4.00,11.18 5.54,11.30 4.36,12.31 4.72,13.82 3.40,13.01 2.08,13.82 2.44,12.31 1.26,11.30 2.80,11.18"/><polygon points="4.55,5.45 5.15,6.88 6.69,7.00 5.52,8.01 5.87,9.52 4.55,8.71 3.23,9.52 3.59,8.01 2.41,7.00 3.96,6.88"/><polygon points="7.70,2.30 8.30,3.73 9.84,3.86 8.66,4.87 9.02,6.37 7.70,5.56 6.38,6.37 6.74,4.87 5.56,3.86 7.10,3.73"/><polygon points="12.00,1.15 12.60,2.58 14.14,2.70 12.96,3.71 13.32,5.22 12.00,4.41 10.68,5.22 11.04,3.71 9.86,2.70 11.40,2.58"/><polygon points="16.30,2.30 16.90,3.73 18.44,3.86 17.26,4.87 17.62,6.37 16.30,5.56 14.98,6.37 15.34,4.87 14.16,3.86 15.70,3.73"/><polygon points="19.45,5.45 20.04,6.88 21.59,7.00 20.41,8.01 20.77,9.52 19.45,8.71 18.13,9.52 18.48,8.01 17.31,7.00 18.85,6.88"/></svg></span>
+                        <span class="text-[15px] font-semibold">EU integration</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/resources/careers.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-briefcase text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">Careers</span>
+                      </a>
+                    </li>
+                    <li>
+                      <a href="/en/resources/partnership.html" class="flex items-center gap-3 py-2.5 rounded-xl active:bg-gray-50">
+                        <span class="shrink-0 flex items-center justify-center w-[3rem] h-[3rem] rounded-full bg-white shadow-[0_1px_10px_rgba(0,0,0,0.1)]"><i class="fal fa-user-friends text-secondary-red text-[22px]"></i></span>
+                        <span class="text-[15px] font-semibold">Partnership</span>
+                      </a>
+                    </li>
+                  </ul>
+
+                  <div class="mt-4 flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
+                    <a href="/en/resources/" class="inline-flex items-center gap-2 text-[15px] font-semibold text-[#D81535] active:gap-3 transition-[gap] duration-200">All resources <i class="far fa-long-arrow-right" aria-hidden="true"></i></a>
+                  </div>
+                </div>
+              </details>
+            </li>
+
+            <li class="border-b"><a href="/en/digi-world/" class="flex items-center py-4 text-base active:text-[#D81535]">Digi World</a></li>
+            <li><a href="/en/contact.html" aria-current="page" class="flex items-center py-4 text-base text-secondary-red">Contact</a></li>
+          </ul>
+
+        </nav>
+
+        <!-- Contact bar -->
+        <div class="mt-auto shrink-0 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-5 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] bg-[#D81534]/10">
+        <a href="mailto:contact@histack.rs" class="inline-flex items-center gap-2 text-sm text-[#333333]"><i class="fal fa-envelope"></i>contact@histack.rs</a> <a href="https://calendly.com/histackdev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-secondary-red"><i class="fal fa-calendar-alt"></i>Book a meeting</a>
+      </div>
+      </div>
+    </div>
+    <!-- Mobile menu end -->
+    <!-- Header secondary section end -->
 
     <main>
 
         <!-- Section generated by: 'loading-pattern-id_7d2a.php' -->
-        <!-- Contact form 'id_cnt-f1' section start -->
-        <section class="mt-5 lg:mt-12">
+        <!-- Contact form 'id_cnt-f2' section start -->
+        <section class="container mx-auto px-5 pt-8 lg:pt-14 pb-10 lg:pb-16">
             <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
-            <div class="xl:container mx-auto py-5 flex justify-between flex-col lg:flex-row gap-12 2xl:gap-x-[150px]">
-                <div class="flex-1 px-5 lg:pr-0">
-                    <span class="text-sm lg:text-base text-gray-400 font-semibold">GOT A PROJECT IN MIND?</span>
-                    <h1 class="text-[26px] lg:text-[32px] xl:text-[42px] text-red-500 font-semibold mb-4 lg:mb-8 flex items-center gap-3">Get in touch with us
-                        <img src="../wp-content/uploads/2025/01/1f590.svg" alt class="w-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 xl:gap-[122px] 2xl:gap-[150px] items-start !justify-between">
+
+                <!-- Left column -->
+                <div class="lg:col-span-5 xl:col-span-5 text-[#333333]">
+                    <span class="text-sm lg:text-base text-gray-400 font-semibold uppercase mb-5">
+                      A project in mind?
+                    </span>
+                    <h1 class="text-[28px] lg:text-[36px] xl:text-[48px] text-secondary-red font-semibold leading-tight mb-5 lg:mb-6 flex items-center gap-3">
+                        Contact us
                     </h1>
-                    <p class="text-sm lg:text-base text-[#333333] mb-3 lg:mb-6">
-                        Our team is here to provide you with expert support and consultations for potential or existing collaborations.
+                    <p class="text-sm lg:text-base text-gray-500 mb-3 lg:mb-4 leading-relaxed">
+                        Our team is here to provide expert support and advice, whether you are considering working with us or already do.
                     </p>
-                    <p class="text-sm lg:text-base text-[#333333] mb-3 lg:mb-6">
-                        For all inquiries and project-related needs, please fill out the form, and one of our specialists will get back to you shortly.
+                    <p class="text-sm lg:text-base text-gray-500 mb-3 lg:mb-4 leading-relaxed">
+                        For any inquiries or needs related to your projects, please fill in the form and one of our specialists will get back to you shortly.
                     </p>
-                    <p class="text-sm lg:text-base text-[#333333]">
-                        <b class="font-semibold text-sm lg:text-base">Note:</b> Please refrain from sending promotional emails unless specifically requested by us.
+                    <p class="text-sm lg:text-base text-gray-500 mb-6 leading-relaxed">
+                        <b class="font-semibold text-[#333333] text-[length:inherit]">Note:</b> Please refrain from sending emails about promotional content unless we have specifically requested it.
                     </p>
-                    <div class="flex justify-center items-top gap-6 lg:justify-between flex-col xl:flex-row mt-10 lg:mt-12 pb-6 lg:pb-12 border-b">
-                        <div class="flex flex-col xl:flex-none">
-                            <i class="fal fa-map-marker-alt text-2xl lg:text-[30px] text-red-500 mb-2 lg:mb-4"></i>
-                            <h2 class="text-[#333333] text-base lg:text-lg font-semibold lg:mb-1">Belgrade Office</h2>
-                            <p class="text-[#333333] text-sm lg:text-base">UŠĆE Tower 2, Belgrade 11070</p>
-                        </div>
-                        <div class="flex flex-col xl:flex-none">
-                            <i class="fal fa-map-marker-alt text-2xl lg:text-[30px] text-red-500 mb-2 lg:mb-4"></i>
-                            <h2 class="text-[#333333] text-base lg:text-lg font-semibold lg:mb-1">Mitrovica Office</h2>
-                            <p class="text-[#333333] text-sm lg:text-base">Kralja Petra I bb, Mitrovica 38220</p>
-                        </div>
-                        <div class="flex flex-col xl:flex-none">
-                            <i class="fal fa-envelope text-2xl lg:text-[30px] text-red-500 mb-2 lg:mb-4"></i>
-                            <h2 class="text-[#333333] text-base lg:text-lg font-semibold lg:mb-1">Email</h2>
-                            <p class="text-[#333333] text-sm lg:text-base">contact@histack.rs</p>
-                        </div>
+
+                    <p class="inline-flex items-center gap-2 rounded-2xl border border-red-100 px-4 py-2 text-sm lg:text-base font-semibold">
+                        <svg class="w-6 h-4 shrink-0 rounded-[3px] ring-1 ring-black/10" viewBox="0 0 810 540" aria-hidden="true" focusable="false"><rect width="810" height="540" fill="#039"/><g fill="#fc0"><polygon points="585.0,240.0 591.8,260.7 613.5,260.7 595.9,273.6 602.6,294.3 585.0,281.5 567.4,294.3 574.1,273.6 556.5,260.7 578.2,260.7"/><polygon points="560.9,330.0 567.6,350.7 589.4,350.7 571.8,363.6 578.5,384.3 560.9,371.5 543.3,384.3 549.9,363.6 532.4,350.7 554.1,350.7"/><polygon points="495.0,395.9 501.8,416.6 523.5,416.6 505.9,429.4 512.6,450.2 495.0,437.4 477.4,450.2 484.1,429.4 466.5,416.6 488.2,416.6"/><polygon points="405.0,420.0 411.8,440.7 433.5,440.7 415.9,453.6 422.6,474.3 405.0,461.5 387.4,474.3 394.1,453.6 376.5,440.7 398.2,440.7"/><polygon points="315.0,395.9 321.8,416.6 343.5,416.6 325.9,429.4 332.6,450.2 315.0,437.4 297.4,450.2 304.1,429.4 286.5,416.6 308.2,416.6"/><polygon points="249.1,330.0 255.9,350.7 277.6,350.7 260.1,363.6 266.7,384.3 249.1,371.5 231.5,384.3 238.2,363.6 220.6,350.7 242.4,350.7"/><polygon points="225.0,240.0 231.8,260.7 253.5,260.7 235.9,273.6 242.6,294.3 225.0,281.5 207.4,294.3 214.1,273.6 196.5,260.7 218.2,260.7"/><polygon points="249.1,150.0 255.9,170.7 277.6,170.7 260.1,183.6 266.7,204.3 249.1,191.5 231.5,204.3 238.2,183.6 220.6,170.7 242.4,170.7"/><polygon points="315.0,84.1 321.8,104.8 343.5,104.8 325.9,117.7 332.6,138.4 315.0,125.6 297.4,138.4 304.1,117.7 286.5,104.8 308.2,104.8"/><polygon points="405.0,60.0 411.8,80.7 433.5,80.7 415.9,93.6 422.6,114.3 405.0,101.5 387.4,114.3 394.1,93.6 376.5,80.7 398.2,80.7"/><polygon points="495.0,84.1 501.8,104.8 523.5,104.8 505.9,117.7 512.6,138.4 495.0,125.6 477.4,138.4 484.1,117.7 466.5,104.8 488.2,104.8"/><polygon points="560.9,150.0 567.6,170.7 589.4,170.7 571.8,183.6 578.5,204.3 560.9,191.5 543.3,204.3 549.9,183.6 532.4,170.7 554.1,170.7"/></g></svg>
+                        Data protection in line with the GDPR.
+                    </p>
+
+                    <!-- Contact channels -->
+                    <ul class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <li class="sm:col-span-2">
+                            <a href="mailto:contact@histack.rs" class="group flex h-full items-start gap-4 rounded-2xl border border-red-100 p-4 hover:border-[#D81535] hover:shadow-lg transition-all duration-300">
+                                <span class="flex shrink-0 items-center justify-center w-12 h-12 rounded-full bg-red-50 text-secondary-red text-[20px] transition-colors duration-200"><i class="fal fa-envelope lg:text-lg" aria-hidden="true"></i></span>
+                                <span class="min-w-0">
+                                    <span class="block text-sm text-gray-500">Email</span> <span class="block text-sm lg:text-base font-semibold break-words">contact@histack.rs</span>
+                                </span>
+                            </a>
+                        </li>
+                        <li class="flex h-full items-start gap-4 rounded-2xl border border-red-100 p-4">
+                            <span class="flex shrink-0 items-center justify-center w-12 h-12 rounded-full bg-red-50 text-secondary-red text-[20px]"><i class="fal fa-map-marker-alt lg:text-lg" aria-hidden="true"></i></span>
+                            <span class="min-w-0">
+                                <span class="block text-sm text-gray-500">Location</span> <span class="block text-sm lg:text-base font-semibold">Belgrade, Serbia</span> <span class="block text-sm text-gray-500 mt-0.5">In-person and online meetings</span>
+                            </span>
+                        </li>
+                        <li class="flex h-full items-start gap-4 rounded-2xl border border-red-100 p-4">
+                            <span class="flex shrink-0 items-center justify-center w-12 h-12 rounded-full bg-red-50 text-secondary-red text-[20px]"><i class="fal fa-clock lg:text-lg" aria-hidden="true"></i></span>
+                            <span class="min-w-0">
+                                <span class="block text-sm text-gray-500">Working hours</span> <span class="block text-sm lg:text-base font-semibold">09:00 – 17:00</span> <span class="block text-sm text-gray-500 mt-0.5">Monday – Friday</span>
+                            </span>
+                        </li>
+                    </ul>
+
+                    <!-- Business data -->
+                    <div class="mt-8 rounded-3xl border border-red-100 p-6">
+                        <h2 class="text-base lg:text-xl font-semibold mb-4">Brand details</h2>
+                        <dl class="text-sm lg:text-base divide-y divide-red-100">
+                            <div class="py-3 first:pt-0 grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-x-4 gap-y-1 text-[length:inherit]">
+                                <dt class="font-semibold text-[length:inherit]">Name and year founded:</dt>
+                                <dd class="text-gray-500 text-[length:inherit]">HiStack, since 2021</dd>
+                            </div>
+                            <div class="py-3 grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-x-4 gap-y-1 text-[length:inherit]">
+                                <dt class="font-semibold text-[length:inherit]">Chief Executive Officer:</dt>
+                                <dd class="text-gray-500 text-[length:inherit]">Marko Lazić</dd>
+                            </div>
+                            <div class="py-3 grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-x-4 gap-y-1 text-[length:inherit]">
+                                <dt class="font-semibold text-[length:inherit]">Field of work:</dt>
+                                <dd class="text-gray-500 text-[length:inherit]">Software development</dd>
+                            </div>
+                            <div class="py-3 last:pb-0 grid grid-cols-1 sm:grid-cols-[150px_1fr] gap-x-4 gap-y-1 text-[length:inherit]">
+                                <dt class="font-semibold text-[length:inherit]">Service provider:</dt>
+                                <dd class="text-gray-500 text-[length:inherit]">The party named as the contracting party in the quote or contract. More in the <a href="/en/resources/legal-information.html" class="text-sm lg:text-base text-secondary-red underline underline-offset-2 hover:text-[#333333]">Legal information</a>.</dd>
+                            </div>
+                        </dl>
                     </div>
-                    <div class="flex flex-col mt-6 lg:mt-12 space-y-2">
-                        <h2 class="text-[#333333] text-base lg:text-xl font-semibold lg:mb-1">Business information</h2>
-                        <p class="text-[#333333] text-sm lg:text-base"><b class="font-semibold text-sm lg:text-base">Name and founding year:</b> HiStack, established in 2021.</p>
-                        <p class="text-[#333333] text-sm lg:text-base"><b class="font-semibold text-sm lg:text-base">Executive Director:</b> Marko Lazić</p>
-                        <p class="text-[#333333] text-sm lg:text-base"><b class="font-semibold text-sm lg:text-base">Activity:</b> Computer programming (Activity code: 62.01).</p>
-                        <p class="text-[#333333] text-sm lg:text-base"><b class="font-semibold text-sm lg:text-base">Status information:</b> Available upon request.</p>
-                    </div>
-                    <div class="p-5 rounded-2xl border border-red-100 mt-6 lg:mt-12 space-y-3">
-                        <a href="https://app.histack.rs/en/" target="_blank" class="text-[#333333] text-base lg:text-xl font-semibold underline lg:mb-1 block">Report an issue using your unique project ID</a>
-                        <a href="/en/support.html#documentation" class="text-[#333333] text-base lg:text-xl font-semibold underline lg:mb-1 block">Check the documentation here</a>
+
+                    <!-- Support links -->
+                    <div class="mt-4 rounded-3xl bg-[#FDEFF1] border border-red-100 p-2">
+                        <a href="https://app.histack.rs/en/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between gap-4 rounded-2xl px-4 py-4 hover:bg-white transition-colors duration-200"> <span class="text-sm lg:text-base font-semibold">Report an issue with your ID</span> <span aria-hidden="true" class="shrink-0 flex items-center justify-center w-9 h-9 rounded-full bg-white group-hover:bg-red-100 text-secondary-red text-sm transition-colors duration-200"><i class="far fa-long-arrow-right"></i></span> </a> <a href="/en/resources/#documentation" class="group flex items-center justify-between gap-4 rounded-2xl px-4 py-4 hover:bg-white transition-colors duration-200"> <span class="text-sm lg:text-base font-semibold">View the documentation here</span> <span aria-hidden="true" class="shrink-0 flex items-center justify-center w-9 h-9 rounded-full bg-white group-hover:bg-red-100 text-secondary-red text-sm transition-colors duration-200"><i class="far fa-long-arrow-right"></i></span> </a>
                     </div>
                 </div>
-                <div class="w-full lg:flex-1 px-2 lg:pl-0 lg:pr-5">
-                  <form action="https://formsubmit.co/histackdev@gmail.com" method="POST" class="bg-white rounded-2xl shadow-lg px-3 md:px-8 py-6 flex flex-col">
-                    <label for="name" class="text-[12px] lg:text-sm text-[#333333] mb-2">Full name*</label>
-                    <div class="relative mb-5">
-                        <input id="name" type="text" name="name" placeholder="Enter your full name" class="w-full border rounded-lg text-sm lg:text-base p-5 outline-none focus:border-red-500 transition-border duration-300 ease-in-out" required>
-                        <span class="absolute right-5 top-1/2 transform -translate-y-1/2 text-gray-500">
-                            <i class="fal fa-user text-xl text-red-500"></i>
-                        </span>
-                    </div>
-                    <label for="email" class="text-[12px] lg:text-sm text-[#333333] mb-2">Email address*</label>
-                    <div class="relative mb-5">
-                        <input id="email" type="email" name="email" placeholder="Enter your email address" class="w-full border rounded-lg text-sm lg:text-base p-5 outline-none focus:border-red-500 transition-border duration-300 ease-in-out" required>
-                        <span class="absolute right-5 top-1/2 transform -translate-y-1/2 text-gray-500">
-                            <i class="fal fa-envelope text-xl text-red-500"></i>
-                        </span>
-                    </div>
-                    <label for="company" class="text-[12px] lg:text-sm text-[#333333] mb-2">Your company (optional)</label>
-                    <div class="relative mb-5">
-                        <input id="company" type="text" name="company" placeholder="Enter your company name" class="w-full border rounded-lg text-sm lg:text-base p-5 outline-none focus:border-red-500 transition-border duration-300 ease-in-out">
-                        <span class="absolute right-5 top-1/2 transform -translate-y-1/2 text-gray-500">
-                            <i class="fal fa-building text-xl text-red-500"></i>
-                        </span>
-                    </div>
-                    <label for="phone-number" class="text-[12px] lg:text-sm text-[#333333] mb-2">Contact phone (optional)</label>
-                    <div class="relative mb-5">
-                        <input id="phone-number" type="text" name="phone-number" placeholder="Enter your phone number" class="w-full border rounded-lg text-sm lg:text-base p-5 outline-none focus:border-red-500 transition-border duration-300 ease-in-out">
-                        <span class="absolute right-5 top-1/2 transform -translate-y-1/2 text-gray-500">
-                            <i class="fal fa-mobile-android text-xl text-red-500"></i>
-                        </span>
-                    </div>
-                    <label for="price-select-dropdown-menu" class="text-[12px] lg:text-sm text-[#333333] mb-2">Your budget</label>
-                    <div class="relative mb-5">
-                        <select id="price-select-dropdown-menu" name="budget" class="w-full border rounded-lg text-sm lg:text-base p-5 pr-10 outline-none focus:border-red-500 transition-all duration-300 ease-in-out appearance-none">
-                            <option value="">Undecided budget</option>
-                            <option value="opcija1">< €5,000 </option>
-                            <option value="opcija2">€5,000 – €10,000</option>
-                            <option value="opcija3">€10,000 - €20,000</option>
-                            <option value="opcija4">€20,000 +</option>
-                        </select>
-                        <span class="absolute right-5 top-1/2 transform -translate-y-1/2 text-gray-500 pointer-events-none">
-                            <i class="fal fa-chevron-down text-xl text-[#333333] transition-transform duration-200 ease-in-out"></i>
-                        </span>
-                    </div>
-                    <label for="service-select-dropdown-menu" class="text-[12px] lg:text-sm text-[#333333] mb-2">Inquiry type</label>
-                    <div class="relative mb-5">
-                        <select id="service-select-dropdown-menu" name="service" class="w-full border rounded-lg text-sm lg:text-base p-5 pr-10 outline-none focus:border-red-500 transition-all duration-300 ease-in-out appearance-none">
-                            <option value="">General inquiry</option>
-                            <option value="opcija1">Web design and development</option>
-                            <option value="opcija2">WordPress website</option>
-                            <option value="opcija3">E-commerce: Online store</option>
-                            <option value="opcija4">SEO & SMM: Digital marketing</option>
-                        </select>
-                        <span class="absolute right-5 top-1/2 transform -translate-y-1/2 text-gray-500 pointer-events-none">
-                            <i class="fal fa-chevron-down text-xl text-[#333333] transition-transform duration-200 ease-in-out"></i>
-                        </span>
-                    </div>
-                    <label for="message" class="text-[12px] lg:text-sm text-[#333333] mb-2">Message*</label>
-                    <div class="flex mb-5">
-                        <textarea id="message" name="message" class="w-full border rounded-lg text-sm lg:text-base p-5 outline-none resize focus:border-red-500 transition-border duration-300 ease-in-out" required></textarea>
-                    </div>
-                    <input type="hidden" name="_next" value="https://www.histack.rs/en/successfully-sent">
-                    <button type="submit" class="inline-flex w-full mx-auto gap-2 mb-3 justify-center items-center bg-red-500 text-white text-sm lg:text-base py-4 px-8 rounded-lg font-semibold hover:bg-red-400 transition duration-300 shadow-2xl">
-                        Send message
-                    </button>
-                </form>
-                
+
+                <!-- Form -->
+                <div class="lg:col-span-7 xl:col-span-6">
+                    <form id="contactForm" action="https://formsubmit.co/histackdev@gmail.com" method="POST" class="rounded-3xl bg-white shadow-[0_6px_17px_rgba(0,0,0,0.05)] p-5 md:p-8 lg:p-10 text-[#333333]">
+                        <h2 class="text-[22px] lg:text-[28px] font-semibold leading-tight">Send an inquiry</h2>
+                        <p class="mt-2 mb-7 text-sm lg:text-base text-gray-500">Fields marked with an asterisk (*) are required.</p>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-5 gap-y-5">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold mb-2">Full name*</label>
+                                <input id="name" type="text" name="name" autocomplete="name" placeholder="Enter your full name" required class="w-full rounded-2xl border px-5 py-4 text-sm lg:text-base placeholder:text-gray-400 outline-none transition duration-200 focus:border-[#D81535] focus:bg-white focus:ring-2 focus:ring-[#D81535]/20">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-semibold mb-2">Email address*</label>
+                                <input id="email" type="email" name="email" autocomplete="email" placeholder="Enter your email address" required class="w-full rounded-2xl border px-5 py-4 text-sm lg:text-base placeholder:text-gray-400 outline-none transition duration-200 focus:border-[#D81535] focus:bg-white focus:ring-2 focus:ring-[#D81535]/20">
+                            </div>
+                            <div>
+                                <label for="company" class="block text-sm font-semibold mb-2">Your company <span class="font-normal text-gray-400 text-[length:inherit]">(optional)</span></label>
+                                <input id="company" type="text" name="company" autocomplete="organization" placeholder="Enter your company name" class="w-full rounded-2xl border px-5 py-4 text-sm lg:text-base placeholder:text-gray-400 outline-none transition duration-200 focus:border-[#D81535] focus:bg-white focus:ring-2 focus:ring-[#D81535]/20">
+                            </div>
+                            <div>
+                                <label for="phone-number" class="block text-sm font-semibold mb-2">Contact phone <span class="font-normal text-gray-400 text-[length:inherit]">(optional)</span></label>
+                                <input id="phone-number" type="tel" name="phone-number" autocomplete="tel" inputmode="tel" placeholder="Enter your phone number" class="w-full rounded-2xl border px-5 py-4 text-sm lg:text-base placeholder:text-gray-400 outline-none transition duration-200 focus:border-[#D81535] focus:bg-white focus:ring-2 focus:ring-[#D81535]/20">
+                            </div>
+                        </div>
+
+                        <fieldset class="mt-6">
+                            <legend class="block text-sm font-semibold mb-3">Inquiry type</legend>
+                            <div class="flex flex-wrap gap-2" id="serviceChips">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="service" value="General inquiry" data-key="general" class="peer sr-only" checked>
+                                    <span class="inline-flex items-center gap-2 rounded-full border border-red-100 bg-white px-4 py-2.5 text-sm lg:text-base font-semibold text-gray-600 transition-colors duration-200 hover:border-[#D81535]/40 peer-checked:border-[#D81535] peer-checked:bg-[#FDEFF1] peer-checked:text-[#D81535] peer-focus-visible:ring-2 peer-focus-visible:ring-[#D81535]/40"><i class="fal fa-comment-alt" aria-hidden="true"></i>General inquiry</span>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="service" value="Web development" data-key="web" class="peer sr-only">
+                                    <span class="inline-flex items-center gap-2 rounded-full border border-red-100 bg-white px-4 py-2.5 text-sm lg:text-base font-semibold text-gray-600 transition-colors duration-200 hover:border-[#D81535]/40 peer-checked:border-[#D81535] peer-checked:bg-[#FDEFF1] peer-checked:text-[#D81535] peer-focus-visible:ring-2 peer-focus-visible:ring-[#D81535]/40"><i class="fal fa-code" aria-hidden="true"></i>Web development</span>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="service" value="Digital product development" data-key="products" class="peer sr-only">
+                                    <span class="inline-flex items-center gap-2 rounded-full border border-red-100 bg-white px-4 py-2.5 text-sm lg:text-base font-semibold text-gray-600 transition-colors duration-200 hover:border-[#D81535]/40 peer-checked:border-[#D81535] peer-checked:bg-[#FDEFF1] peer-checked:text-[#D81535] peer-focus-visible:ring-2 peer-focus-visible:ring-[#D81535]/40"><i class="fal fa-cubes" aria-hidden="true"></i>Digital product development</span>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="service" value="Mobile app development" data-key="mobile" class="peer sr-only">
+                                    <span class="inline-flex items-center gap-2 rounded-full border border-red-100 bg-white px-4 py-2.5 text-sm lg:text-base font-semibold text-gray-600 transition-colors duration-200 hover:border-[#D81535]/40 peer-checked:border-[#D81535] peer-checked:bg-[#FDEFF1] peer-checked:text-[#D81535] peer-focus-visible:ring-2 peer-focus-visible:ring-[#D81535]/40"><i class="fal fa-mobile-alt" aria-hidden="true"></i>Mobile app development</span>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="service" value="E-commerce solutions" data-key="ecommerce" class="peer sr-only">
+                                    <span class="inline-flex items-center gap-2 rounded-full border border-red-100 bg-white px-4 py-2.5 text-sm lg:text-base font-semibold text-gray-600 transition-colors duration-200 hover:border-[#D81535]/40 peer-checked:border-[#D81535] peer-checked:bg-[#FDEFF1] peer-checked:text-[#D81535] peer-focus-visible:ring-2 peer-focus-visible:ring-[#D81535]/40"><i class="fal fa-shopping-cart" aria-hidden="true"></i>E-commerce solutions</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <div class="mt-6">
+                            <label for="budget" class="block text-sm font-semibold mb-2">Your budget</label>
+                            <div class="relative">
+                                <select id="budget" name="budget" class="w-full appearance-none rounded-2xl border px-5 py-4 pr-12 text-sm lg:text-base outline-none transition duration-200 focus:border-[#D81535] focus:bg-white focus:ring-2 focus:ring-[#D81535]/20">
+                                    <option value="Budget not defined">Budget not defined</option>
+                                    <option value="Less than €5,000">&lt; €5,000</option>
+                                    <option value="€5,000 – €10,000">€5,000 – €10,000</option>
+                                    <option value="€10,000 – €20,000">€10,000 – €20,000</option>
+                                    <option value="More than €20,000">€20,000+</option>
+                                </select>
+                                <i class="fal fa-chevron-down absolute right-5 top-1/2 -translate-y-1/2 text-[#333333] pointer-events-none" aria-hidden="true"></i>
+                            </div>
+                        </div>
+
+                        <div class="mt-6">
+                            <label for="message" class="block text-sm font-semibold mb-2">Message*</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Briefly describe your project, goals and expected timeline." class="w-full min-h-[140px] resize-y rounded-2xl border px-5 py-4 text-sm lg:text-base placeholder:text-gray-400 outline-none transition duration-200 focus:border-[#D81535] focus:bg-white focus:ring-2 focus:ring-[#D81535]/20"></textarea>
+                        </div>
+
+                        <label class="mt-6 flex items-start gap-3 cursor-pointer text-sm text-gray-500 leading-relaxed">
+                            <input type="checkbox" name="consent" value="Yes" required class="mt-0.5 w-5 h-5 shrink-0 rounded border-red-200 accent-[#D81534] cursor-pointer">
+                            <span class="text-[length:inherit]">I agree that HiStack may process the data from this form in order to respond to my inquiry. More information in the <a href="/en/resources/privacy-policy.html" class="font-semibold text-secondary-red text-[length:inherit] underline underline-offset-2 hover:text-[#333333] transition-colors duration-200">Privacy policy</a>.</span>
+                        </label>
+
+                        <!-- FormSubmit settings -->
+                        <input type="hidden" name="_next" value="https://www.histack.rs/en/successfully-sent.html">
+                        <input type="hidden" name="_subject" value="New message from histack.rs (Contact)">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+
+                        <button id="contactSubmit" type="submit" class="mt-7 inline-flex w-full items-center justify-center gap-2 bg-secondary-red text-white text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-[#333333] disabled:opacity-60 disabled:cursor-not-allowed transition duration-300 shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81534]/40 focus-visible:ring-offset-2">
+                            <span class="js-label text-[length:inherit]">Send message</span>
+                            <i class="far fa-long-arrow-right" aria-hidden="true"></i>
+                        </button>
+                        <p class="mt-4 text-center text-sm text-gray-500 text-[length:inherit]">Your data is protected in line with the GDPR.</p>
+                    </form>
                 </div>
             </div>
         </section>
-        <!-- Contact form 'id_cnt-f1' section end -->
+        <!-- Contact form 'id_cnt-f2' section end -->
 
         <!-- Section generated by: 'loading-pattern-id_7d2a.php' -->
-
-        <!-- Map iframe 'id_map-1' section start -->
-        <section>
+        <!-- Map 'id_map-2' section start -->
+        <section class="container mx-auto px-5 pb-1 lg:pb-10" aria-labelledby="mapTitle">
             <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
-            <div class="w-full h-[70vh] lg:h-[80vh] mt-6 mb-3 lg:mt-12 lg:mb-7">
-                <iframe
-                  class="w-full h-full shadow-[0_0_6px_rgba(0,0,0,0.15)] border"
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d23382.985273819762!2d20.424649921057156!3d44.814477535391454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x475a653ac48d5c81%3A0xabcecf68dad46576!2sHiStack!5e0!3m2!1sen!2srs!4v1773431930801!5m2!1sen!2srs"
-                  width="600"
-                  height="450"
-                  style="border:0;"
-                  allowfullscreen=""
-                  loading="lazy">
-                </iframe>
-              </div>
-              
+            <div class="relative overflow-hidden rounded-3xl border border-red-100">
+
+                <div class="relative overflow-hidden h-[320px] sm:h-[520px] lg:h-[580px]">
+
+                    <!-- Map fallback -->
+                    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,#FEF7F8_0%,#F8CBD4_100%)]" aria-hidden="true">
+                        <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[260px] h-[260px] sm:w-[420px] sm:h-[420px] rounded-full border-[18px] border-white/50"></span>
+                        <span class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[440px] h-[440px] sm:w-[720px] sm:h-[720px] rounded-full border-[18px] border-white/30"></span>
+                    </div>
+
+                    <!-- Map: OpenStreetMap embed -->
+                    <iframe id="belgradeMap" title="Map of Belgrade" src="https://www.openstreetmap.org/export/embed.html?bbox=20.27%2C44.73%2C20.63%2C44.90&amp;layer=mapnik" loading="lazy" referrerpolicy="no-referrer" tabindex="-1" aria-hidden="true" class="absolute -left-16 -top-20 w-[calc(100%+8rem)] h-[calc(100%+10rem)] max-w-none border-0 pointer-events-none grayscale contrast-[1.05] opacity-0 transition-opacity duration-700" onload="this.classList.remove('opacity-0')"></iframe>
+                    <div class="absolute inset-0 mix-blend-multiply pointer-events-none" aria-hidden="true"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-white/30 via-transparent to-white/10 pointer-events-none" aria-hidden="true"></div>
+
+                    <!-- Map pin -->
+                    <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center pointer-events-none" aria-hidden="true">
+                        <span class="mb-3 rounded-full bg-white px-4 py-1.5 text-sm lg:text-base font-semibold text-[#333333] shadow-xl">Belgrade</span>
+                        <span class="relative flex w-5 h-5">
+                            <span class="absolute inline-flex w-full h-full rounded-full bg-secondary-red opacity-50 animate-ping motion-reduce:animate-none"></span>
+                            <span class="absolute -inset-4 rounded-full bg-[#D81535]/10"></span>
+                            <span class="relative inline-flex w-5 h-5 rounded-full bg-secondary-red border-[3px] border-white shadow-lg"></span>
+                        </span>
+                    </div>
+
+                    <p class="absolute right-2 bottom-1.5 z-10 rounded bg-white/70 px-1.5 py-0.5 text-[10px] leading-none text-gray-500 backdrop-blur-sm">
+                        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" class="hover:text-[#D81535]">© OpenStreetMap</a>
+                    </p>
+                </div>
+
+                <!-- Info card -->
+                <div class="relative z-10 m-3 sm:m-0 sm:absolute sm:left-6 sm:bottom-6 lg:left-8 lg:bottom-8 sm:max-w-sm rounded-2xl bg-white/90 backdrop-blur-md border border-white lg:shadow-xl p-5 lg:p-6 text-[#333333]">
+                    <h2 id="mapTitle" class="text-[20px] lg:text-[24px] font-semibold leading-tight">We operate from Belgrade</h2>
+                    <p class="mt-2 text-sm lg:text-base text-gray-500 leading-relaxed">We work with clients in person and remotely. Consultations are scheduled in advance.</p>
+                    <p class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
+                        <span class="inline-flex items-center gap-2 font-semibold"><i class="fal fa-clock text-secondary-red" aria-hidden="true"></i>Belgrade <span data-belgrade-time>--:--</span></span> <span class="inline-flex items-center gap-2 text-gray-500"><span data-belgrade-dot class="w-2 h-2 rounded-full bg-gray-300" aria-hidden="true"></span><span data-belgrade-status>Working hours: 09:00 – 17:00</span></span>
+                    </p>
+                </div>
+            </div>
         </section>
-        <!-- Map iframe 'id_map-1' section end -->
+        <!-- Map 'id_map-2' section end -->
+
+        <script>
+        (function () {
+            'use strict';
+
+            /* ---------- Form: service prefill (?service=web|products|mobile|ecommerce) + submit state ---------- */
+            var form = document.getElementById('contactForm');
+            if (form) {
+                var wanted = new URLSearchParams(window.location.search).get('service');
+                if (wanted) {
+                    var chip = form.querySelector('input[name="service"][data-key="' + wanted.replace(/[^a-z-]/gi, '') + '"]');
+                    if (chip) chip.checked = true;
+                }
+                var btn = document.getElementById('contactSubmit');
+                var label = btn.querySelector('.js-label');
+                var idleText = label.textContent;
+                form.addEventListener('submit', function () {
+                    btn.disabled = true;
+                    label.textContent = 'Sending…';
+                });
+                // Re-enable the button after back navigation
+                window.addEventListener('pageshow', function (e) {
+                    if (e.persisted) { btn.disabled = false; label.textContent = idleText; }
+                });
+            }
+
+            /* ---------- Live Belgrade time + availability (Mon-Fri 09:00-17:00) ---------- */
+            var timeEls = document.querySelectorAll('[data-belgrade-time]');
+            var statusEls = document.querySelectorAll('[data-belgrade-status]');
+            var dotEls = document.querySelectorAll('[data-belgrade-dot]');
+            function updateBelgrade() {
+                try {
+                    var now = new Date();
+                    var parts = new Intl.DateTimeFormat('en-GB', {
+                        timeZone: 'Europe/Belgrade', hour: '2-digit', minute: '2-digit', hour12: false, weekday: 'short'
+                    }).formatToParts(now);
+                    var get = function (t) { return (parts.filter(function (p) { return p.type === t; })[0] || {}).value; };
+                    var hh = parseInt(get('hour'), 10) % 24, mm = get('minute'), wd = get('weekday');
+                    var open = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'].indexOf(wd) !== -1 && hh >= 9 && hh < 17;
+                    timeEls.forEach(function (el) { el.textContent = (hh < 10 ? '0' : '') + hh + ':' + mm; });
+                    statusEls.forEach(function (el) { el.textContent = open ? 'We are available now' : 'Outside working hours'; });
+                    dotEls.forEach(function (el) {
+                        el.classList.toggle('bg-emerald-500', open);
+                        el.classList.toggle('bg-gray-300', !open);
+                    });
+                } catch (e) { /* keep static text */ }
+            }
+            updateBelgrade();
+            setInterval(updateBelgrade, 30000);
+        })();
+        </script>
 
     </main>
 
-    <!-- Section generated by: 'load-footer-primary.php' -->
-    <!-- Footer Primary section start -->
+    <!-- Section generated by: 'load-footer-secondary.php' -->
+    <!-- Footer secondary section start -->
     <footer class="container mx-auto py-3 md:py-4 px-5">
         <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
-        <div class="flex flex-wrap justify-between items-center border-b-[1px] border-[#333333] border-opacity-10 pb-8 pt-5 lg:pt-12 xl:pb-[50px] gap-5">
-            <div class="flex-1 text-[#333333]">
-                <h3 class="text-[18px] lg:text-[22px] font-semibold">Subscribe to our newsletter</h3>
-                <p class="text-sm lg:text-[15px] text-gray-500">Sign up to stay up to date with the latest news, promotions, and events.</p>
+
+        <!-- Newsletter -->
+        <div class="mt-10 lg:mt-14 flex flex-col lg:flex-row lg:items-center justify-between gap-5 lg:gap-10 rounded-3xl border border-red-100 px-6 py-7 lg:px-10 lg:py-9">
+            <div class="lg:max-w-xl text-[#333333]">
+                <h3 class="text-[18px] lg:text-[22px] font-semibold">
+                    Subscribe to our newsletter
+                    <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
+                </h3>
+                <p class="mt-3 text-sm lg:text-base text-gray-500">Stay up to date with our latest news, offers and events.</p>
             </div>
-            <form action="https://formsubmit.co/histackdev@gmail.com" method="POST" class="relative w-full lg:w-[50%] xl:w-[35%]">
-              <input type="email" name="email" required placeholder="Enter your email address" class="w-full bg-transparent border-2 text-sm lg:text-[15px] border-red-500 rounded-full py-4 px-7 pr-16">
-              <button type="submit" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-red-500 text-white text-sm lg:text-[15px] rounded-full py-3 px-4 transition duration-300 hover:bg-[#333333]">
-                  Subscribe <i class="fa fa-paper-plane ml-2"></i>
-              </button>
-            </form>
-        </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-8 border-b-[1px] border-[#333333] border-opacity-10 py-8 xl:py-[50px]">
-            <div class="text-[#333333] 2xl:w-[80%] space-y-5">
-              <img src="../wp-content/uploads/2025/01/histack-red-logo-v2.png" loading="lazy" alt="HiStack Footer Logo" class="h-12 w-auto">
-              <p class="text-sm lg:text-[15px] text-gray-500">HiStack – The best digital solutions to move you forward.</p>
-              <ul class="space-y-2 lg:space-y-4">
-                <li class="flex items-center space-x-4">
-                    <i class="fal fa-envelope text-red-500 text-[24px]"></i>
-                    <a href="mailto:contact@histack.rs" class="text-sm lg:text-[15px] text-gray-500 hover:text-black transition-all duration-200">contact@histack.rs</a>
-                 </li>
-                <li class="flex items-center space-x-4">
-                    <i class="fal fa-calendar-alt text-red-500 text-[24px]"></i>
-                    <a href="https://calendly.com/histackdev" target="_blank" class="text-sm lg:text-[15px] text-gray-500 hover:text-black transition-all duration-200">Book a meeting</a>
-                </li>
-                <li class="flex items-center space-x-4">
-                  <i class="fal fa-map-marker-alt text-red-500 text-[24px]"></i>
-                  <a href="https://maps.app.goo.gl/n3nkNkwoLhZ98NR28" target="_blank" class="text-sm lg:text-[15px] text-gray-500 hover:text-black transition-all duration-200">Business center<br> UŠĆE Tower Two, Belgrade</a>
-                </li>
-                <li class="flex items-center space-x-4">
-                  <i class="fal fa-clock text-red-500 text-[24px]"></i>
-                  <a href="https://maps.app.goo.gl/n3nkNkwoLhZ98NR28" target="_blank" class="text-sm lg:text-[15px] text-gray-500 hover:text-black transition-all duration-200">09:00 - 17:00<br>Monday – Friday</a>
-                </li>
-              </ul>
-            </div>
-            <div>
-              <h3 class="text-[18px] lg:text-[22px] text-[#333333] font-semibold mb-3 lg:mb-5">Useful links</h3>
-              <ul class="space-y-2 lg:space-y-4 text-gray-500">
-                <li><a href="/en/our-services.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Our services</a></li>
-                <li><a href="/en/our-projects.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Our projects</a></li>
-                <li><a href="/en/histack-foundation.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">HiStack Foundation</a></li>
-                <li><a href="/en/pricing-and-packages.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Pricing</a></li>
-                <li><a href="/en/support.html#faq" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">FAQ</a></li>
-                <li><a href="https://calendly.com/histackdev" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Consultations <i class="fal fa-external-link ml-1"></i></a></li>
-              </ul>
-            </div>
-            <div>
-              <h3 class="text-[18px] lg:text-[22px] text-[#333333] font-semibold mb-3 lg:mb-5">Our services</h3>
-              <ul class="space-y-2 lg:space-y-4 text-gray-500">
-                <li><a href="/en/web-design-development.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Web design and development</a></li>
-                <li><a href="/en/wordpress-development.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">WordPress development</a></li>
-                <li><a href="/en/ecommerce-solutions.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">E-commerce</a></li>
-                <li><a href="/en/seo-digital-marketing.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">SEO and digital marketing</a></li>
-                <li><a href="/en/platform-user-guide.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">HiStack guide: Platform</a></li>
-                <li><a href="/en/collaboration-guide.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">HiStack guide: Collaboration</a></li>
-              </ul>
-            </div>
-            <div>
-              <h3 class="text-[18px] lg:text-[22px] text-[#333333] font-semibold mb-3 lg:mb-5">Legal resources</h3>
-              <ul class="space-y-2 lg:space-y-4 text-gray-500">
-                <li><a href="/en/terms-of-use.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Terms of use</a></li>
-                <li><a href="/en/privacy-policy.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Privacy policy</a></li>
-                <li><a href="/en/cookies.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Cookies</a></li>
-                <li><a href="/en/legal-information.html" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Legal information</a></li>
-                <li><a href="https://gdpr-info.eu/" target="_blank" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">GDPR <i class="fal fa-external-link ml-1"></i></a></li>
-                <li><a href="https://eur-lex.europa.eu/eli/reg/2021/23/oj/eng" target="_blank" class="text-sm lg:text-[15px] hover:text-black transition-all duration-200">Reg. (EU) <span id="year" class="text-sm lg:text-[15px]"></span> <i class="fal fa-external-link ml-1"></i></a></li>
-              </ul>
-            </div>
-            <div>
-              <h3 class="text-[18px] lg:text-[22px] text-[#333333] font-semibold mb-1 lg:mb-2">Documentation</h3>
-              <ul class="space-y-2 mb-7">
-                <li class="flex">
-                    <a href="../wp-content/uploads/pdfs/interni-standard-kvaliteta.pdf" download="interni-standard-kvaliteta.pdf" class="self-start flex items-center border-2 border-red-500 rounded-full py-2 pl-4 pr-5 bg-transparent text-gray-500 hover:bg-[#333333] hover:text-white hover:border-transparent transition-all duration-200">
-                        <img src="../wp-content/uploads/2025/01/files-icon-png-10.png" loading="lazy" alt="File Icon" class="h-8 lg:h-11 mr-2">
-                        <div>
-                          <div class="text-left text-[10px] lg:text-[13px]">Download file (PDF)</div>
-                          <div class="text-left text-sm lg:text-[15px]">Internal standards (SRB)</div>
-                        </div>
-                    </a>              
-                </li>
-                <li class="flex">
-                    <a href="../wp-content/uploads/pdfs/tehnicka-usaglasenost.pdf" download="tehnicka-usaglasenost.pdf" class="self-start flex items-center border-2 border-red-500 rounded-full py-2 pl-4 pr-5 bg-transparent text-gray-500 hover:bg-[#333333] hover:text-white hover:border-transparent transition-all duration-200">
-                        <img src="../wp-content/uploads/2025/01/files-icon-png-10.png" loading="lazy" alt="File Icon" class="h-8 lg:h-11 mr-2">
-                        <div>
-                          <div class="text-left text-[10px] lg:text-[13px]">Download file (PDF)</div>
-                          <div class="text-left text-sm lg:text-[15px]">Technical compliance (SRB)</div>
-                        </div>
-                    </a>
-                </li>
-              </ul>
-              <h3 class="text-[18px] lg:text-[22px] text-[#333333] font-semibold mb-1 lg:mb-2">Social media</h3>
-              <div class="flex gap-x-2">
-                <a href="https://www.instagram.com/histack.rs/" target="_blank" class="group w-12 h-12 border-2 border-red-500 rounded-full flex items-center justify-center bg-transparent hover:bg-[#333333] hover:border-transparent transition-all">
-                    <i class="fab fa-instagram text-[20px] text-red-500 group-hover:text-white"></i>
-                </a>
-                <a href="https://www.facebook.com/people/HiStack-Development/pfbid02m2bfaPQEZFR4rDbjxqGkSgd21cwaEBZk6oy1v8HE4SnzW11aJJ6PZ6kLRB7uT4gKl/" target="_blank" class="group w-12 h-12 border-2 border-red-500 rounded-full flex items-center justify-center bg-transparent hover:bg-[#333333] hover:border-transparent transition-all duration-200">
-                    <i class="fab fa-facebook text-[20px] text-red-500 group-hover:text-white"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/histack-development/" target="_blank" class="group w-12 h-12 border-2 border-red-500 rounded-full flex items-center justify-center bg-transparent hover:bg-[#333333] hover:border-transparent transition-all duration-200">
-                    <i class="fab fa-linkedin-in text-[20px] text-red-500 group-hover:text-white"></i>
-                </a>
-              </div>
+            <div class="w-full lg:w-[48%] xl:w-[40%]">
+                <form action="https://formsubmit.co/histackdev@gmail.com" method="POST" class="flex flex-col sm:flex-row gap-3">
+                    <input type="email" name="email" required placeholder="Enter your email address" aria-label="Email address" autocomplete="email"
+                      class="flex-1 min-w-0 bg-transparent border-2 border-secondary-red rounded-full py-3.5 px-6 text-sm lg:text-base text-[#333333] placeholder:text-gray-400 outline-none focus:outline-none focus:ring-4 focus:ring-[#D81535]/15 transition-shadow duration-200">
+                    <button type="submit" class="inline-flex items-center justify-center bg-secondary-red text-white text-sm lg:text-base font-semibold rounded-full py-3.5 px-7 transition duration-300 hover:bg-red-400 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#D81535]/25">
+                        Subscribe <i class="fa fa-paper-plane ml-2" aria-hidden="true"></i>
+                    </button>
+                </form>
+                <p class="mt-3 text-xs lg:text-sm text-gray-400">By subscribing, you accept the <a href="/en/resources/privacy-policy.html" class="text-xs lg:text-sm underline underline-offset-2 hover:text-[#D81535] transition-colors duration-200">Privacy policy</a>. You can unsubscribe at any time.</p>
             </div>
         </div>
-        <div class="text-left text-gray-500 pt-5 pb-14 lg:pt-7 lg:pb-5 xl:pt-10">
-            <p class="text-sm">© <span id="year" class="text-sm"></span> HiStack. All rights reserved. HiStack is a trademark or service mark in Serbia and elsewhere. Names and logos of projects or companies used on this website are the property of their respective owners. Our websites may contain links to other sites and third-party resources. Executive Director – Marko Lazić.</p>
-        </div>          
+
+        <!-- Main grid -->
+        <div class="grid grid-cols-2 lg:grid-cols-12 gap-x-6 gap-y-10 py-10 xl:py-14">
+
+            <!-- Brand + contact -->
+            <div class="col-span-2 lg:col-span-12 xl:col-span-3 text-[#333333]">
+                <img src="/wp-content/uploads/2025/01/histack-red-logo-v2.png" loading="lazy" alt="HiStack" class="h-12 w-auto">
+                <p class="mt-4 text-sm lg:text-base text-gray-500 max-w-xs">A digital partner for building websites, digital products, mobile apps and online stores.</p>
+                <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 gap-x-8 gap-y-3 lg:gap-y-4">
+                    <li class="flex items-center gap-3 text-sm lg:text-base">
+                        <span class="flex shrink-0 items-center justify-center w-10 h-10 rounded-full bg-[#FDEFF1] text-secondary-red text-[18px]"><i class="fal fa-envelope text-lg" aria-hidden="true"></i></span>
+                        <a href="mailto:contact@histack.rs" class="text-sm lg:text-base text-gray-500 hover:text-[#D81535] transition-colors duration-200 break-all">contact@histack.rs</a>
+                    </li>
+                    <li class="flex items-center gap-3 text-sm lg:text-base">
+                        <span class="flex shrink-0 items-center justify-center w-10 h-10 rounded-full bg-[#FDEFF1] text-secondary-red text-[18px]"><i class="fal fa-calendar-alt text-lg" aria-hidden="true"></i></span>
+                        <a href="https://calendly.com/histackdev" target="_blank" rel="noopener noreferrer" class="text-sm lg:text-base text-gray-500 hover:text-[#D81535] transition-colors duration-200">Book a meeting</a>
+                    </li>
+                    <li class="flex items-center gap-3 text-sm lg:text-base">
+                        <span class="flex shrink-0 items-center justify-center w-10 h-10 rounded-full bg-[#FDEFF1] text-secondary-red text-[18px]"><i class="fal fa-map-marker-alt text-lg" aria-hidden="true"></i></span>
+                        <span class="text-sm lg:text-base text-gray-500">Belgrade, Serbia</span>
+                    </li>
+                    <li class="flex items-center gap-3 text-sm lg:text-base">
+                        <span class="flex shrink-0 items-center justify-center w-10 h-10 rounded-full bg-[#FDEFF1] text-secondary-red text-[18px]"><i class="fal fa-clock text-lg" aria-hidden="true"></i></span>
+                        <span class="text-sm lg:text-base text-gray-500">09:00 – 17:00<br><span class="text-sm lg:text-base">Monday – Friday</span></span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Useful links -->
+            <div class="lg:col-span-3 xl:col-span-2">
+                <h3 class="text-[18px] lg:text-[22px] text-[#333333] mb-4 lg:mb-6 font-semibold">
+                    Useful links
+                    <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
+                </h3>
+                <ul class="space-y-3 lg:space-y-4 text-gray-500">
+                    <li class="text-sm lg:text-base"><a href="/en/about.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">About us</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/projects/" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Projects</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/digi-world/" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Digi World</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/resources/collaboration-process.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Collaboration process</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/resources/foundation.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">HiStack Foundation</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/resources/careers.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Careers</a></li>
+                </ul>
+            </div>
+
+            <!-- Our services -->
+            <div class="lg:col-span-3 xl:col-span-2">
+                <h3 class="text-[18px] lg:text-[22px] text-[#333333] mb-4 lg:mb-6 font-semibold">
+                    Our services
+                    <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
+                </h3>
+                <ul class="space-y-3 lg:space-y-4 text-gray-500">
+                    <li class="text-sm lg:text-base"><a href="/en/services/web-development.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Web development</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/services/digital-product-development.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Digital products</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/services/mobile-app-development.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Mobile apps</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/services/ecommerce-solutions.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">E-commerce</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/services/" class="inline-flex items-center gap-2 text-sm lg:text-base font-semibold text-secondary-red hover:text-[#333333] transition-colors duration-200">All services <i class="far fa-long-arrow-right text-sm" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+
+            <!-- Legal resources -->
+            <div class="lg:col-span-3 xl:col-span-2">
+                <h3 class="text-[18px] lg:text-[22px] text-[#333333] mb-4 lg:mb-6 font-semibold">
+                    Legal resources
+                    <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
+                </h3>
+                <ul class="space-y-3 lg:space-y-4 text-gray-500">
+                    <li class="text-sm lg:text-base"><a href="/en/resources/terms-of-use.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Terms of use</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/resources/privacy-policy.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Privacy policy</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/resources/cookie-policy.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Cookie policy</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/resources/legal-information.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">Legal information</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/resources/eu-integration.html" class="text-sm lg:text-base hover:text-[#D81535] transition-colors duration-200">EU integration</a></li>
+                    <li class="text-sm lg:text-base"><a href="/en/resources/" class="inline-flex items-center gap-2 text-sm lg:text-base font-semibold text-secondary-red hover:text-[#333333] transition-colors duration-200">All resources <i class="far fa-long-arrow-right text-sm" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+
+            <!-- Documentation + social media -->
+            <div class="col-span-2 lg:col-span-3 xl:col-span-3">
+                <h3 class="text-[18px] lg:text-[22px] text-[#333333] mb-4 lg:mb-6 font-semibold">
+                    Documentation
+                    <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
+                </h3>
+                <ul class="grid grid-cols-1 min-[360px]:grid-cols-2 lg:grid-cols-1 gap-3">
+                    <li class="text-sm lg:text-base">
+                        <a href="/wp-content/uploads/pdfs/en/internal-quality-standard.pdf" download="internal-quality-standard.pdf" class="group flex h-full items-center gap-3 rounded-2xl border border-[#333333]/10 p-3 hover:border-[#D81535] transition-colors duration-200">
+                            <span class="flex shrink-0 items-center justify-center w-11 h-11 rounded-xl bg-[#FDEFF1] text-secondary-red text-[20px] group-hover:bg-[#D81535] group-hover:text-white transition-colors duration-200"><i class="fal fa-file-pdf text-xl" aria-hidden="true"></i></span>
+                            <span class="min-w-0 flex-1">
+                                <span class="block text-sm lg:text-base font-semibold text-[#333333] leading-tight">Internal standard</span> <span class="block text-xs lg:text-[13px] text-gray-500">PDF document</span>
+                            </span>
+                            <i class="fal fa-arrow-down-to-line hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li class="text-sm lg:text-base">
+                        <a href="/wp-content/uploads/pdfs/en/technical-compliance.pdf" download="technical-compliance.pdf" class="group flex h-full items-center gap-3 rounded-2xl border border-[#333333]/10 p-3 hover:border-[#D81535] transition-colors duration-200">
+                            <span class="flex shrink-0 items-center justify-center w-11 h-11 rounded-xl bg-[#FDEFF1] text-secondary-red text-[20px] group-hover:bg-[#D81535] group-hover:text-white transition-colors duration-200"><i class="fal fa-file-pdf text-xl" aria-hidden="true"></i></span>
+                            <span class="min-w-0 flex-1">
+                                <span class="block text-sm lg:text-base font-semibold text-[#333333] leading-tight">Technical compliance</span> <span class="block text-xs lg:text-[13px] text-gray-500">PDF document</span>
+                            </span>
+                            <i class="fal fa-arrow-down-to-line hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+
+                <h3 class="text-[18px] lg:text-[22px] text-[#333333] mt-8 mb-4 lg:mb-6 font-semibold">
+                    Social media
+                    <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
+                </h3>
+                <div class="flex flex-wrap gap-3">
+                    <a href="https://www.instagram.com/histack.rs/" target="_blank" rel="noopener noreferrer" aria-label="HiStack on Instagram (opens in a new tab)"
+                      class="group inline-flex items-center gap-2 h-11 px-5 rounded-full border border-[#333333]/10 text-sm lg:text-base font-semibold text-[#333333] hover:bg-[#D81534] hover:border-[#D81534] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81534]/40 transition-all duration-200"> <i class="fab fa-instagram text-[18px] text-secondary-red group-hover:text-white transition-colors duration-200" aria-hidden="true"></i> Instagram </a> <a href="https://www.linkedin.com/in/histack-development/" target="_blank" rel="noopener noreferrer" aria-label="HiStack on LinkedIn (opens in a new tab)"
+                      class="group inline-flex items-center gap-2 h-11 px-5 rounded-full border border-[#333333]/10 text-sm lg:text-base font-semibold text-[#333333] hover:bg-[#D81534] hover:border-[#D81534] hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81534]/40 transition-all duration-200"> <i class="fab fa-linkedin-in text-[18px] text-secondary-red group-hover:text-white transition-colors duration-200" aria-hidden="true"></i> LinkedIn </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="border-t border-[#333333]/10 text-[#333333] pt-6 pb-14 lg:pb-5 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 sm:gap-6">
+                <p class="text-sm text-gray-500">© <span id="year" class="text-sm"></span> HiStack. All rights reserved.</p>
+                <p class="text-sm text-gray-500">Chief Executive Officer – Marko Lazić.</p>
+            </div>
+            <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-3 lg:gap-10">
+                <p class="text-[13px] text-gray-400 max-w-5xl">HiStack is a trademark or service mark in Serbia and other countries. Names and logos of projects or companies used on this website are the property of their respective owners. Our web pages may contain links to other websites and third-party resources.</p>
+                <!-- Opens the cookie settings window (main.js, section 16) -->
+                <button type="button" data-cookie-settings class="self-start lg:self-auto shrink-0 inline-flex items-center gap-2 text-sm lg:text-base font-semibold text-secondary-red hover:text-[#333333] transition-colors duration-200">
+                    <i class="far fa-sliders-h text-sm lg:text-base" aria-hidden="true"></i>
+                    <span class="text-sm lg:text-base">Cookie settings</span>
+                </button>
+            </div>
+        </div>
     </footer>
-    <!-- Footer Primary section end -->
+    <!-- Footer secondary section end -->
 
     <!-- Modules generated by: 'modules-loader_ext-pattern-id_7d2a.php' -->
-    <!-- fullscreen overlay -->
+    <!-- Fullscreen overlay -->
     <div id="header-black-overlay-on-hover" class="fixed inset-0 bg-black bg-opacity-50 opacity-0 pointer-events-none transition-opacity duration-300 z-10"></div>
     <!-- Scroll to top start -->
-     <button id="scroll-to-top-button" class="rounded-full shadow-xl bg-red-500 w-12 h-12 lg:w-14 lg:h-14 fixed bottom-5 right-5 z-40 opacity-0 pointer-events-none transition-opacity">
-      <i class="far fa-chevron-up text-white"></i>
+    <button type="button" id="scroll-to-top-button" aria-label="Back to top of the page" title="Back to top"
+            class="fixed z-40 flex items-center justify-center w-12 h-12 lg:w-14 lg:h-14 rounded-full bg-secondary-red text-white shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81534]/40 focus-visible:ring-offset-2">
+      <!-- Scroll progress ring -->
+      <svg class="absolute inset-0 w-full h-full -rotate-90 pointer-events-none" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <circle cx="24" cy="24" r="22" stroke="rgba(255,255,255,0.25)" stroke-width="2"></circle>
+        <circle class="stt-progress" cx="24" cy="24" r="22" stroke="#fff" stroke-width="2" stroke-linecap="round"></circle>
+      </svg>
+      <i class="far fa-chevron-up relative text-white" aria-hidden="true"></i>
     </button>
     <!-- Scroll to top end -->
-
-    <!-- Custom JS -->
-    <script src="../wp-content/themes/HiStack/main.js"></script>
      
-    <!-- Default Statcounter code for HiStack https://www.histack.rs -->
-    <script type="text/javascript">
-    var sc_project=13140097; 
-    var sc_invisible=1; 
-    var sc_security="eb38c2e1"; 
-    </script>
-    <script type="text/javascript"
-    src="https://www.statcounter.com/counter/counter.js" async></script>
-    <noscript><div class="statcounter"><a title="Web Analytics Made Easy -
-    Statcounter" href="https://statcounter.com/" target="_blank"><img
-    class="statcounter" src="https://c.statcounter.com/13140097/0/eb38c2e1/1/"
-    alt="Web Analytics Made Easy - Statcounter"
-    referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
-    <!-- End of Statcounter Code -->
+    <!-- Custom JS -->
+    <script src="/wp-content/themes/HiStack/main.js"></script>
+     
+    <!-- Statcounter is loaded by main.js only after cookie consent (section 16) -->
+    <!-- Cloudflare Web Analytics (cookieless) -->
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "7dab819029d94d6db3379afd4c465c7b"}'></script>
+    <!-- End Cloudflare Web Analytics -->
 
 </body>
-
 </html>

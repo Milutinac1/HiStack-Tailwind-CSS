@@ -1,39 +1,49 @@
-function animateCounter(el) {
-  const target = parseInt(el.getAttribute('data-target'), 10);
-  const prefix = el.getAttribute('data-prefix') || '';
-  const suffix = el.getAttribute('data-suffix') || el.textContent.replace(/[0-9]/g, '');
-  const duration = 2000;
-  const frameDuration = 1000 / 60;
-  const totalFrames = Math.round(duration / frameDuration);
-  let frame = 0;
+/*!
+ * HiStack Theme - Counter-up
+ * Version:     2.0.0
+ * Description: Animated counters for elements with [data-target].
+ * License:     Proprietary. Copyright (c) 2025-2026 HiStack. All rights reserved.
+ */
+(function () {
+  var counters = document.querySelectorAll('[data-target]');
+  if (!counters.length || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const counter = setInterval(() => {
-    frame++;
+  var DURATION = 2000;
 
-    const progress = Math.min(frame / totalFrames, 1);
-    const currentCount = Math.round(target * progress);
+  function parts(el) {
+    return {
+      target: parseInt(el.getAttribute('data-target'), 10) || 0,
+      prefix: el.getAttribute('data-prefix') || '',
+      suffix: el.getAttribute('data-suffix') || ''
+    };
+  }
 
-    el.textContent = `${prefix}${currentCount}${suffix}`;
+  function animateCounter(el) {
+    var p = parts(el);
+    var start = null;
 
-    if (progress >= 1) {
-      clearInterval(counter);
+    function step(now) {
+      if (start === null) start = now;
+      var progress = Math.min((now - start) / DURATION, 1);
+      el.textContent = p.prefix + Math.round(p.target * progress) + p.suffix;
+      if (progress < 1) requestAnimationFrame(step);
     }
-  }, frameDuration);
-}
+    requestAnimationFrame(step);
+  }
 
-const counters = document.querySelectorAll('[data-target]');
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        animateCounter(entry.target);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.5 });
 
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      animateCounter(entry.target);
-      observer.unobserve(entry.target);
-    }
+  Array.prototype.forEach.call(counters, function (el) {
+    var p = parts(el);
+    el.textContent = p.prefix + '0' + p.suffix; // start value for the animation
+    observer.observe(el);
   });
-}, {
-  threshold: 0.5,
-});
-
-counters.forEach(counter => {
-  observer.observe(counter);
-});
+})();

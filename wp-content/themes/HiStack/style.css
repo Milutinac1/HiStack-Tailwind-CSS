@@ -1,29 +1,32 @@
 /*!
-Theme Name: HiStack Auto-Gen Platform
-Theme URI: https://histack.rs/
-Author: HiStack Corporation
-Author URI: https://histack.rs/
-Description: An automated web platform developed and maintained by HiStack Corporation.
-Version: 10.10.02
-Tested up to: 10.10.02
-Requires PHP: 8.3
-License: GNU General Public License v2 or later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: histack
-Tags: auto-gen, automation, custom-animation, custom-logo, custom-design
+Theme Name:        HiStack
+Theme URI:         https://www.histack.rs/
+Author:            HiStack
+Author URI:        https://www.histack.rs/
+Description:       Proprietary WordPress theme of the HiStack website, designed and engineered in-house. Built on PHP, semantic HTML5, Tailwind CSS and dependency-free vanilla JavaScript, it delivers a bilingual (Serbian and English) experience with a responsive layout for desktop, tablet and mobile, a modular component system, interactive product previews and a performance-focused front end. Search visibility is supported through Schema.org structured data, Open Graph metadata and hreflang language mapping.
+Version:           2.0.0
+Requires at least: 6.5
+Requires PHP:      8.1
+License:           Proprietary
+License URI:       https://www.histack.rs/resursi/uslovi-koriscenja.html
+Text Domain:       histack
+Tags:              custom-design, responsive-layout, bilingual, custom-animations, custom-logo, custom-menu, mega-menu
 
-© 2025 HiStack Corporation. All rights reserved.
-This theme is licensed under the GNU General Public License v2.  
-However, certain components, modifications, and proprietary extensions  
-are additionally protected under the HiStack Secure License (HSL).  
+Copyright (c) 2025-2026 HiStack. All rights reserved.
 
-Any unauthorized distribution, modification, or reproduction of proprietary elements,  
-in whole or in part, is strictly prohibited.  
+This theme, including its design, source code, graphics and documentation, is proprietary
+and was developed exclusively for www.histack.rs. It is not distributed, sold or licensed
+for use on any other website. Copying, modifying, redistributing or reusing any part of it,
+in whole or in part, without prior written permission is strictly prohibited.
 
-This theme is an exclusive product of HiStack Corporation and is protected by  
-intellectual property laws. Any violation of the license terms may result in legal action.
+Unauthorized use constitutes an infringement of intellectual property rights and may result
+in legal action.
 
-For licensing inquiries, please contact us.
+Third-party components remain subject to their respective licenses:
+Tailwind CSS (MIT License), Swiper (MIT License), Titillium Web (SIL Open Font License 1.1),
+Font Awesome (Font Awesome license terms).
+
+Contact: contact@histack.rs
 */
 
 
@@ -485,9 +488,6 @@ body.no-scroll {
   .portfolio-scrollbar .swiper-scrollbar-drag { position: absolute; left: 0; top: 50%; height: 4px; margin-top: -2px; border-radius: 9999px; background: #D81534; cursor: grab; }
 
 
-/* Shared image ratio used ONLY between md and lg (featured card + last card). Set it to the photo's real ratio (e.g. 4 / 3) for zero cropping. */
-          .media-section { --media-ratio: 1 / 1; }
-
           /* Make links and highlighted spans inside headings inherit the heading's size/weight/line-height */
           .media-section h3 a,
           .media-section h3 span { font: inherit; }
@@ -504,12 +504,6 @@ body.no-scroll {
           .media-card:hover .media-title { color: #D81534; }
           .media-card .media-more i { transition: transform .3s ease; }
           .media-card:hover .media-more i { transform: translateX(2px); }
-
-          /* md to lg only: featured and last card use the same image ratio and crop */
-          @media (min-width: 768px) and (max-width: 1023.98px) {
-            .media-section .media-feature-img,
-            .media-section .media-last-img { aspect-ratio: var(--media-ratio); object-fit: cover; }
-          }
 
           @media (prefers-reduced-motion: reduce) {
             .media-card, .media-card * { transition: none !important; }
@@ -654,3 +648,137 @@ body.no-scroll {
             .hs-marquee-track { animation: hs-marquee 40s linear infinite; }
             .hs-marquee:hover .hs-marquee-track { animation-play-state: paused; }
             @media (prefers-reduced-motion: reduce) { .hs-marquee-track { animation: none; } }
+
+/* Reveal animations (main.js section 17)
+   Elements with [data-reveal] (or the children of [data-reveal-stagger]) fade in and rise slightly
+   when they enter the viewport. The rules apply only while <html> has .hs-reveal-on and are removed
+   per element (.reveal-done) after the animation, so hover transitions keep working. */
+.hs-reveal-on [data-reveal]:not(.reveal-done),
+.hs-reveal-on [data-reveal-stagger] > :not(.reveal-done) {
+  opacity: 0;
+  transform: translate3d(0, 20px, 0);
+  transition: opacity .9s cubic-bezier(.16, 1, .3, 1) var(--reveal-delay, 0ms),
+              transform .9s cubic-bezier(.16, 1, .3, 1) var(--reveal-delay, 0ms);
+}
+.hs-reveal-on [data-reveal="zoom"]:not(.reveal-done) {
+  /* Hero video: visible at once (poster frame), then comes into focus from a soft, slightly enlarged blur */
+  opacity: 1;
+  transform: scale(1.12);
+  filter: blur(28px) brightness(1.15) saturate(1.25);
+  will-change: opacity, transform, filter;
+  transition: opacity .8s ease var(--reveal-delay, 0ms),
+              transform 2.2s cubic-bezier(.16, 1, .3, 1) var(--reveal-delay, 0ms),
+              filter 1.8s cubic-bezier(.22, 1, .36, 1) var(--reveal-delay, 0ms);
+}
+.hs-reveal-on [data-reveal].is-revealed:not(.reveal-done),
+.hs-reveal-on [data-reveal-stagger].is-revealed > :not(.reveal-done) {
+  opacity: 1;
+  transform: none;
+}
+video[data-reveal="zoom"] { background-color: #111111; }
+.hs-reveal-on [data-reveal="zoom"].is-revealed:not(.reveal-done) {
+  filter: blur(0) brightness(1) saturate(1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .hs-reveal-on [data-reveal],
+  .hs-reveal-on [data-reveal-stagger] > * { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+}
+
+/* Portal login demo (home page, "Posvećena podrška" card). Markup: [data-portal-demo]; animation: main.js block 20.
+   The portal is drawn at its real size (1267 x 1080) and scaled to the card. */
+.pd { position: relative; overflow: hidden; aspect-ratio: 1267 / 1080; background: #F2F3F5; font-weight: 400; text-align: left; line-height: 1.5; color: #333; }
+.pd-fit { position: absolute; left: 0; top: 0; width: 1267px; height: 1080px; transform-origin: 0 0; }
+.pd-cam { position: absolute; inset: 0; transform-origin: 633.5px 659px; transition: transform 1.3s cubic-bezier(.65, 0, .35, 1); }
+.pd.is-zoomed .pd-cam { transform: scale(2.45); }
+.pd * { box-sizing: border-box; }
+.pd-band { position: absolute; left: 0; top: 0; width: 1267px; height: 184px; background: linear-gradient(90deg, #B10D28, #E81A3B); }
+.pd-card { position: absolute; left: 373px; top: 65px; width: 522px; height: 778px; background: #fff; border-radius: 4px; box-shadow: 0 20px 60px rgba(0, 0, 0, .07); }
+.pd-head { position: absolute; left: 0; top: 0; width: 522px; height: 86px; display: flex; align-items: center; justify-content: space-between; padding: 0 41px; }
+.pd-logo { height: 34px; width: auto; }
+.pd-lang { display: flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border: 1px solid #dcdcdc; border-radius: 8px; font-size: 14px; font-weight: 600; color: #333; }
+.pd-flag { width: 22px; height: 14px; object-fit: cover; border-radius: 2px; }
+.pd-title { position: absolute; left: 0; top: 86px; width: 522px; height: 77px; display: flex; align-items: center; padding: 0 41px; background: linear-gradient(90deg, #B10D28, #D81535); color: #fff; font-size: 27px; font-weight: 700; }
+.pd-intro { position: absolute; left: 41px; top: 196px; width: 440px; font-size: 14px; line-height: 22px; color: #333; }
+.pd-list { position: absolute; left: 41px; top: 245px; width: 440px; }
+.pd-list li { position: relative; padding-left: 18px; font-size: 14px; line-height: 22px; color: #333; }
+.pd-list li::before { content: ""; position: absolute; left: 2px; top: 9px; width: 5px; height: 5px; border-radius: 50%; background: #D81535; }
+.pd-tab { position: absolute; top: 332px; width: 216px; height: 75px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; border-radius: 4px; border: 1px solid transparent; background: #F2F3F5; transition: background-color .3s, border-color .3s; }
+.pd-tab span { font-size: 14px; font-weight: 600; color: #333; }
+.pd-tab-1 { left: 41px; } .pd-tab-2 { left: 264px; }
+.pd-tab.is-active { background: #fff; border-color: #D81535; }
+.pd-form { position: absolute; left: 41px; top: 427px; width: 440px; height: 250px; opacity: 0; visibility: hidden; transition: opacity .35s, visibility 0s linear .35s; }
+.pd-form.is-active { opacity: 1; visibility: visible; transition: opacity .35s .1s, visibility 0s; }
+.pd-label { position: absolute; left: 0; font-size: 14px; color: #333; }
+.pd-label b { font-size: 14px; font-weight: 400; color: #D81535; }
+.pd-l1 { top: 8px; } .pd-l2 { top: 100px; }
+.pd-link { position: absolute; right: 0; top: 100px; font-size: 14px; color: #D81535; text-decoration: underline; text-underline-offset: 2px; }
+.pd-input { position: absolute; left: 0; width: 440px; height: 43px; display: flex; align-items: center; padding: 0 15px; border-radius: 4px; background: #F2F3F5; box-shadow: inset 0 0 0 1px transparent; transition: box-shadow .2s, background-color .2s; }
+.pd-input.is-focus { background: #fff; box-shadow: inset 0 0 0 1px #D81535; }
+.pd-i1, .pd-i3 { top: 33px; } .pd-i2 { top: 126px; } .pd-i3 { width: 302px; }
+.pd-ph, .pd-value { font-size: 14px; white-space: nowrap; }
+.pd-ph { color: #9a9a9a; }
+.pd-value { color: #333; }
+.pd-dots { letter-spacing: 2px; font-size: 16px; }
+.pd-input.is-filled .pd-ph { display: none; }
+.pd-input.is-focus .pd-value::after { content: ""; display: inline-block; width: 1px; height: 17px; margin-left: 1px; vertical-align: -3px; background: #333; animation: pd-caret 1s steps(1) infinite; }
+.pd-eye { position: absolute; right: 14px; top: 12px; }
+.pd-check { position: absolute; left: 0; top: 211px; width: 18px; height: 18px; display: flex; align-items: center; justify-content: center; border: 1.5px solid #555; border-radius: 3px; transition: background-color .2s, border-color .2s, transform .15s; }
+.pd-check svg { opacity: 0; transition: opacity .2s; }
+.pd-check.is-checked { background: #D81535; border-color: #D81535; }
+.pd-check.is-checked svg { opacity: 1; }
+.pd-remember { position: absolute; left: 29px; top: 210px; font-size: 14px; color: #333; }
+.pd-btn { position: absolute; right: 0; top: 198px; width: 210px; height: 43px; display: flex; align-items: center; justify-content: center; border-radius: 4px; background: #D81535; color: #fff; transition: transform .15s, background-color .3s; }
+.pd-btn > span { font-size: 14px; font-weight: 700; color: #fff; }
+.pd-spin, .pd-ok { display: none !important; }
+.pd-ok { align-items: center; gap: 8px; }
+.pd-spin { width: 18px; height: 18px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .35); border-top-color: #fff; animation: pd-spin .7s linear infinite; }
+.pd-btn.is-loading .pd-btn-label, .pd-btn.is-done .pd-btn-label { display: none; }
+.pd-btn.is-loading .pd-spin { display: block !important; }
+.pd-btn.is-done { background: #B10D28; }
+.pd-btn.is-done .pd-ok { display: inline-flex !important; }
+.pd-send { position: absolute; right: 0; top: 33px; width: 128px; height: 43px; display: flex; align-items: center; justify-content: center; border-radius: 4px; border: 1px solid #D81535; background: #fff; transition: transform .15s, background-color .3s; }
+.pd-send span { font-size: 14px; font-weight: 700; color: #D81535; }
+.pd-send-ok { display: none; }
+.pd-send.is-sent { background: #FDEFF1; }
+.pd-send.is-sent .pd-send-label { display: none; }
+.pd-send.is-sent .pd-send-ok { display: inline; }
+.pd-codes { position: absolute; left: 0; top: 126px; width: 440px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.pd-code { height: 43px; display: flex; align-items: center; justify-content: center; border-radius: 4px; background: #F2F3F5; font-size: 18px; font-weight: 600; color: #333; transition: background-color .2s, box-shadow .2s; }
+.pd-code.is-filled { background: #fff; box-shadow: inset 0 0 0 1px #D81535; }
+/* Press feedback only on buttons and the checkbox; inputs and tabs just change state, as in the real form */
+.pd-btn.is-pressed, .pd-send.is-pressed, .pd-check.is-pressed { transform: scale(.96); }
+.pd-foot { position: absolute; left: 0; bottom: 0; width: 522px; height: 81px; border-top: 1px solid #efefef; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; }
+.pd-foot p, .pd-foot span { font-size: 13px; color: #555; }
+.pd-foot-1 span { color: #D81535; text-decoration: underline; text-underline-offset: 2px; }
+.pd-foot-2 { display: flex; align-items: center; gap: 8px; }
+.pd-sitefoot { position: absolute; left: 373px; top: 922px; width: 522px; }
+.pd-sf-links { display: flex; justify-content: center; gap: 22px; padding-bottom: 14px; border-bottom: 1px solid #dcdcdc; }
+.pd-sf-links span, .pd-sf-copy span { font-size: 13px; color: #555; }
+.pd-sf-copy { display: flex; justify-content: space-between; padding-top: 14px; }
+.pd-cursor { position: absolute; left: 0; top: 0; z-index: 5; opacity: 0; transform: translate(980px, 760px); transition: transform .6s cubic-bezier(.45, 0, .2, 1), opacity .3s; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .25)); }
+.pd-cursor.is-on { opacity: 1; }
+/* The click squeezes only the arrow, around its tip, so the cursor position never moves */
+.pd-cursor path { transform-origin: 2px 2px; }
+.pd-cursor.is-click path { animation: pd-click .25s ease-out; }
+/* EN portal: the intro list is one line shorter, so everything below it sits 22px higher */
+.pd--en .pd-cam { transform-origin: 633.5px 621.8px; }
+.pd--en .pd-card { height: 756px; }
+.pd--en .pd-tab { top: 310px; }
+.pd--en .pd-form { top: 405px; }
+/* Portal demo in the Usluge mega menu: the whole frame fits the box (data-fit="contain"), the red band
+   runs past the frame on both sides, the zoom frames the login form (intro text to the GDPR line) */
+.pd--menu { aspect-ratio: auto; }
+.pd--menu .pd-band { left: -3000px; width: 7267px; }
+.pd--menu .pd-cam { transform-origin: 633.5px 545px; }
+.pd--menu.is-zoomed .pd-cam { transform: scale(1.8); }
+/* Portal demo as a framed figure (HiStack portal guide): 5:4 on small screens, 16:9 from md.
+   Same framing as the mega menu; data-static frames set their own zoom inline */
+.pd.pd--wide { aspect-ratio: 5 / 4; }
+@media (min-width: 768px) { .pd.pd--wide { aspect-ratio: 16 / 9; } }
+.pd--wide .pd-band { left: -3000px; width: 7267px; }
+.pd--wide .pd-cam { transform-origin: 633.5px 545px; }
+.pd--wide.is-zoomed .pd-cam { transform: scale(1.8); }
+.pd[data-static] .pd-cam, .pd[data-static] .pd-cursor { transition: none; }
+@keyframes pd-caret { 50% { opacity: 0; } }
+@keyframes pd-spin { to { transform: rotate(360deg); } }
+@keyframes pd-click { 50% { scale: .85; } }

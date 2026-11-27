@@ -1,5 +1,18 @@
+/*!
+ * HiStack Theme - Integrations tabs
+ * Version:     2.0.0
+ * Description: Tabbed list of integrations on the Usluge / Services page (SR and EN).
+ * License:     Proprietary. Copyright (c) 2025-2026 HiStack. All rights reserved.
+ */
 (function () {
-      var data = [
+      var en = document.documentElement.lang === 'en';
+      var data = en ? [
+        { name: 'E-commerce', items: [['credit-card','Payment processors'],['box-open','Inventory tracking'],['tags','Discount management'],['cart-plus','Shopping cart'],['shipping-fast','Shipping calculator'],['file-invoice-dollar','Invoicing'],['store','POS integration']] },
+        { name: 'Marketing and analytics', items: [['chart-line','Analytics integration'],['bullhorn','Marketing tools'],['users','CRM tools'],['envelope-open-text','Email notifications'],['bell','Push notifications'],['link','Affiliate links'],['sitemap','Sitemap generator']] },
+        { name: 'Security', items: [['lock','Data encryption'],['certificate','SSL certificates'],['shield-check','Security monitoring'],['user-shield','Role-based access'],['user-check','Identity verification'],['shield-alt','Fraud detection'],['cloud-upload-alt','Cloud backup']] },
+        { name: 'Users', items: [['headset','Live chat'],['robot','Chatbots'],['user-plus','User management'],['globe','Multilingual support'],['phone','VoIP integration'],['star-half-alt','Reviews and ratings'],['heart','Wishlist']] },
+        { name: 'Operations and data', items: [['sync-alt','API integrations'],['database','Database management'],['project-diagram','Project management'],['calendar-alt','Event scheduling'],['file-export','Data export'],['cogs','Custom workflows'],['th','Dashboard widgets']] }
+      ] : [
         { name: 'E-trgovina', items: [['credit-card','Platni procesori'],['box-open','Praćenje zaliha'],['tags','Upravljanje popustima'],['cart-plus','Korpa za kupovinu'],['shipping-fast','Kalkulator isporuke'],['file-invoice-dollar','Fakturisanje'],['store','POS integracija']] },
         { name: 'Marketing i analitika', items: [['chart-line','Integracija analitike'],['bullhorn','Marketing alati'],['users','CRM alati'],['envelope-open-text','Obaveštenja putem emaila'],['bell','Push obaveštenja'],['link','Affiliate linkovi'],['sitemap','Generator mape sajta']] },
         { name: 'Sigurnost', items: [['lock','Šifrovanje podataka'],['certificate','SSL sertifikati'],['shield-check','Praćenje sigurnosti'],['user-shield','Pristup zasnovan na ulogama'],['user-check','Verifikacija identiteta'],['shield-alt','Detekcija prevara'],['cloud-upload-alt','Bekap u oblaku']] },

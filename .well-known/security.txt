@@ -1,0 +1,4 @@
+Contact: mailto:contact@histack.rs
+Expires: 2027-11-24T00:00:00.000Z
+Preferred-Languages: sr, en
+Canonical: https://www.histack.rs/.well-known/security.txt

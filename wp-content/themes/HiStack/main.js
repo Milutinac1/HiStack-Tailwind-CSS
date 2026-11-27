@@ -1,10 +1,13 @@
 /*!
- * HiStack Auto-Gen Platform - Custom JS
- * Author: HiStack Corporation
- * Version: 1.1.0
- * Description: Custom JavaScript functionalities for the platform.
- * License: HiStack Secure License (HSL)
- * Contact: https://histack.rs/
+ * HiStack Theme - Core JavaScript
+ * Version:     2.0.0
+ * Author:      HiStack (https://www.histack.rs/)
+ * Description: Front-end behaviour of the HiStack theme: navigation and mega menus,
+ *              search, sliders, reveal animations, cookie consent and interactive
+ *              product previews. Dependency-free vanilla JavaScript.
+ * License:     Proprietary. Copyright (c) 2025-2026 HiStack. All rights reserved.
+ *              Not licensed for use outside www.histack.rs.
+ * Contact:     contact@histack.rs
  *
  * Structure
  *  1. Helpers
@@ -21,7 +24,12 @@
  * 12. Lazy background images
  * 13. Custom select dropdown icons
  * 14. Searchable list filter
- * 15. Global functions called from inline HTML (onclick / onsubmit)
+ * 15. Client logos marquee (hero)
+ * 16. Cookie consent (banner, settings, Statcounter)
+ * 17. Reveal animations (replaces AOS)
+ * 18. Global functions called from inline HTML (onclick / onsubmit)
+ * 19. Image preloading for sliders, filters and scroll stories
+ * 20. Portal login demo (home page card and Usluge mega menu)
  *
  * Every block checks that its elements exist before using them, so one missing
  * element on a page can no longer stop the rest of the script.
@@ -71,19 +79,38 @@ window.addEventListener('load', function () {
   var header = document.querySelector('header');
   if (!hoverElements.length || !overlay || !header) return;
 
+  function open() {
+    overlay.classList.remove('opacity-0', 'pointer-events-none');
+    overlay.classList.add('opacity-70', 'pointer-events-auto');
+    header.classList.remove('bg-opacity-70');
+    header.classList.add('bg-opacity-100');
+  }
+
+  function close() {
+    overlay.classList.remove('opacity-70', 'pointer-events-auto');
+    overlay.classList.add('opacity-0', 'pointer-events-none');
+    header.classList.remove('bg-opacity-100');
+    header.classList.add('bg-opacity-70');
+  }
+
   hoverElements.forEach(function (el) {
-    el.addEventListener('mouseenter', function () {
-      overlay.classList.remove('opacity-0', 'pointer-events-none');
-      overlay.classList.add('opacity-70', 'pointer-events-auto');
-      header.classList.remove('bg-opacity-70');
-      header.classList.add('bg-opacity-100');
+    el.addEventListener('mouseenter', open);
+    el.addEventListener('mouseleave', function () {
+      if (!el.querySelector(':focus-visible')) close();
     });
 
-    el.addEventListener('mouseleave', function () {
-      overlay.classList.remove('opacity-70', 'pointer-events-auto');
-      overlay.classList.add('opacity-0', 'pointer-events-none');
-      header.classList.remove('bg-opacity-100');
-      header.classList.add('bg-opacity-70');
+    // Keyboard: the menu opens on keyboard focus (CSS group-has-[:focus-visible]) and closes when focus leaves it
+    el.addEventListener('focusin', function (e) {
+      if (e.target.matches(':focus-visible') && el.querySelector('.hoverContent[class*="focus-visible"]')) open();
+    });
+    el.addEventListener('focusout', function (e) {
+      if (!el.contains(e.relatedTarget) && !el.matches(':hover')) close();
+    });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && el.contains(document.activeElement)) {
+        document.activeElement.blur();
+        close();
+      }
     });
   });
 })();
@@ -220,29 +247,30 @@ window.addEventListener('load', function () {
     { name: 'Pravne informacije', url: '/resursi/pravne-informacije.html' }
   ];
 
-  /* English pages: unchanged until the EN URL structure is decided (prefixed with /en/ below) */
+  /* ---- Page index (English URLs, root-relative) ---- */
   var pagesEN = [
-    { name: 'Our services', url: 'our-services.html' },
-    { name: 'Prices and packages', url: 'prices-and-packages.html' },
-    { name: 'About us', url: 'about-us.html' },
-    { name: 'Our projects', url: 'our-projects.html' },
-    { name: 'Support center', url: 'support.html' },
-    { name: 'Blog', url: 'blog.html' },
-    { name: 'Contact', url: 'contact.html' },
-    { name: 'Terms of use', url: 'terms-of-use.html' },
-    { name: 'Privacy policy', url: 'privacy-policy.html' },
-    { name: 'Cookies', url: 'cookies.html' },
-    { name: 'Legal information', url: 'legal-information.html' },
-    { name: 'HiStack foundation', url: 'histack-foundation.html' },
-    { name: 'HiStack guide: Marketing', url: 'marketing-guide.html' },
-    { name: 'HiStack guide: Design', url: 'design-guide.html' },
-    { name: 'HiStack guide: Cooperation instructions', url: 'collaboration-guide.html' },
-    { name: 'HiStack guide: Material preparation', url: 'preparing-materials.html' },
-    { name: 'Platform user guide', url: 'platform-user-guide.html' },
-    { name: 'Web design & development', url: 'web-design-development.html' },
-    { name: 'WordPress development', url: 'wordpress-development.html' },
-    { name: 'E-Commerce solutions', url: 'ecommerce-solutions.html' },
-    { name: 'SEO & digital marketing', url: 'seo-digital-marketing.html' }
+    { name: 'Home', url: '/en/' },
+    { name: 'Our services', url: '/en/services/' },
+    { name: 'Web development', url: '/en/services/web-development.html' },
+    { name: 'Digital product development', url: '/en/services/digital-product-development.html' },
+    { name: 'Mobile app development', url: '/en/services/mobile-app-development.html' },
+    { name: 'E-commerce solutions', url: '/en/services/ecommerce-solutions.html' },
+    { name: 'About us', url: '/en/about.html' },
+    { name: 'Projects', url: '/en/projects/' },
+    { name: 'Digi World', url: '/en/digi-world/' },
+    { name: 'Contact', url: '/en/contact.html' },
+    { name: 'Resources', url: '/en/resources/' },
+    { name: 'Frequently asked questions', url: '/en/resources/#faq' },
+    { name: 'HiStack portal: platform guide', url: '/en/resources/platform-guide.html' },
+    { name: 'Collaboration process', url: '/en/resources/collaboration-process.html' },
+    { name: 'HiStack Foundation', url: '/en/resources/foundation.html' },
+    { name: 'EU integration', url: '/en/resources/eu-integration.html' },
+    { name: 'Careers', url: '/en/resources/careers.html' },
+    { name: 'Partnership', url: '/en/resources/partnership.html' },
+    { name: 'Terms of use', url: '/en/resources/terms-of-use.html' },
+    { name: 'Privacy policy', url: '/en/resources/privacy-policy.html' },
+    { name: 'Cookie policy', url: '/en/resources/cookie-policy.html' },
+    { name: 'Legal information', url: '/en/resources/legal-information.html' }
   ];
 
   var isEnglish = window.location.pathname.indexOf('/en/') === 0;
@@ -262,7 +290,7 @@ window.addEventListener('load', function () {
 
     matches.forEach(function (item) {
       var a = document.createElement('a');
-      a.href = isEnglish ? '/en/' + item.url : item.url;
+      a.href = item.url;
       a.className = 'p-5 w-full border-b border-[#333333] bg-transparent hover:bg-gray-500 hover:bg-opacity-20 text-gray-400 text-base lg:text-[20px] rounded transition-all duration-100';
       a.textContent = item.name;
       results.appendChild(a);
@@ -358,7 +386,11 @@ document.querySelectorAll('#year').forEach(function (el) {
       },
       keyboard: { enabled: true, onlyInViewport: true },
       mousewheel: { forceToAxis: true, releaseOnEdges: true },
-      a11y: {
+      a11y: document.documentElement.lang === 'en' ? {
+        prevSlideMessage: 'Previous project',
+        nextSlideMessage: 'Next project',
+        slideLabelMessage: 'Project {{index}} of {{slidesLength}}'
+      } : {
         prevSlideMessage: 'Prethodni projekat',
         nextSlideMessage: 'Sledeći projekat',
         slideLabelMessage: 'Projekat {{index}} od {{slidesLength}}'
@@ -571,7 +603,513 @@ document.querySelectorAll('#price-select-dropdown-menu, #service-select-dropdown
 
 
 /* ==========================================================================
-   15. Global functions called from inline HTML
+   15. Client logos marquee (hero)
+   Continuous auto-scroll that pauses on mouse hover. Can also be moved by hand:
+   drag with the mouse, swipe on touch screens (with momentum), or scroll
+   horizontally with a trackpad / Shift + mouse wheel. The track holds the logo
+   set twice, so the position wraps every half width for a seamless loop.
+   ========================================================================== */
+
+(function () {
+  var marquee = document.querySelector('.hs-marquee');
+  var track = marquee && marquee.querySelector('.hs-marquee-track');
+  if (!track) return;
+
+  var LOOP_SECONDS = 40;    // time for one full set to pass (same pace as the old CSS animation)
+  var FRICTION = 0.94;      // momentum decay per frame after a swipe
+  var RESUME_DELAY = 1200;  // ms before auto-scroll resumes after manual interaction
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  var x = 0;                // current offset in px, kept within [0, half)
+  var half = 0;             // width of one logo set
+  var velocity = 0;         // momentum in px per 60fps frame
+  var dragging = false;
+  var hovering = false;
+  var lastX = 0, lastT = 0;
+  var resumeAt = 0;
+  var prev = performance.now();
+
+  // JS takes over from the CSS keyframe animation
+  track.style.animation = 'none';
+  track.style.willChange = 'transform';
+  Array.prototype.forEach.call(track.querySelectorAll('img'), function (img) {
+    img.draggable = false;
+    img.addEventListener('load', measure);
+  });
+
+  function measure() {
+    var old = half;
+    half = track.scrollWidth / 2;
+    if (old && half) x = x / old * half; // keep the relative position on resize
+  }
+
+  function render() {
+    if (half) x = ((x % half) + half) % half;
+    track.style.transform = 'translate3d(' + (-x) + 'px,0,0)';
+  }
+
+  function pauseAuto() { resumeAt = performance.now() + RESUME_DELAY; }
+
+  function frame(now) {
+    var dt = Math.min(now - prev, 50) / 1000; // clamp so a hidden tab does not cause a jump
+    prev = now;
+
+    if (!dragging) {
+      if (Math.abs(velocity) > 0.05) {
+        x += velocity * dt * 60;
+        velocity *= Math.pow(FRICTION, dt * 60);
+        pauseAuto();
+      } else if (!hovering && !reduceMotion.matches && now >= resumeAt && half) {
+        x += half / LOOP_SECONDS * dt;
+      }
+    }
+
+    render();
+    requestAnimationFrame(frame);
+  }
+
+  /* ---- Mouse hover pauses auto-scroll ---- */
+  marquee.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') hovering = true; });
+  marquee.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') hovering = false; });
+
+  /* ---- Drag / swipe ---- */
+  marquee.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    dragging = true;
+    velocity = 0;
+    lastX = e.clientX;
+    lastT = e.timeStamp;
+    marquee.classList.add('is-dragging');
+    if (marquee.setPointerCapture) marquee.setPointerCapture(e.pointerId);
+  });
+
+  marquee.addEventListener('pointermove', function (e) {
+    if (!dragging) return;
+    var dx = e.clientX - lastX;
+    var dt = Math.max(e.timeStamp - lastT, 1);
+    x -= dx;
+    velocity = -dx / dt * 16.67; // px per frame, used for momentum on release
+    lastX = e.clientX;
+    lastT = e.timeStamp;
+  });
+
+  function endDrag(e) {
+    if (!dragging) return;
+    dragging = false;
+    if (e.timeStamp - lastT > 80) velocity = 0; // finger held still before release: no fling
+    marquee.classList.remove('is-dragging');
+    pauseAuto();
+  }
+  marquee.addEventListener('pointerup', endDrag);
+  marquee.addEventListener('pointercancel', endDrag);
+
+  /* ---- Horizontal trackpad scroll / Shift + wheel (vertical page scroll is left alone) ---- */
+  marquee.addEventListener('wheel', function (e) {
+    var dx = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : (e.shiftKey ? e.deltaY : 0);
+    if (!dx) return;
+    e.preventDefault();
+    velocity = 0;
+    x += dx;
+    pauseAuto();
+  }, { passive: false });
+
+  window.addEventListener('resize', measure);
+  window.addEventListener('load', measure);
+  measure();
+  requestAnimationFrame(frame);
+})();
+
+
+/* ==========================================================================
+   16. Cookie consent (banner, settings, Statcounter)
+   Shows a card in the bottom-right corner on the first visit (full width on
+   mobile). Statcounter (statistics cookies) is loaded only after consent.
+   The choice is stored for 6 months in localStorage and can be changed at any
+   time from any element with [data-cookie-settings].
+   Cloudflare Web Analytics is cookieless and runs independently of this choice.
+   ========================================================================== */
+
+(function () {
+  var STORAGE_KEY = 'hsCookieConsent';
+  var VERSION = 1;
+  var MAX_AGE = 1000 * 60 * 60 * 24 * 182; // about 6 months
+  var STATCOUNTER = { project: 13140097, security: 'eb38c2e1' };
+
+  var EN = window.location.pathname.indexOf('/en/') === 0;
+  var T = EN ? {
+    title: 'We respect your privacy',
+    text: 'We use essential technologies to run the website and, with your consent, Statcounter cookies to measure visits. You can change your choice at any time via “Cookie settings” at the bottom of the page.',
+    policy: 'Cookie policy', policyUrl: '/en/resources/cookie-policy.html',
+    accept: 'Accept all', reject: 'Reject all', customize: 'Customize',
+    modalTitle: 'Customize consent settings',
+    intro1: 'We use cookies and similar technologies to run the website and, with your consent, to measure visits. Below you will find details about each category.',
+    intro2: 'Technologies marked as “Essential” are stored in your browser because the website needs them for its basic functions. Statistics cookies are set only with your consent and you can withdraw it at any time. Basic visit statistics without cookies (Cloudflare Web Analytics) run independently of this choice and store nothing on your device.',
+    more: 'Show more', less: 'Show less',
+    necessary: 'Essential', always: 'Always active',
+    necessaryText: 'Required for the basic functions of the website, such as remembering your cookie choice. They are not used for tracking and contain no personal data.',
+    stats: 'Statistics',
+    statsText: 'Help us understand how visitors use the website: number of visits, new and returning visits, pages viewed, traffic source, device and browser.',
+    cName: 'Name', cProvider: 'Provider', cDuration: 'Duration', cPurpose: 'Purpose',
+    rows: {
+      necessary: [
+        ['hsCookieConsent', 'HiStack', '6 months', 'Stores your cookie choice (local storage).'],
+        ['histack-checklist-materijal', 'HiStack', 'Until you clear site data', 'Remembers checked items in the Collaboration process guide (local storage).']
+      ],
+      stats: [
+        ['is_unique and other Statcounter cookies', 'Statcounter', 'Set by Statcounter', 'Distinguishes new from returning visits. <a href="https://statcounter.com/about/legal/" target="_blank" rel="noopener" class="text-[13px] text-[#D81535] underline underline-offset-2 hover:text-[#333333]">Statcounter policy</a>']
+      ]
+    },
+    save: 'Save my settings', close: 'Close', toggle: 'Allow statistics cookies'
+  } : {
+    title: 'Poštujemo vašu privatnost',
+    text: 'Koristimo neophodne tehnologije za rad sajta i, uz vaš pristanak, kolačiće servisa Statcounter za statistiku poseta. Izbor možete promeniti u bilo kom trenutku preko linka „Podešavanja kolačića“ u dnu stranice.',
+    policy: 'Politika kolačića', policyUrl: '/resursi/kolacici.html',
+    accept: 'Prihvati sve', reject: 'Odbij sve', customize: 'Prilagodi',
+    modalTitle: 'Prilagodite podešavanja saglasnosti',
+    intro1: 'Koristimo kolačiće i slične tehnologije za rad sajta i, uz vaš pristanak, za statistiku poseta. U nastavku ćete pronaći detaljne informacije o svakoj kategoriji.',
+    intro2: 'Tehnologije označene kao „Neophodne“ čuvaju se u vašem pregledaču jer su potrebne za osnovne funkcije sajta. Statistički kolačići postavljaju se samo uz vaš pristanak, koji možete povući u bilo kom trenutku. Osnovna statistika poseta bez kolačića (Cloudflare Web Analytics) radi nezavisno od ovog izbora i ništa ne čuva na vašem uređaju.',
+    more: 'Prikaži više', less: 'Prikaži manje',
+    necessary: 'Neophodni', always: 'Uvek aktivni',
+    necessaryText: 'Potrebni su za osnovne funkcije sajta, kao što je pamćenje vašeg izbora za kolačiće. Ne koriste se za praćenje i ne sadrže lične podatke.',
+    stats: 'Statistika',
+    statsText: 'Pomažu nam da razumemo kako posetioci koriste sajt: broj poseta, nove i ponovljene posete, posećene stranice, izvor posete, uređaj i pregledač.',
+    cName: 'Naziv', cProvider: 'Pružalac', cDuration: 'Trajanje', cPurpose: 'Svrha',
+    rows: {
+      necessary: [
+        ['hsCookieConsent', 'HiStack', '6 meseci', 'Pamti vaš izbor za kolačiće (lokalno skladište).'],
+        ['histack-checklist-materijal', 'HiStack', 'Dok ne obrišete podatke sajta', 'Pamti označene stavke u vodiču Proces saradnje (lokalno skladište).']
+      ],
+      stats: [
+        ['is_unique i ostali Statcounter kolačići', 'Statcounter', 'Određuje Statcounter', 'Razlikuje nove od ponovljenih poseta. <a href="https://statcounter.com/about/legal/" target="_blank" rel="noopener" class="text-[13px] text-[#D81535] underline underline-offset-2 hover:text-[#333333]">Pravila Statcounter-a</a>']
+      ]
+    },
+    save: 'Sačuvaj moja podešavanja', close: 'Zatvori', toggle: 'Dozvoli statističke kolačiće'
+  };
+
+  /* ---- Stored choice ---- */
+  function read() {
+    try {
+      var c = JSON.parse(localStorage.getItem(STORAGE_KEY));
+      if (c && c.v === VERSION && Date.now() - c.date < MAX_AGE) return c;
+    } catch (e) {}
+    return null;
+  }
+  function write(stats) {
+    var prev = read();
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify({ v: VERSION, stats: !!stats, date: Date.now() })); } catch (e) {}
+    if (stats) loadStatcounter();
+    else if (prev && prev.stats) { clearStatcounterCookies(); window.location.reload(); } // stop a script that is already running
+  }
+
+  /* ---- Statcounter ---- */
+  var scLoaded = false;
+  function loadStatcounter() {
+    if (scLoaded) return;
+    scLoaded = true;
+    window.sc_project = STATCOUNTER.project;
+    window.sc_invisible = 1;
+    window.sc_security = STATCOUNTER.security;
+    var s = document.createElement('script');
+    s.src = 'https://www.statcounter.com/counter/counter.js';
+    s.async = true;
+    document.body.appendChild(s);
+  }
+  function clearStatcounterCookies() {
+    var host = window.location.hostname;
+    var domains = ['', host, '.' + host, '.' + host.replace(/^www\./, '')];
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (!/^(is_unique|sc_)/.test(name)) return;
+      domains.forEach(function (d) {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+
+  /* ---- Markup ---- */
+  var BTN = 'inline-flex items-center justify-center h-11 px-4 rounded-full border text-sm lg:text-[15px] font-semibold whitespace-nowrap transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40 focus-visible:ring-offset-2';
+  var SOLID = BTN + ' border-[#D81535] bg-[#D81535] text-white hover:border-[#333333] hover:bg-[#333333]';
+  var OUTLINE = BTN + ' border-[#D81535] bg-white text-[#D81535] hover:border-[#333333] hover:text-[#333333]';
+  var CHEVRON = '<svg class="w-3.5 h-3.5 shrink-0 text-[#333333] transition-transform duration-200 group-aria-expanded:rotate-90" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2.5 9.5 7 5 11.5"/></svg>';
+
+  var banner, modal, statsToggle, lastFocus;
+
+  function el(html) {
+    var d = document.createElement('div');
+    d.innerHTML = html.trim();
+    return d.firstChild;
+  }
+
+  function table(rows) {
+    var html = '<div class="mt-3 overflow-x-auto rounded-xl border border-gray-100"><table class="w-full min-w-[520px] text-left text-[13px]">' +
+      '<thead class="bg-gray-50 text-[#333333]"><tr>' +
+      [T.cName, T.cProvider, T.cDuration, T.cPurpose].map(function (h) { return '<th scope="col" class="px-3 py-2 text-[13px] font-semibold">' + h + '</th>'; }).join('') +
+      '</tr></thead><tbody class="divide-y divide-gray-100 text-gray-500">';
+    rows.forEach(function (r) {
+      html += '<tr>' + r.map(function (c, i) {
+        return '<td class="px-3 py-2.5 align-top text-[13px]' + (i === 0 ? ' font-medium text-[#333333] [overflow-wrap:anywhere]' : '') + '">' + c + '</td>';
+      }).join('') + '</tr>';
+    });
+    return html + '</tbody></table></div>';
+  }
+
+  function category(id, title, text, right, rows) {
+    return '<div class="py-4 sm:py-5">' +
+      '<div class="flex items-center justify-between gap-4">' +
+        '<button type="button" class="group flex items-center gap-3 text-left" aria-expanded="false" aria-controls="cookie-' + id + '-details" data-cookie-expand>' +
+          CHEVRON + '<span class="text-[15px] lg:text-base font-semibold text-[#333333]">' + title + '</span>' +
+        '</button>' + right +
+      '</div>' +
+      '<p class="mt-2 pl-[26px] text-sm leading-relaxed text-gray-500">' + text + '</p>' +
+      '<div id="cookie-' + id + '-details" class="hidden pl-[26px]">' + table(rows) + '</div>' +
+    '</div>';
+  }
+
+  function buildBanner() {
+    banner = el(
+      '<section id="cookieBanner" role="region" aria-label="' + T.title + '" class="fixed z-[9998] inset-x-3 bottom-3 sm:inset-x-auto sm:right-5 sm:bottom-5 sm:w-[440px] rounded-2xl bg-white border border-gray-100 shadow-[0_16px_48px_-10px_rgba(17,24,39,0.30)] p-5 sm:p-6 translate-y-4 opacity-0 transition duration-300 ease-out">' +
+        '<h2 class="text-base lg:text-lg font-semibold text-[#333333]">' + T.title + '</h2>' +
+        '<p class="mt-2 text-sm leading-relaxed text-gray-500">' + T.text + ' <a href="' + T.policyUrl + '" class="text-sm text-[#D81535] underline underline-offset-2 hover:text-[#333333] transition-colors">' + T.policy + '</a>.</p>' +
+        '<div class="mt-5 grid grid-cols-3 gap-2">' +
+          '<button type="button" data-consent="settings" class="' + OUTLINE + '">' + T.customize + '</button>' +
+          '<button type="button" data-consent="reject" class="' + OUTLINE + '">' + T.reject + '</button>' +
+          '<button type="button" data-consent="accept" class="' + SOLID + '">' + T.accept + '</button>' +
+        '</div>' +
+      '</section>'
+    );
+    document.body.appendChild(banner);
+    requestAnimationFrame(function () { banner.classList.remove('translate-y-4', 'opacity-0'); });
+  }
+
+  function buildModal() {
+    var toggle =
+      '<button type="button" id="cookieStats" role="switch" aria-checked="false" aria-label="' + T.toggle + '" class="group relative w-11 h-6 shrink-0 rounded-full bg-gray-300 aria-checked:bg-[#16A34A] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D81535]/40 focus-visible:ring-offset-2">' +
+        '<span class="absolute top-0.5 left-0.5 w-5 h-5 rounded-full bg-white shadow transition-transform duration-200 group-aria-checked:translate-x-5"></span>' +
+      '</button>';
+
+    modal = el(
+      '<div id="cookieModal" class="fixed inset-0 z-[9999] hidden items-end sm:items-center justify-center p-3 sm:p-6">' +
+        '<div data-consent="close" data-cookie-backdrop class="absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-300 ease-out motion-reduce:transition-none"></div>' +
+        '<div role="dialog" aria-modal="true" aria-labelledby="cookieModalTitle" data-cookie-panel class="relative flex flex-col w-full max-w-[760px] max-h-[88vh] rounded-2xl bg-white shadow-[0_24px_64px_-12px_rgba(17,24,39,0.35)] overflow-hidden opacity-0 translate-y-6 sm:translate-y-3 sm:scale-[0.97] transition duration-300 ease-out motion-reduce:transition-none">' +
+
+          // Header
+          '<div class="flex items-center justify-between gap-4 px-5 sm:px-7 py-4 sm:py-5 border-b border-gray-100">' +
+            '<h2 id="cookieModalTitle" class="text-lg lg:text-xl font-semibold text-[#333333]">' + T.modalTitle + '</h2>' +
+            '<button type="button" data-consent="close" aria-label="' + T.close + '" class="-mr-2 w-10 h-10 shrink-0 rounded-full flex items-center justify-center text-gray-500 hover:text-[#D81535] hover:bg-gray-50 transition-colors">' +
+              '<svg class="w-4 h-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg>' +
+            '</button>' +
+          '</div>' +
+
+          // Body
+          '<div class="flex-1 overflow-y-auto px-5 sm:px-7 pt-5">' +
+            '<p class="text-sm lg:text-[15px] leading-relaxed text-gray-500">' + T.intro1 + '</p>' +
+            '<p class="mt-3 text-sm lg:text-[15px] leading-relaxed text-gray-500">' +
+              '<span id="cookieIntroMore" class="line-clamp-2 text-sm lg:text-[15px] leading-relaxed text-gray-500">' + T.intro2 + '</span>' +
+              '<button type="button" id="cookieIntroToggle" class="block mt-1 text-sm lg:text-[15px] font-semibold text-[#D81535] hover:text-[#333333] transition-colors">' + T.more + '</button>' +
+            '</p>' +
+            '<div class="mt-4 divide-y divide-gray-100 border-t border-gray-100">' +
+              category('necessary', T.necessary, T.necessaryText, '<span class="text-sm font-semibold text-[#16A34A]">' + T.always + '</span>', T.rows.necessary) +
+              category('stats', T.stats, T.statsText, toggle, T.rows.stats) +
+            '</div>' +
+          '</div>' +
+
+          // Footer
+          '<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 px-5 sm:px-7 py-4 sm:py-5 border-t border-gray-100">' +
+            '<button type="button" data-consent="reject" class="' + OUTLINE + '">' + T.reject + '</button>' +
+            '<button type="button" data-consent="save" class="' + OUTLINE + '">' + T.save + '</button>' +
+            '<button type="button" data-consent="accept" class="' + SOLID + '">' + T.accept + '</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>'
+    );
+    document.body.appendChild(modal);
+
+    statsToggle = modal.querySelector('#cookieStats');
+    statsToggle.addEventListener('click', function () {
+      statsToggle.setAttribute('aria-checked', String(statsToggle.getAttribute('aria-checked') !== 'true'));
+    });
+
+    var more = modal.querySelector('#cookieIntroMore');
+    var moreBtn = modal.querySelector('#cookieIntroToggle');
+    moreBtn.addEventListener('click', function () {
+      var open = more.classList.toggle('line-clamp-2') === false;
+      moreBtn.textContent = open ? T.less : T.more;
+    });
+
+    Array.prototype.forEach.call(modal.querySelectorAll('[data-cookie-expand]'), function (b) {
+      b.addEventListener('click', function () {
+        var open = b.getAttribute('aria-expanded') !== 'true';
+        b.setAttribute('aria-expanded', String(open));
+        document.getElementById(b.getAttribute('aria-controls')).classList.toggle('hidden', !open);
+      });
+    });
+
+    modal.addEventListener('keydown', trapFocus);
+  }
+
+  /* ---- Open / close ---- */
+  function hideBanner() {
+    if (!banner) return;
+    var b = banner;
+    banner = null;
+    b.classList.add('translate-y-4', 'opacity-0');
+    setTimeout(function () { b.remove(); }, 300);
+  }
+
+  function openModal() {
+    if (!modal) buildModal();
+    var c = read();
+    statsToggle.setAttribute('aria-checked', String(!!(c && c.stats)));
+    lastFocus = document.activeElement;
+    clearTimeout(modalTimer);
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+    // Next frame: fade in the backdrop, slide/scale the panel into place
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { setModalVisible(true); });
+    });
+    modal.querySelector('[data-consent="close"][aria-label]').focus();
+  }
+
+  var modalTimer = null;
+  var HIDDEN_PANEL = ['opacity-0', 'translate-y-6', 'sm:translate-y-3', 'sm:scale-[0.97]'];
+  function setModalVisible(on) {
+    var backdrop = modal.querySelector('[data-cookie-backdrop]');
+    var panel = modal.querySelector('[data-cookie-panel]');
+    backdrop.classList.toggle('opacity-0', !on);
+    HIDDEN_PANEL.forEach(function (c) { panel.classList.toggle(c, !on); });
+  }
+
+  function closeModal() {
+    if (!modal || modal.classList.contains('hidden')) return;
+    setModalVisible(false);
+    document.body.style.overflow = '';
+    modalTimer = setTimeout(function () {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }, 300);
+    if (lastFocus && document.contains(lastFocus)) lastFocus.focus();
+  }
+
+  function trapFocus(e) {
+    if (e.key === 'Escape') { closeModal(); return; }
+    if (e.key !== 'Tab') return;
+    var f = Array.prototype.filter.call(modal.querySelectorAll('button, a[href]'), function (n) { return n.offsetParent !== null; });
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+
+  /* ---- Actions ---- */
+  document.addEventListener('click', function (e) {
+    var opener = e.target.closest('[data-cookie-settings]');
+    if (opener) { e.preventDefault(); openModal(); return; }
+
+    var btn = e.target.closest('[data-consent]');
+    if (!btn) return;
+    var action = btn.getAttribute('data-consent');
+
+    if (action === 'settings') { openModal(); return; }
+    if (action === 'close') { closeModal(); return; }
+
+    var stats = action === 'accept' ? true
+      : action === 'save' ? statsToggle.getAttribute('aria-checked') === 'true'
+      : false;
+    hideBanner();
+    closeModal();
+    write(stats);
+  });
+
+  /* ---- Start ---- */
+  var consent = read();
+  if (consent) {
+    if (consent.stats) loadStatcounter();
+  } else {
+    buildBanner();
+  }
+})();
+
+
+/* ==========================================================================
+   17. Reveal animations (replaces AOS)
+   [data-reveal]          fade in and rise when the element enters the viewport
+   [data-reveal="zoom"]   hero video: comes into focus from a blur once it can play
+   [data-reveal-delay]    delay in ms
+   [data-reveal-stagger]  reveals the element's children one after another
+   Styles live in style.css. The page head adds .hs-reveal-on to <html>; if this
+   script never runs, a 3 s fallback in the head shows everything.
+   ========================================================================== */
+
+(function () {
+  var root = document.documentElement;
+  clearTimeout(window.hsRevealFallback);
+  if (!root.classList.contains('hs-reveal-on')) return;
+
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    root.classList.remove('hs-reveal-on');
+    return;
+  }
+
+  var STEP = 90;       // ms between staggered children
+  var DURATION = 900;  // must match style.css
+  var ZOOM = 2400;
+
+  function finish(el, delay, duration) {
+    // Drop the reveal styles afterwards so the element's own transitions (hover etc.) work again
+    setTimeout(function () { el.classList.add('reveal-done'); }, delay + duration + 50);
+  }
+
+  function reveal(el) {
+    var base = parseInt(el.getAttribute('data-reveal-delay'), 10) || 0;
+    if (el.hasAttribute('data-reveal-stagger')) {
+      Array.prototype.forEach.call(el.children, function (child, i) {
+        var d = base + i * STEP;
+        child.style.setProperty('--reveal-delay', d + 'ms');
+        finish(child, d, DURATION);
+      });
+    } else {
+      el.style.setProperty('--reveal-delay', base + 'ms');
+      finish(el, base, el.getAttribute('data-reveal') === 'zoom' ? ZOOM : DURATION);
+    }
+    el.classList.add('is-revealed');
+  }
+
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      reveal(entry.target);
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+
+  // Hero video: the blurred poster shows at once; bring it into focus as soon as the video plays
+  function revealWhenReady(video) {
+    var done = false;
+    function go() {
+      if (done) return;
+      done = true;
+      requestAnimationFrame(function () { reveal(video); });
+    }
+    if (video.readyState >= 2) { go(); return; }
+    video.addEventListener('playing', go, { once: true });
+    video.addEventListener('loadeddata', go, { once: true });
+    setTimeout(go, 1200); // slow network: focus the poster anyway
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-reveal], [data-reveal-stagger]'), function (el) {
+    if (el.tagName === 'VIDEO' && el.getAttribute('data-reveal') === 'zoom') { revealWhenReady(el); return; }
+    // Already on screen at load (e.g. the hero's logo slider sitting low in the first screen): reveal now,
+    // otherwise the observer's bottom margin would hold it back until the first scroll
+    var r = el.getBoundingClientRect();
+    if (r.top < window.innerHeight && r.bottom > 0) { reveal(el); return; }
+    observer.observe(el);
+  });
+})();
+
+
+/* ==========================================================================
+   18. Global functions called from inline HTML
    These must stay global (onclick="..." / onsubmit="..." in the markup).
    ========================================================================== */
 
@@ -646,3 +1184,208 @@ function togglePassword() {
   passwordInput.type = show ? 'text' : 'password';
   if (eyeIcon) eyeIcon.classList.replace(show ? 'fa-eye-slash' : 'fa-eye', show ? 'fa-eye' : 'fa-eye-slash');
 }
+
+
+/* ==========================================================================
+   19. Image preloading for sliders, filters and scroll stories
+   Images inside [data-preload-images] keep loading="lazy", so they do not
+   slow down the first paint. As soon as the component comes within ~800px
+   of the viewport, all of its images are requested at once. Slides that are
+   still off-screen, cards hidden by a filter and stacked images are then
+   already loaded when they appear, so nothing pops in after a transition.
+   ========================================================================== */
+
+document.addEventListener('DOMContentLoaded', function () {
+  var groups = document.querySelectorAll('[data-preload-images]');
+  if (!groups.length) return;
+
+  function preload(group) {
+    group.querySelectorAll('img[loading="lazy"]').forEach(function (img) {
+      img.loading = 'eager';
+    });
+  }
+
+  // Older browsers without IntersectionObserver: load everything right away
+  if (!('IntersectionObserver' in window)) {
+    groups.forEach(preload);
+    return;
+  }
+
+  var observer = new IntersectionObserver(function (entries, obs) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        preload(entry.target);
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { rootMargin: '800px 0px' });
+
+  groups.forEach(function (group) { observer.observe(group); });
+});
+
+
+/* ==========================================================================
+   20. Portal login demo ([data-portal-demo]: home page card, Usluge mega menu, portal guide)
+   Zooms into the login form, signs in with ID + password, then with a one-time
+   e-mail code, zooms back out to the opening frame and starts again.
+   Runs only while visible; with reduced motion the static first frame stays.
+   ========================================================================== */
+
+(function () {
+  var demos = document.querySelectorAll('[data-portal-demo]');
+  if (!demos.length) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  Array.prototype.forEach.call(demos, function (root) {
+    var fit = root.querySelector('.pd-fit');
+    // data-fit="contain" (mega menu): the whole frame fits the box, centred
+    var contain = root.getAttribute('data-fit') === 'contain';
+    var resize = function () {
+      if (!contain) { fit.style.transform = 'scale(' + (root.clientWidth / 1267) + ')'; return; }
+      var w = root.clientWidth, h = root.clientHeight, s = Math.min(w / 1267, h / 1080);
+      var ox = (w - 1267 * s) / 2, oy = (h - 1080 * s) / 2;
+      fit.style.transform = 'translate(' + ox + 'px,' + oy + 'px) scale(' + s + ')';
+    };
+    resize();
+    if ('ResizeObserver' in window) new ResizeObserver(resize).observe(root);
+    else window.addEventListener('resize', resize);
+    // data-static: a still frame of the demo (portal guide steps), sized but not animated
+    if (reduce || root.hasAttribute('data-static') || !('IntersectionObserver' in window)) return;
+
+    var q = function (s) { return root.querySelector(s); };
+    var qa = function (s) { return root.querySelectorAll(s); };
+    var cursor = q('.pd-cursor');
+    var tabs = qa('.pd-tab');
+    var forms = qa('.pd-form');
+    var f1 = forms[0], f2 = forms[1];
+    var data = {
+      id: root.getAttribute('data-id'),
+      password: root.getAttribute('data-password'),
+      email: root.getAttribute('data-email'),
+      code: root.getAttribute('data-code')
+    };
+    var dy = parseInt(root.getAttribute('data-offset-y'), 10) || 0;
+    var timers = [];
+    var running = false;
+
+    function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
+    function stop() { timers.forEach(clearTimeout); timers = []; running = false; }
+    function move(x, y) { cursor.style.transform = 'translate(' + x + 'px,' + (y === 760 ? y : y + dy) + 'px)'; }
+    function press(el) {
+      cursor.classList.remove('is-click'); void cursor.getBoundingClientRect(); cursor.classList.add('is-click');
+      el.classList.add('is-pressed');
+      setTimeout(function () { el.classList.remove('is-pressed'); }, 160);
+    }
+    function focus(el) {
+      Array.prototype.forEach.call(qa('.pd-input.is-focus'), function (e) { e.classList.remove('is-focus'); });
+      if (el) el.classList.add('is-focus');
+    }
+    function type(el, text, start, speed) {
+      var v = el.querySelector('.pd-value');
+      for (var i = 1; i <= text.length; i++) {
+        (function (n) {
+          at(start + n * speed, function () { v.textContent = text.slice(0, n); el.classList.add('is-filled'); });
+        })(i);
+      }
+      return start + text.length * speed;
+    }
+    function setTab(i) {
+      Array.prototype.forEach.call(tabs, function (t, k) { t.classList.toggle('is-active', k === i); });
+      Array.prototype.forEach.call(forms, function (f, k) { f.classList.toggle('is-active', k === i); });
+    }
+    function clearForms() {
+      Array.prototype.forEach.call(qa('.pd-value, .pd-code'), function (v) { v.textContent = ''; });
+      Array.prototype.forEach.call(qa('.is-filled, .is-focus, .is-loading, .is-done, .is-sent, .is-checked'), function (e) {
+        e.classList.remove('is-filled', 'is-focus', 'is-loading', 'is-done', 'is-sent', 'is-checked');
+      });
+    }
+    function remember(form, t) {
+      var box = form.querySelector('.pd-check');
+      at(t, function () { move(423, 714); });
+      at(t + 550, function () { press(box); box.classList.add('is-checked'); focus(null); });
+      at(t + 850, function () { move(748, 714); });
+      return t + 1450;
+    }
+    function signIn(btn, t) {
+      at(t, function () { press(btn); btn.classList.add('is-loading'); focus(null); });
+      at(t + 700, function () { btn.classList.remove('is-loading'); btn.classList.add('is-done'); });
+      return t + 700;
+    }
+
+    function cycle() {
+      running = true;
+      var t = 50;
+      at(t, function () { root.classList.add('is-zoomed'); });
+
+      // 1. ID and password
+      var id = f1.querySelector('[data-field="id"]');
+      var pw = f1.querySelector('[data-field="password"]');
+      var b1 = f1.querySelector('[data-btn="login"]');
+      t += 1300;
+      at(t, function () { cursor.classList.add('is-on'); move(564, 548); });
+      t += 650;
+      at(t, function () { press(id); focus(id); });
+      t = type(id, data.id, t + 150, 60);
+      t += 250;
+      at(t, function () { move(564, 642); });
+      at(t + 550, function () { press(pw); focus(pw); });
+      t = type(pw, data.password, t + 700, 70);
+      t = signIn(b1, remember(f1, t + 250)) + 900;
+
+      // 2. One-time code by e-mail
+      var em = f2.querySelector('[data-field="email"]');
+      var send = f2.querySelector('[data-btn="send"]');
+      var b2 = f2.querySelector('[data-btn="login"]');
+      var codes = f2.querySelectorAll('.pd-code');
+      at(t, function () { move(745, 437); });
+      t += 600;
+      at(t, function () { press(tabs[1]); setTab(1); });
+      t += 500;
+      at(t, function () { move(530, 548); });
+      at(t + 550, function () { press(em); focus(em); });
+      t = type(em, data.email, t + 700, 55);
+      t += 250;
+      at(t, function () { move(788, 548); });
+      at(t + 600, function () { press(send); send.classList.add('is-sent'); focus(null); });
+      t += 1000;
+      Array.prototype.forEach.call(codes, function (c, k) {
+        at(t + k * 130, function () { c.textContent = data.code.charAt(k); c.classList.add('is-filled'); });
+      });
+      t += codes.length * 130 + 300;
+      t = signIn(b2, remember(f2, t)) + 900;
+
+      // 3. Back to the opening frame
+      at(t, function () { cursor.classList.remove('is-on'); move(980, 760); root.classList.remove('is-zoomed'); });
+      at(t + 450, function () { clearForms(); setTab(0); });
+      t += 1300 + 600;
+      at(t, function () { timers = []; cycle(); });
+    }
+
+    function reset() { stop(); clearForms(); setTab(0); root.classList.remove('is-zoomed'); cursor.classList.remove('is-on'); move(980, 760); }
+
+    // Inside a mega menu: run only while the menu is open
+    var menu = root.closest('.hoverElement');
+    if (menu) {
+      var start = function () { if (!running) cycle(); };
+      menu.addEventListener('mouseenter', start);
+      menu.addEventListener('focusin', function (e) { if (e.target.matches(':focus-visible')) start(); });
+      menu.addEventListener('mouseleave', function () { if (running && !menu.querySelector(':focus-visible')) reset(); });
+      menu.addEventListener('focusout', function (e) { if (running && !menu.contains(e.relatedTarget) && !menu.matches(':hover')) reset(); });
+      return;
+    }
+
+    // data-loop="continuous": start the first time the card is seen, then keep looping
+    var continuous = root.getAttribute('data-loop') === 'continuous';
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting && !running) {
+          cycle();
+          if (continuous) io.disconnect();
+        } else if (!entry.isIntersecting && running && !continuous) {
+          reset();
+        }
+      });
+    }, { threshold: 0.15 });
+    io.observe(root);
+  });
+})();

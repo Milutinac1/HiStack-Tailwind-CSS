@@ -1,3 +1,9 @@
+/*!
+ * HiStack Theme - Digi svet filter
+ * Version:     2.0.0
+ * Description: Category and search filter for the Digi svet / Digi World listing.
+ * License:     Proprietary. Copyright (c) 2025-2026 HiStack. All rights reserved.
+ */
 document.addEventListener('DOMContentLoaded', function () {
     var searchInput = document.getElementById('searchBlogInput');
     var categoryButtons = document.querySelectorAll('.category-link');
@@ -5,12 +11,12 @@ document.addEventListener('DOMContentLoaded', function () {
     var emptyState = document.getElementById('blogEmpty');
     if (!searchInput || !categoryButtons.length || !posts.length) return;
 
-    var ALL = 'sve kategorije';
+    var ALL = document.documentElement.lang === 'en' ? 'all categories' : 'sve kategorije';
     var ACTIVE = ['bg-secondary-red', 'text-white'];
     var IDLE = ['bg-red-100', 'text-secondary-red'];
     var state = { category: ALL, query: '' };
 
-    // Uklanja dijakritike i razlike u velikim/malim slovima ("Šta" -> "sta")
+    // Removes diacritics and case differences ("Šta" -> "sta")
     function normalizeText(text) {
         return (text || '')
             .normalize('NFD')
@@ -20,7 +26,7 @@ document.addEventListener('DOMContentLoaded', function () {
             .trim();
     }
 
-    // Normalizacija se radi jednom, ne pri svakom pritisku tastera
+    // Normalize once, not on every keystroke
     var items = Array.prototype.map.call(posts, function (post) {
         return {
             el: post,
@@ -50,13 +56,13 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // Pretraga po naslovu (radi zajedno sa izabranom kategorijom)
+    // Search by title (works together with the selected category)
     searchInput.addEventListener('input', function () {
         state.query = normalizeText(this.value);
         render();
     });
 
-    // Filtriranje po kategoriji, sa vidljivim aktivnim stanjem
+    // Filter by category, with a visible active state
     categoryButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
             state.category = normalizeText(btn.textContent);
