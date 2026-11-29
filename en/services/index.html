@@ -668,22 +668,21 @@
         <section class="w-full p-2 md:p-5">
             <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
             <div class="relative isolate overflow-hidden rounded-3xl w-full h-[calc(100svh-5rem)] md:h-[calc(100svh-7.5rem)] 2xl:h-[calc(100svh-7.8rem)] md:[@media(orientation:portrait)]:h-[min(calc(100svh-7.5rem),90vw)] min-h-[480px] flex flex-col justify-end shadow-2xl">
-                <video data-reveal="zoom" autoplay loop muted playsinline preload="auto" poster="/wp-content/uploads/2025/01/HiStack-Corporation-Final-V2-1-poster.webp" aria-hidden="true" class="absolute inset-0 -z-20 w-full h-full object-cover">
-                    <source src="/wp-content/uploads/2025/01/HiStack-Corporation-Final-V2-1.mp4" type="video/mp4">
-                </video>
-                <!-- Video overlay -->
+                <!-- Hero background -->
+                <canvas data-hero-bg data-reveal="zoom" aria-hidden="true" class="hero-bg absolute inset-0 -z-20 w-full h-full"></canvas>
+                <!-- Background overlay -->
                 <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/50 to-black/20" aria-hidden="true"></div>
 
                 <div class="container mx-auto px-5 pt-10 pb-6 sm:pb-8 lg:pb-12">
 
-                    <span data-reveal data-reveal-delay="150" class="inline-block bg-white/15 backdrop-blur-sm border border-white/25 text-white text-[clamp(14px,3.75vw,16px)] font-semibold px-5 py-2 rounded-full mb-4 sm:mb-5 max-md:[@media(max-height:700px)]:text-[clamp(11px,3vw,13px)] max-md:[@media(max-height:700px)]:px-4 max-md:[@media(max-height:700px)]:py-1.5">
+                    <span data-reveal data-reveal-delay="150" class="inline-block bg-white/15 backdrop-blur-sm border border-white/25 text-white text-[13px] md:text-sm lg:text-base font-semibold px-4 py-1.5 md:px-5 md:py-2 rounded-full mb-4 sm:mb-5">
                         Our services
                     </span>
                     <h1 data-reveal data-reveal-delay="270" class="max-w-3xl text-[clamp(28px,calc(29px_+_(100vw_-_375px)_*_0.1),35px)] sm:text-[35px] lg:text-[48px] xl:text-[56px] text-white font-semibold leading-[1.2]">
                         Your business. <br class="hidden sm:block"> <br class="sm:hidden"> Our digital solutions.
                     </h1>
-                    <p data-reveal data-reveal-delay="390" class="mt-[clamp(14px,4vw,18px)] sm:mt-5 max-w-2xl text-[clamp(14px,3.75vw,16px)] text-white/85 leading-relaxed">
-                        We design and build websites, digital products, mobile apps and e-commerce solutions for companies that want to grow securely and for the long term.
+                    <p data-reveal data-reveal-delay="390" class="mt-[clamp(14px,4vw,18px)] sm:mt-5 max-w-2xl text-[15px] lg:text-lg text-white/85 leading-relaxed max-md:[@media(max-height:700px)]:text-sm">
+                        Four disciplines, one partner: from strategy and design, through development and launch, to long-term support for your business.
                     </p>
 
                     <div data-reveal data-reveal-delay="510" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 lg:gap-7">
@@ -699,7 +698,7 @@
 
                     <!-- Client logos slider -->
                     <div data-reveal data-reveal-delay="630" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 lg:mt-10 pt-4 sm:pt-5 border-t border-white/20">
-                        <p class="mb-3 sm:mb-4 lg:mb-7 text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base font-normal text-white/85 max-md:[@media(max-height:700px)]:hidden">Connected with industry leaders.</p>
+                        <p class="mb-3 sm:mb-4 lg:mb-7 text-[13px] md:text-sm lg:text-base font-normal text-white/85">Connected with industry leaders.</p>
                         <div class="hs-marquee overflow-hidden cursor-grab [&.is-dragging]:cursor-grabbing select-none touch-pan-y [-webkit-mask-image:linear-gradient(to_right,transparent,#000_10%,#000_90%,transparent)] [mask-image:linear-gradient(to_right,transparent,#000_10%,#000_90%,transparent)]">
                             <ul class="hs-marquee-track flex w-max items-center">
                                 <!-- Set 1 -->
@@ -739,7 +738,7 @@
                 <p class="text-sm lg:text-base text-gray-500 font-semibold leading-relaxed mb-4">
                   We build every area within the same team and on the same technology foundation, so you don't have to coordinate multiple contractors.
                 </p>
-                <p class="text-sm lg:text-base text-gray-500 font-normal leading-relaxed lg:mb-7">
+                <p class="text-[15px] lg:text-base text-gray-500 font-normal leading-relaxed lg:mb-7">
                   We start from your business goals and choose technology that allows for long-term maintenance and growth. Not sure what you need? We choose the approach together.
                 </p>
                 <a href="/en/contact.html" class="js-apply group/link hidden lg:inline-flex items-center gap-2 text-sm lg:text-[17px] font-semibold text-[#D81535] hover:text-[#333333] transition-colors duration-200">Contact us <i class="far fa-long-arrow-right text-sm lg:text-base transition-transform duration-200 group-hover/link:translate-x-1" aria-hidden="true"></i></a>
@@ -829,7 +828,7 @@
               <span class="inline-block bg-red-100 text-secondary-red text-sm lg:text-base font-semibold px-5 py-2 rounded-full mb-4">Choosing a service</span>
               <h2 class="text-[28px] lg:text-[36px] xl:text-[44px] text-[#333333] font-semibold leading-tight">Which service do you need?</h2>
             </div>
-            <p class="text-sm lg:text-base text-gray-500 font-normal leading-relaxed">The services partly overlap, so they are easy to mix up. This overview shows when each one is the right choice, when you don't need it and what a better first step would be.</p>
+            <p class="text-[15px] lg:text-base text-gray-500 font-normal leading-relaxed">The services partly overlap, so they are easy to mix up. This overview shows when each one is the right choice, when you don't need it and what a better first step would be.</p>
           </div>
           <div class="rounded-3xl border border-red-100 bg-white shadow-[0_6px_17px_rgba(0,0,0,0.04)] overflow-hidden">
             <div data-scroll-hint class="hidden items-center justify-between gap-3 px-5 py-2.5 border-b border-red-100 bg-[#FEF7F8] transition-opacity duration-300"><span class="text-xs font-semibold text-gray-500">Swipe the table to the right to see all columns</span><span data-scroll-hint-icon class="flex items-center gap-1.5 text-secondary-red" aria-hidden="true"><i class="far fa-hand-pointer text-lg"></i><i class="far fa-long-arrow-right text-lg"></i></span></div>
@@ -898,7 +897,7 @@
               </table>
             </div>
           </div>
-          <p class="mt-5 text-sm lg:text-base text-gray-500 font-normal leading-relaxed">Services are often combined, for example an online store with a mobile app, or a SaaS platform with a marketing website. In that case, the same team runs the whole project. Not sure where to start? We choose the approach together during a consultation.</p>
+          <p class="mt-5 text-[15px] lg:text-base text-gray-500 font-normal leading-relaxed">Services are often combined, for example an online store with a mobile app, or a SaaS platform with a marketing website. In that case, the same team runs the whole project. Not sure where to start? We choose the approach together during a consultation.</p>
         </section>
         <!-- Service guide 'id_guide-01' section end -->
 
@@ -911,14 +910,14 @@
               <span class="inline-block bg-red-200 text-secondary-red text-sm lg:text-base font-semibold px-5 py-2 rounded-full mb-4">How we work</span>
               <!-- Heading system (experiment): semibold + light weight contrast -->
               <h2 class="text-[28px] lg:text-[36px] xl:text-[44px] font-semibold leading-tight mb-4">A clear process <span class="font-normal xl:font-light text-[length:inherit]">from the first conversation to support</span></h2>
-              <p class="text-sm lg:text-base text-white/90 leading-relaxed">Every project starts with analysis and planning. You know what is being done, when and why – at every stage.</p>
+              <p class="text-[15px] lg:text-base text-white/90 leading-relaxed">Every project starts with analysis and planning. You know what is being done, when and why – at every stage.</p>
             </div>
             <ol class="relative grid sm:grid-cols-2 lg:grid-cols-5 gap-x-6 gap-y-8">
-              <li class="border-t-2 border-white/40 pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">01</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Consultation and preparation</h3><p class="mt-2 text-sm lg:text-base text-white/85 leading-relaxed">Needs analysis and gathering the key information for the project.</p></li>
-              <li class="border-t-2 border-white/40 pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">02</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Demo design</h3><p class="mt-2 text-sm lg:text-base text-white/85 leading-relaxed">Visual and technical design based on your business goals.</p></li>
-              <li class="border-t-2 border-white/40 pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">03</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Development and implementation</h3><p class="mt-2 text-sm lg:text-base text-white/85 leading-relaxed">Coding, optimization and integration of all features.</p></li>
-              <li class="border-t-2 border-white/40 pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">04</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Testing and launch</h3><p class="mt-2 text-sm lg:text-base text-white/85 leading-relaxed">Thorough testing and go-live with final adjustments.</p></li>
-              <li class="border-t-2 border-white pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">05</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Support and maintenance</h3><p class="mt-2 text-sm lg:text-base text-white/85 leading-relaxed">We are here after the project is completed, because your success is our success.</p></li>
+              <li class="border-t-2 border-white/40 pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">01</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Consultation and preparation</h3><p class="mt-2 text-[15px] lg:text-base text-white/85 leading-relaxed">Needs analysis and gathering the key information for the project.</p></li>
+              <li class="border-t-2 border-white/40 pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">02</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Demo design</h3><p class="mt-2 text-[15px] lg:text-base text-white/85 leading-relaxed">Visual and technical design based on your business goals.</p></li>
+              <li class="border-t-2 border-white/40 pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">03</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Development and implementation</h3><p class="mt-2 text-[15px] lg:text-base text-white/85 leading-relaxed">Coding, optimization and integration of all features.</p></li>
+              <li class="border-t-2 border-white/40 pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">04</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Testing and launch</h3><p class="mt-2 text-[15px] lg:text-base text-white/85 leading-relaxed">Thorough testing and go-live with final adjustments.</p></li>
+              <li class="border-t-2 border-white pt-5"><span class="text-[36px] lg:text-[44px] font-semibold leading-none">05</span><h3 class="mt-4 text-lg lg:text-xl font-semibold leading-snug">Support and maintenance</h3><p class="mt-2 text-[15px] lg:text-base text-white/85 leading-relaxed">We are here after the project is completed, because your success is our success.</p></li>
             </ol>
           </div>
         </section>
@@ -1050,12 +1049,12 @@
                 <!-- Text -->
                 <div>
                     <h2 class="text-[28px] lg:text-[36px] xl:text-[44px] font-semibold leading-tight mb-4">Have a project in mind?</h2>
-                    <p class="text-sm lg:text-base max-w-xl text-white/90">Contact us to discuss the details of your project, explore the options and propose an approach that fits your goals.</p>
+                    <p class="text-[15px] lg:text-base max-w-xl text-white/90">Contact us to discuss the details of your project, explore the options and propose an approach that fits your goals.</p>
                 </div>
 
                 <!-- Action panel -->
                 <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/25 p-5 lg:p-6">
-                    <p class="flex items-center gap-2 text-sm lg:text-base text-white/90 mb-4">
+                    <p class="flex items-center gap-2 text-[15px] lg:text-base text-white/90 mb-4">
                         Data protection in line with the GDPR.
                     </p>
                     <div class="flex flex-col gap-3">
@@ -1073,10 +1072,14 @@
                     Subscribe to our newsletter
                     <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
                 </h3>
-                <p class="mt-3 text-sm lg:text-base text-gray-500">Stay up to date with our latest news, offers and events.</p>
+                <p class="mt-3 text-[15px] lg:text-base text-gray-500">Stay up to date with our latest news, offers and events.</p>
             </div>
             <div class="w-full lg:w-[48%] xl:w-[40%]">
                 <form action="https://formsubmit.co/histackdev@gmail.com" method="POST" class="flex flex-col sm:flex-row gap-3">
+                    <input type="hidden" name="_next" value="https://www.histack.rs/en/successfully-sent.html?newsletter=1">
+                    <input type="hidden" name="_subject" value="New newsletter signup (histack.rs, EN)">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
                     <input type="email" name="email" required placeholder="Enter your email address" aria-label="Email address" autocomplete="email"
                       class="flex-1 min-w-0 bg-transparent border-2 border-secondary-red rounded-full py-3.5 px-6 text-sm lg:text-base text-[#333333] placeholder:text-gray-400 outline-none focus:outline-none focus:ring-4 focus:ring-[#D81535]/15 transition-shadow duration-200">
                     <button type="submit" class="inline-flex items-center justify-center bg-secondary-red text-white text-sm lg:text-base font-semibold rounded-full py-3.5 px-7 transition duration-300 hover:bg-red-400 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#D81535]/25">
@@ -1093,7 +1096,7 @@
             <!-- Brand + contact -->
             <div class="col-span-2 lg:col-span-12 xl:col-span-3 text-[#333333]">
                 <img src="/wp-content/uploads/2025/01/histack-red-logo-v2.png" loading="lazy" alt="HiStack" class="h-12 w-auto">
-                <p class="mt-4 text-sm lg:text-base text-gray-500 max-w-xs">A digital partner for building websites, digital products, mobile apps and online stores.</p>
+                <p class="mt-4 text-[15px] lg:text-base text-gray-500 max-w-xs">A digital partner for building websites, digital products, mobile apps and online stores.</p>
                 <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 gap-x-8 gap-y-3 lg:gap-y-4">
                     <li class="flex items-center gap-3 text-sm lg:text-base">
                         <span class="flex shrink-0 items-center justify-center w-10 h-10 rounded-full bg-[#FDEFF1] text-secondary-red text-[18px]"><i class="fal fa-envelope text-lg" aria-hidden="true"></i></span>
@@ -1174,7 +1177,7 @@
                             <span class="min-w-0 flex-1">
                                 <span class="block text-sm lg:text-base font-semibold text-[#333333] leading-tight">Internal standard</span> <span class="block text-xs lg:text-[13px] text-gray-500">PDF document</span>
                             </span>
-                            <i class="fal fa-arrow-down-to-line hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
+                            <i class="fal fa-arrow-to-bottom hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li class="text-sm lg:text-base">
@@ -1183,7 +1186,7 @@
                             <span class="min-w-0 flex-1">
                                 <span class="block text-sm lg:text-base font-semibold text-[#333333] leading-tight">Technical compliance</span> <span class="block text-xs lg:text-[13px] text-gray-500">PDF document</span>
                             </span>
-                            <i class="fal fa-arrow-down-to-line hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
+                            <i class="fal fa-arrow-to-bottom hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
                         </a>
                     </li>
                 </ul>

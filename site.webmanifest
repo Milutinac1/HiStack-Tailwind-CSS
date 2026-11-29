@@ -1,0 +1,17 @@
+{
+  "name": "HiStack",
+  "short_name": "HiStack",
+  "description": "Digitalni partner za web razvoj, razvoj digitalnih proizvoda, mobilne aplikacije i rešenja za e-trgovinu.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "lang": "sr",
+  "display": "minimal-ui",
+  "background_color": "#FEF7F8",
+  "theme_color": "#D81535",
+  "icons": [
+    { "src": "/wp-content/uploads/2026/11/histack-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/wp-content/uploads/2026/11/histack-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/wp-content/uploads/2026/11/histack-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

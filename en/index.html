@@ -611,24 +611,23 @@
         <section class="w-full p-2 md:p-5">
             <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
             <div class="relative isolate overflow-hidden rounded-3xl w-full h-[calc(100svh-5rem)] md:h-[calc(100svh-7.5rem)] 2xl:h-[calc(100svh-7.8rem)] md:[@media(orientation:portrait)]:h-[min(calc(100svh-7.5rem),90vw)] min-h-[480px] flex flex-col justify-end shadow-2xl">
-                <video data-reveal="zoom" autoplay loop muted playsinline preload="auto" poster="/wp-content/uploads/2025/01/HiStack-Corporation-Final-V2-1-poster.webp" aria-hidden="true" class="absolute inset-0 -z-20 w-full h-full object-cover">
-                    <source src="/wp-content/uploads/2025/01/HiStack-Corporation-Final-V2-1.mp4" type="video/mp4">
-                </video>
-                <!-- Video overlay -->
+                <!-- Hero background -->
+                <canvas data-hero-bg data-reveal="zoom" aria-hidden="true" class="hero-bg absolute inset-0 -z-20 w-full h-full"></canvas>
+                <!-- Background overlay -->
                 <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/50 to-black/20" aria-hidden="true"></div>
 
                 <div class="container mx-auto px-5 pt-10 pb-6 sm:pb-8 lg:pb-12">
 
-                    <span data-reveal data-reveal-delay="150" class="inline-block bg-white/15 backdrop-blur-sm border border-white/25 text-white text-[clamp(14px,3.75vw,16px)] font-semibold px-5 py-2 rounded-full mb-4 sm:mb-5 max-md:[@media(max-height:700px)]:text-[clamp(11px,3vw,13px)] max-md:[@media(max-height:700px)]:px-4 max-md:[@media(max-height:700px)]:py-1.5">
+                    <span data-reveal data-reveal-delay="150" class="inline-block bg-white/15 backdrop-blur-sm border border-white/25 text-white text-[13px] md:text-sm lg:text-base font-semibold px-4 py-1.5 md:px-5 md:py-2 rounded-full mb-4 sm:mb-5">
                        Your reliable digital partner
                     </span>
                     <h1 data-reveal data-reveal-delay="270" class="max-w-3xl text-[clamp(28px,calc(29px_+_(100vw_-_375px)_*_0.1),35px)] sm:text-[35px] md:text-[37px] lg:text-[48px] xl:text-[56px] text-white font-semibold leading-[1.2]">
                         We create the digital <br> future of your business
                     </h1>
                     
-                    <div data-reveal data-reveal-delay="390" class="flex items-center text-white/85 font-normal mt-[clamp(14px,4vw,18px)] sm:mt-6 lg:mt-8">
-                        <span class="text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base">Innovation</span> <span class="h-4 sm:h-5 w-px bg-white/60 mx-2.5 sm:mx-3 lg:mx-4" aria-hidden="true"></span> <span class="text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base">Custom development</span> <span class="h-4 sm:h-5 w-px bg-white/60 mx-2.5 sm:mx-3 lg:mx-4" aria-hidden="true"></span> <span class="text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base">Technical excellence</span>
-                    </div>
+                    <p data-reveal data-reveal-delay="390" class="max-w-[34rem] lg:max-w-xl text-white/85 font-normal text-[15px] lg:text-lg leading-relaxed mt-[clamp(14px,4vw,18px)] sm:mt-6 lg:mt-8 max-md:[@media(max-height:700px)]:text-sm">
+                        We build websites, digital products, mobile apps and e-commerce solutions tailored to your business – from idea to launch.
+                    </p>
 
                     <div data-reveal data-reveal-delay="510" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 lg:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4 lg:gap-7 w-full sm:w-auto">
                         <a href="/en/services/" class="inline-flex items-center gap-2 justify-center bg-white text-secondary-red text-sm lg:text-base py-3.5 sm:py-4 px-8 rounded-full font-semibold hover:bg-red-100 transition duration-300 shadow-xl">
@@ -643,7 +642,7 @@
 
                     <!-- Client logos slider -->
                     <div data-reveal data-reveal-delay="630" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 lg:mt-10 pt-4 sm:pt-5 border-t border-white/20">
-                        <p class="mb-3 sm:mb-4 lg:mb-7 text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base font-normal text-white/85">Connected with industry leaders.</p>
+                        <p class="mb-3 sm:mb-4 lg:mb-7 text-[13px] md:text-sm lg:text-base font-normal text-white/85">Connected with industry leaders.</p>
                         <div class="hs-marquee overflow-hidden cursor-grab [&.is-dragging]:cursor-grabbing select-none touch-pan-y [-webkit-mask-image:linear-gradient(to_right,transparent,#000_10%,#000_90%,transparent)] [mask-image:linear-gradient(to_right,transparent,#000_10%,#000_90%,transparent)]">
                             <ul class="hs-marquee-track flex w-max items-center">
                                 <!-- Set 1 -->
@@ -680,7 +679,7 @@
             </h2>
             <div class="container flex flex-col lg:flex-row items-stretch w-full 2xl:w-5/6 gap-5 xl:gap-6 mx-auto mt-8 lg:mt-12 text-gray-600 font-semibold">
               <div class="flex-1 flex flex-col rounded-3xl border border-red-100 pt-6 lg:pt-0 pb-6 xl:pb-7 text-left relative overflow-hidden">
-                <div class="hidden lg:flex w-full bg-[url('wp-content/uploads/2025/01/pouzdanost-card-bg.png')] bg-cover bg-left relative">
+                <div class="hidden lg:flex w-full bg-[url('/wp-content/uploads/2025/01/pouzdanost-card-bg.png')] bg-cover bg-left relative">
                   <img src="/wp-content/uploads/2025/01/pouzdanost-card-img.png" loading="lazy" alt="Hand drawing with a stylus on a graphics tablet">
                   <img src="/wp-content/uploads/2025/05/reliability-card-img-2.png" loading="lazy" alt="Chart showing client earnings growth on the platform" class="absolute top-5 right-0 w-[50%]">
                 </div>
@@ -692,7 +691,7 @@
                   </div>
                   <div class="lg:w-full space-y-4">
                     <h3 class="text-[22px] lg:text-[26px] text-secondary-red font-semibold">Reliability</h3>
-                    <p class="my-4 text-sm xl:text-base">Years of experience and dedication to every project make us a partner you can trust.</p>
+                    <p class="my-4 text-[15px] xl:text-base">Years of experience and dedication to every project make us a partner you can trust.</p>
                     <a href="/en/about.html" class="inline-flex gap-2 items-center bg-secondary-red text-white text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-red-400 transition duration-300 shadow-xl">
                       More about us
                       <i class="far fa-long-arrow-right"></i>
@@ -709,7 +708,7 @@
                   </div>
                   <div class="lg:w-full space-y-4">
                     <h3 class="text-[22px] lg:text-[26px] text-secondary-red font-semibold">Quality of execution</h3>
-                    <p class="text-sm xl:text-base">Every detail is carefully crafted so that your project meets the highest standards.</p>
+                    <p class="text-[15px] xl:text-base">Every detail is carefully crafted so that your project meets the highest standards.</p>
                   </div>
                 </div>
                 <div class="rounded-3xl border border-red-100 p-6 xl:p-7 text-left flex-1 flex lg:flex-wrap gap-4">
@@ -720,7 +719,7 @@
                   </div>
                   <div class="lg:w-full space-y-4">
                     <h3 class="text-[22px] lg:text-[26px] text-secondary-red font-semibold">Innovative solutions</h3>
-                    <p class="text-sm xl:text-base">We use the latest technologies and approaches to make your business distinctive and competitive.</p>
+                    <p class="text-[15px] xl:text-base">We use the latest technologies and approaches to make your business distinctive and competitive.</p>
                   </div>
                 </div>
               </div>
@@ -733,7 +732,7 @@
                   </div>
                   <div class="lg:w-full space-y-4">
                     <h3 class="text-[22px] lg:text-[26px] text-secondary-red font-semibold">Dedicated support</h3>
-                    <p class="text-sm xl:text-base">We are here for you after the project is completed, because your success is our success.</p>
+                    <p class="text-[15px] xl:text-base">We are here for you after the project is completed, because your success is our success.</p>
                   </div>
                 </div>
                 <!-- Portal login demo -->
@@ -907,10 +906,10 @@
                           Digital solutions <span class="font-normal xl:font-light text-[length:inherit]">for businesses</span>
                       </h2>
                       <span class="block bg-secondary-red w-12 h-[3px] rounded-full mb-5"></span>
-                      <p class="text-sm lg:text-base text-gray-600 mb-3 leading-relaxed">
+                      <p class="text-[15px] lg:text-base text-gray-600 mb-3 leading-relaxed">
                           We work with companies focused on digital transformation, helping them develop and bring innovative solutions to life through our technical knowledge and experience across different industries.
                       </p>
-                      <p class="text-sm lg:text-base text-gray-600 mb-7 leading-relaxed">
+                      <p class="text-[15px] lg:text-base text-gray-600 mb-7 leading-relaxed">
                           Web development, digital product development, mobile apps and e-commerce solutions. Whether you are building a new digital product or improving an existing business, we provide the technical expertise and capacity needed to achieve your goals.
                       </p>
                       <a href="/en/services/" class="inline-flex items-center gap-2 bg-secondary-red text-white text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-red-400 transition duration-300 shadow-xl">
@@ -936,7 +935,7 @@
                     </span>
                     <!-- Heading system (experiment): semibold + light weight contrast -->
                     <h2 class="text-[28px] lg:text-[36px] xl:text-[44px] text-white font-semibold mb-4 leading-tight">Technology tailored to <br> <span class="font-normal xl:font-light text-[length:inherit]">your ambitions</span></h2>
-                    <p class="text-white text-sm lg:text-base mb-7 leading-relaxed">We apply the latest technologies to deliver products that meet the most up-to-date standards. Rise above the competition with our support and become a market leader.</p>
+                    <p class="text-white text-[15px] lg:text-base mb-7 leading-relaxed">We apply the latest technologies to deliver products that meet the most up-to-date standards. Rise above the competition with our support and become a market leader.</p>
                     <a href="/en/contact.html" class="inline-flex items-center gap-2 max-w-max bg-white text-secondary-red text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-red-100 transition duration-300 shadow-xl">
                         Contact us
                         <i class="far fa-long-arrow-right"></i>
@@ -1022,10 +1021,10 @@
                             <span class="font-normal xl:font-light text-[length:inherit]">We turn ideas into</span> reality
                         </h2>
                         <span class="block bg-secondary-red w-12 h-[3px] rounded-full mb-5"></span>
-                        <p class="text-sm lg:text-base text-gray-600 mb-3 lg:mb-4 leading-relaxed">
+                        <p class="text-[15px] lg:text-base text-gray-600 mb-3 lg:mb-4 leading-relaxed">
                             We develop digital solutions tailored to the specific needs of your business. From the initial idea to final delivery, we combine technical expertise with a thoughtful approach to turn your requirements into functional digital products.
                         </p>
-                        <p class="text-sm lg:text-base text-gray-600 mb-7 leading-relaxed">
+                        <p class="text-[15px] lg:text-base text-gray-600 mb-7 leading-relaxed">
                             Whether you need a modern website, a mobile app, a digital product or an e-commerce solution, we support you in building technology that follows your business goals. Our approach focuses on functionality, reliability and room for further improvement.
                         </p>
                         <a href="/en/contact.html" class="inline-flex items-center gap-2 max-w-max bg-secondary-red text-white text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-red-400 transition duration-300 shadow-xl">
@@ -1073,7 +1072,7 @@
                 </h2>
                 <i class="fal fa-trophy text-secondary-red text-[24px] lg:text-[34px] xl:text-[40px]" aria-hidden="true"></i>
               </div>
-              <p class="text-sm lg:text-base text-gray-600 text-center mt-4 leading-relaxed">Experience, versatility and dedication — the values behind every project we deliver.</p>
+              <p class="text-[15px] lg:text-base text-gray-600 text-center mt-4 leading-relaxed">Experience, versatility and dedication — the values behind every project we deliver.</p>
             </div>
             <div class="text-center mt-12 space-y-5 2xl:w-5/6 mx-auto">
               <p class="text-[18px] lg:text-[24px] text-secondary-red">
@@ -1352,7 +1351,7 @@
                   <h3 class="media-title mt-4 xl:py-2 text-lg md:text-[22px] lg:text-[28px] xl:text-[38px] font-semibold leading-tight text-[#333333]">
                     <a href="/en/resources/expo-2027-belgrade.html">HiStack at EXPO 2027 Belgrade</a>
                   </h3>
-                  <p class="mt-3 lg:mt-4 max-w-xl text-sm md:text-base text-gray-600 leading-relaxed md:mb-5 lg:mb-0">
+                  <p class="mt-3 lg:mt-4 max-w-xl text-[15px] md:text-base text-gray-600 leading-relaxed md:mb-5 lg:mb-0">
                     HiStack visits EXPO 2027 Belgrade: exchanging knowledge and discussing web development, digital products, mobile apps, e-commerce and the use of AI.
                   </p>
                   <div class="mt-6 md:mt-auto lg:mt-8 flex items-center justify-between gap-4 border-t border-red-200 pt-5 lg:pt-7">
@@ -1386,7 +1385,7 @@
                     <h3 class="media-title mt-4 text-lg md:text-[22px] lg:text-xl xl:text-2xl font-semibold leading-tight text-[#333333]">
                       <a href="/en/resources/foundation.html">HiStack Foundation</a>
                     </h3>
-                    <p class="mt-3 text-sm md:text-base text-gray-600 leading-relaxed">Through the HiStack Foundation program, we build websites free of charge for non-profit organizations and humanitarian initiatives...</p>
+                    <p class="mt-3 text-[15px] md:text-base text-gray-600 leading-relaxed">Through the HiStack Foundation program, we build websites free of charge for non-profit organizations and humanitarian initiatives...</p>
                     <div class="mt-auto pt-5">
                       <div class="flex items-center justify-between gap-3 border-t border-red-100 pt-4">
                         <span class="flex items-center gap-2 text-sm xl:text-base text-gray-500"><i class="fal fa-clock"></i>3 min read</span> <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Read more <i class="far fa-long-arrow-right"></i></span>
@@ -1420,7 +1419,7 @@
                     <h3 class="media-title mt-4 text-lg md:text-[22px] lg:text-xl xl:text-2xl font-semibold leading-tight text-[#333333]">
                       <a href="/en/resources/collaboration-process.html">A guide to working with the HiStack team</a>
                     </h3>
-                    <p class="mt-3 text-sm md:text-base text-gray-600 leading-relaxed">From the first contact and preparing materials, through design and development, to delivery and post-launch support...</p>
+                    <p class="mt-3 text-[15px] md:text-base text-gray-600 leading-relaxed">From the first contact and preparing materials, through design and development, to delivery and post-launch support...</p>
                     <div class="mt-auto pt-5">
                       <div class="flex items-center justify-between gap-3 border-t border-red-100 pt-4">
                         <span class="flex items-center gap-2 text-sm xl:text-base text-gray-500"><i class="fal fa-clock"></i>4 min read</span> <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Read more <i class="far fa-long-arrow-right"></i></span>
@@ -1443,7 +1442,7 @@
                     <h3 class="media-title mt-4 text-lg md:text-[22px] lg:text-xl xl:text-2xl font-semibold leading-tight text-[#333333]">
                       <a href="/en/digi-world/digital-serbia-it-revolution-in-ecommerce.html">Digital Serbia: the IT revolution in e-commerce</a>
                     </h3>
-                    <p class="mt-3 text-sm md:text-base text-gray-600 leading-relaxed">How technology is changing e-commerce in Serbia and opening up new opportunities for growth...</p>
+                    <p class="mt-3 text-[15px] md:text-base text-gray-600 leading-relaxed">How technology is changing e-commerce in Serbia and opening up new opportunities for growth...</p>
                     <div class="mt-auto pt-5">
                       <div class="flex items-center justify-between gap-3 border-t border-red-100 pt-4">
                         <span class="flex items-center gap-2 text-sm xl:text-base text-gray-500"><i class="fal fa-clock"></i>5 min read</span> <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Read more <i class="far fa-long-arrow-right"></i></span>
@@ -1482,12 +1481,12 @@
                 <!-- Text -->
                 <div>
                     <h2 class="text-[28px] lg:text-[36px] xl:text-[44px] font-semibold leading-tight mb-4">Have a project in mind?</h2>
-                    <p class="text-sm lg:text-base max-w-xl text-white/90">Contact us to discuss the details of your project, explore the options and propose an approach that fits your goals.</p>
+                    <p class="text-[15px] lg:text-base max-w-xl text-white/90">Contact us to discuss the details of your project, explore the options and propose an approach that fits your goals.</p>
                 </div>
 
                 <!-- Action panel -->
                 <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/25 p-5 lg:p-6">
-                    <p class="flex items-center gap-2 text-sm lg:text-base text-white/90 mb-4">
+                    <p class="flex items-center gap-2 text-[15px] lg:text-base text-white/90 mb-4">
                         Data protection in line with the GDPR.
                     </p>
                     <div class="flex flex-col gap-3">
@@ -1505,10 +1504,14 @@
                     Subscribe to our newsletter
                     <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
                 </h3>
-                <p class="mt-3 text-sm lg:text-base text-gray-500">Stay up to date with our latest news, offers and events.</p>
+                <p class="mt-3 text-[15px] lg:text-base text-gray-500">Stay up to date with our latest news, offers and events.</p>
             </div>
             <div class="w-full lg:w-[48%] xl:w-[40%]">
                 <form action="https://formsubmit.co/histackdev@gmail.com" method="POST" class="flex flex-col sm:flex-row gap-3">
+                    <input type="hidden" name="_next" value="https://www.histack.rs/en/successfully-sent.html?newsletter=1">
+                    <input type="hidden" name="_subject" value="New newsletter signup (histack.rs, EN)">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
                     <input type="email" name="email" required placeholder="Enter your email address" aria-label="Email address" autocomplete="email"
                       class="flex-1 min-w-0 bg-transparent border-2 border-secondary-red rounded-full py-3.5 px-6 text-sm lg:text-base text-[#333333] placeholder:text-gray-400 outline-none focus:outline-none focus:ring-4 focus:ring-[#D81535]/15 transition-shadow duration-200">
                     <button type="submit" class="inline-flex items-center justify-center bg-secondary-red text-white text-sm lg:text-base font-semibold rounded-full py-3.5 px-7 transition duration-300 hover:bg-red-400 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#D81535]/25">
@@ -1525,7 +1528,7 @@
             <!-- Brand + contact -->
             <div class="col-span-2 lg:col-span-12 xl:col-span-3 text-[#333333]">
                 <img src="/wp-content/uploads/2025/01/histack-red-logo-v2.png" loading="lazy" alt="HiStack" class="h-12 w-auto">
-                <p class="mt-4 text-sm lg:text-base text-gray-500 max-w-xs">A digital partner for building websites, digital products, mobile apps and online stores.</p>
+                <p class="mt-4 text-[15px] lg:text-base text-gray-500 max-w-xs">A digital partner for building websites, digital products, mobile apps and online stores.</p>
                 <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 gap-x-8 gap-y-3 lg:gap-y-4">
                     <li class="flex items-center gap-3 text-sm lg:text-base">
                         <span class="flex shrink-0 items-center justify-center w-10 h-10 rounded-full bg-[#FDEFF1] text-secondary-red text-[18px]"><i class="fal fa-envelope text-lg" aria-hidden="true"></i></span>
@@ -1606,7 +1609,7 @@
                             <span class="min-w-0 flex-1">
                                 <span class="block text-sm lg:text-base font-semibold text-[#333333] leading-tight">Internal standard</span> <span class="block text-xs lg:text-[13px] text-gray-500">PDF document</span>
                             </span>
-                            <i class="fal fa-arrow-down-to-line hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
+                            <i class="fal fa-arrow-to-bottom hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li class="text-sm lg:text-base">
@@ -1615,7 +1618,7 @@
                             <span class="min-w-0 flex-1">
                                 <span class="block text-sm lg:text-base font-semibold text-[#333333] leading-tight">Technical compliance</span> <span class="block text-xs lg:text-[13px] text-gray-500">PDF document</span>
                             </span>
-                            <i class="fal fa-arrow-down-to-line hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
+                            <i class="fal fa-arrow-to-bottom hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
                         </a>
                     </li>
                 </ul>

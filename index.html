@@ -604,7 +604,7 @@
         <!-- Contact bar -->
         <div class="mt-auto shrink-0 flex flex-wrap items-center justify-between gap-x-4 gap-y-2 px-5 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] bg-[#D81534]/10">
         <a href="mailto:contact@histack.rs" class="inline-flex items-center gap-2 text-sm text-[#333333]"><i class="fal fa-envelope"></i>contact@histack.rs</a>
-        <a href="https://calendly.com/histackdev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-secondary-red"><i class="fal fa-calendar-alt"></i>Zakaži termin</a>
+        <a href="https://calendly.com/histackdev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-secondary-red"><i class="fal fa-calendar-alt"></i>Zakažite termin</a>
       </div>
       </div>
     </div>
@@ -618,28 +618,23 @@
         <section class="w-full p-2 md:p-5">
             <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
             <div class="relative isolate overflow-hidden rounded-3xl w-full h-[calc(100svh-5rem)] md:h-[calc(100svh-7.5rem)] 2xl:h-[calc(100svh-7.8rem)] md:[@media(orientation:portrait)]:h-[min(calc(100svh-7.5rem),90vw)] min-h-[480px] flex flex-col justify-end shadow-2xl">
-                <video data-reveal="zoom" autoplay loop muted playsinline preload="auto" poster="/wp-content/uploads/2025/01/HiStack-Corporation-Final-V2-1-poster.webp" aria-hidden="true" class="absolute inset-0 -z-20 w-full h-full object-cover">
-                    <source src="/wp-content/uploads/2025/01/HiStack-Corporation-Final-V2-1.mp4" type="video/mp4">
-                </video>
-                <!-- Video overlay -->
+                <!-- Hero background -->
+                <canvas data-hero-bg data-reveal="zoom" aria-hidden="true" class="hero-bg absolute inset-0 -z-20 w-full h-full"></canvas>
+                <!-- Background overlay -->
                 <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/50 to-black/20" aria-hidden="true"></div>
 
                 <div class="container mx-auto px-5 pt-10 pb-6 sm:pb-8 lg:pb-12">
 
-                    <span data-reveal data-reveal-delay="150" class="inline-block bg-white/15 backdrop-blur-sm border border-white/25 text-white text-[clamp(14px,3.75vw,16px)] font-semibold px-5 py-2 rounded-full mb-4 sm:mb-5 max-md:[@media(max-height:700px)]:text-[clamp(11px,3vw,13px)] max-md:[@media(max-height:700px)]:px-4 max-md:[@media(max-height:700px)]:py-1.5">
+                    <span data-reveal data-reveal-delay="150" class="inline-block bg-white/15 backdrop-blur-sm border border-white/25 text-white text-[13px] md:text-sm lg:text-base font-semibold px-4 py-1.5 md:px-5 md:py-2 rounded-full mb-4 sm:mb-5">
                        Vaš pouzdan digitalni partner
                     </span>
                     <h1 data-reveal data-reveal-delay="270" class="max-w-3xl text-[clamp(28px,calc(29px_+_(100vw_-_375px)_*_0.1),35px)] sm:text-[35px] md:text-[37px] lg:text-[48px] xl:text-[56px] text-white font-semibold leading-[1.2]">
                         Kreiramo digitalnu <br> budućnost vašeg biznisa
                     </h1>
                     
-                    <div data-reveal data-reveal-delay="390" class="flex items-center text-white/85 font-normal mt-[clamp(14px,4vw,18px)] sm:mt-6 lg:mt-8">
-                        <span class="text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base">Inovativna rešenja</span>
-                        <span class="h-4 sm:h-5 w-px bg-white/60 mx-2.5 sm:mx-3 lg:mx-4" aria-hidden="true"></span>
-                        <span class="text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base">Razvoj po meri</span>
-                        <span class="h-4 sm:h-5 w-px bg-white/60 mx-2.5 sm:mx-3 lg:mx-4" aria-hidden="true"></span>
-                        <span class="text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base">Tehnička izvrsnost</span>
-                    </div>
+                    <p data-reveal data-reveal-delay="390" class="max-w-[34rem] lg:max-w-xl text-white/85 font-normal text-[15px] lg:text-lg leading-relaxed mt-[clamp(14px,4vw,18px)] sm:mt-6 lg:mt-8 max-md:[@media(max-height:700px)]:text-sm">
+                        Razvijamo sajtove, digitalne proizvode, mobilne aplikacije i rešenja za <span class="whitespace-nowrap text-[length:inherit]">e-trgovinu</span>, prilagođene vašem poslovanju – od ideje do realizacije.
+                    </p>
 
                     <div data-reveal data-reveal-delay="510" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 lg:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4 lg:gap-7 w-full sm:w-auto">
                         <a href="/usluge/" class="inline-flex items-center gap-2 justify-center bg-white text-secondary-red text-sm lg:text-base py-3.5 sm:py-4 px-8 rounded-full font-semibold hover:bg-red-100 transition duration-300 shadow-xl">
@@ -654,7 +649,7 @@
 
                     <!-- Client logos slider -->
                     <div data-reveal data-reveal-delay="630" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 lg:mt-10 pt-4 sm:pt-5 border-t border-white/20">
-                        <p class="mb-3 sm:mb-4 lg:mb-7 text-[clamp(11px,3vw,13px)] md:text-sm lg:text-base font-normal text-white/85">Povezani sa liderima u industriji.</p>
+                        <p class="mb-3 sm:mb-4 lg:mb-7 text-[13px] md:text-sm lg:text-base font-normal text-white/85">Povezani sa liderima u industriji.</p>
                         <div class="hs-marquee overflow-hidden cursor-grab [&.is-dragging]:cursor-grabbing select-none touch-pan-y [-webkit-mask-image:linear-gradient(to_right,transparent,#000_10%,#000_90%,transparent)] [mask-image:linear-gradient(to_right,transparent,#000_10%,#000_90%,transparent)]">
                             <ul class="hs-marquee-track flex w-max items-center">
                                 <!-- Set 1 -->
@@ -691,7 +686,7 @@
             </h2>
             <div class="container flex flex-col lg:flex-row items-stretch w-full 2xl:w-5/6 gap-5 xl:gap-6 mx-auto mt-8 lg:mt-12 text-gray-600 font-semibold">
               <div class="flex-1 flex flex-col rounded-3xl border border-red-100 pt-6 lg:pt-0 pb-6 xl:pb-7 text-left relative overflow-hidden">
-                <div class="hidden lg:flex w-full bg-[url('wp-content/uploads/2025/01/pouzdanost-card-bg.png')] bg-cover bg-left relative">
+                <div class="hidden lg:flex w-full bg-[url('/wp-content/uploads/2025/01/pouzdanost-card-bg.png')] bg-cover bg-left relative">
                   <img src="/wp-content/uploads/2025/01/pouzdanost-card-img.png" loading="lazy" alt="Ruka crta grafičkom olovkom po tabletu">
                   <img src="/wp-content/uploads/2025/01/pouzdanost-card-img-2.png" loading="lazy" alt="Grafikon rasta zarade klijenata na platformi" class="absolute top-5 right-0 w-[50%]">
                 </div>
@@ -703,7 +698,7 @@
                   </div>
                   <div class="lg:w-full space-y-4">
                     <h3 class="text-[22px] lg:text-[26px] text-secondary-red font-semibold">Pouzdanost</h3>
-                    <p class="my-4 text-sm xl:text-base">Dugogodišnje iskustvo i posvećenost svakom projektu čine nas partnerom kojem možete verovati.</p>
+                    <p class="my-4 text-[15px] xl:text-base">Dugogodišnje iskustvo i posvećenost svakom projektu čine nas partnerom kojem možete verovati.</p>
                     <a href="/o-nama.html" class="inline-flex gap-2 items-center bg-secondary-red text-white text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-red-400 transition duration-300 shadow-xl">
                       Više o nama
                       <i class="far fa-long-arrow-right"></i>
@@ -720,7 +715,7 @@
                   </div>
                   <div class="lg:w-full space-y-4">
                     <h3 class="text-[22px] lg:text-[26px] text-secondary-red font-semibold">Kvalitet izrade</h3>
-                    <p class="text-sm xl:text-base">Svaki detalj je pažljivo izrađen kako bi vaš projekat bio u skladu sa najvišim standardima.</p>
+                    <p class="text-[15px] xl:text-base">Svaki detalj je pažljivo izrađen kako bi vaš projekat bio u skladu sa najvišim standardima.</p>
                   </div>
                 </div>
                 <div class="rounded-3xl border border-red-100 p-6 xl:p-7 text-left flex-1 flex lg:flex-wrap gap-4">
@@ -731,7 +726,7 @@
                   </div>
                   <div class="lg:w-full space-y-4">
                     <h3 class="text-[22px] lg:text-[26px] text-secondary-red font-semibold">Inovativna rešenja</h3>
-                    <p class="text-sm xl:text-base">Koristimo najnovije tehnologije i pristupe kako bismo vaš biznis učinili jedinstvenim i konkurentnim.</p>
+                    <p class="text-[15px] xl:text-base">Koristimo najnovije tehnologije i pristupe kako bismo vaš biznis učinili jedinstvenim i konkurentnim.</p>
                   </div>
                 </div>
               </div>
@@ -744,7 +739,7 @@
                   </div>
                   <div class="lg:w-full space-y-4">
                     <h3 class="text-[22px] lg:text-[26px] text-secondary-red font-semibold">Posvećena podrška</h3>
-                    <p class="text-sm xl:text-base">Tu smo za vas i nakon završetka projekta, jer vaš uspeh je i naš uspeh.</p>
+                    <p class="text-[15px] xl:text-base">Tu smo za vas i nakon završetka projekta, jer vaš uspeh je i naš uspeh.</p>
                   </div>
                 </div>
                 <!-- Portal login demo -->
@@ -918,16 +913,16 @@
                           Digitalna rešenja <span class="font-normal xl:font-light text-[length:inherit]">za preduzeća</span>
                       </h2>
                       <span class="block bg-secondary-red w-12 h-[3px] rounded-full mb-5"></span>
-                      <p class="text-sm lg:text-base text-gray-600 mb-3 leading-relaxed">
+                      <p class="text-[15px] lg:text-base text-gray-600 mb-3 leading-relaxed">
                           Sarađujemo sa kompanijama fokusiranim na digitalnu transformaciju, pomažući im da razviju
                           i ožive inovativna rešenja kroz naše tehničko znanje i iskustvo u različitim industrijama.
                       </p>
-                      <p class="text-sm lg:text-base text-gray-600 mb-7 leading-relaxed">
+                      <p class="text-[15px] lg:text-base text-gray-600 mb-7 leading-relaxed">
                           Web razvoj, razvoj digitalnih proizvoda, mobilne aplikacije i rešenja za e-trgovinu. Bilo da razvijate novi digitalni
                            proizvod ili unapređujete postojeće poslovanje, pružamo tehničku stručnost i kapacitete potrebne za realizaciju vaših ciljeva.
                       </p>
                       <a href="/usluge/" class="inline-flex items-center gap-2 bg-secondary-red text-white text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-red-400 transition duration-300 shadow-xl">
-                          Saznaj više 
+                          Saznajte više 
                           <i class="far fa-long-arrow-right"></i>
                       </a>
                   </div>
@@ -949,7 +944,7 @@
                     </span>
                     <!-- Heading system (experiment): semibold + light weight contrast -->
                     <h2 class="text-[28px] lg:text-[36px] xl:text-[44px] text-white font-semibold mb-4 leading-tight">Tehnologija prilagođena <br> <span class="font-normal xl:font-light text-[length:inherit]">vašim ambicijama</span></h2>
-                    <p class="text-white text-sm lg:text-base mb-7 leading-relaxed">Primenjujemo najnovije tehnologije kako bismo Vam isporučili proizvode u skladu s najsavremenijim standardima. Podignite se iznad konkurencije uz našu podršku i postanite lider na tržištu.</p>
+                    <p class="text-white text-[15px] lg:text-base mb-7 leading-relaxed">Primenjujemo najnovije tehnologije kako bismo vam isporučili proizvode u skladu s najsavremenijim standardima. Podignite se iznad konkurencije uz našu podršku i postanite lider na tržištu.</p>
                     <a href="/kontakt.html" class="inline-flex items-center gap-2 max-w-max bg-white text-secondary-red text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-red-100 transition duration-300 shadow-xl">
                         Kontaktirajte nas
                         <i class="far fa-long-arrow-right"></i>
@@ -967,7 +962,7 @@
                         <div class="min-w-0">
                           <h3 class="font-semibold">
                             <a href="/usluge/web-razvoj.html" class="block text-[18px] xl:text-[20px] 2xl:text-[24px] font-semibold leading-snug after:absolute after:inset-0 focus-visible:outline-none focus-visible:after:ring-4 focus-visible:after:ring-inset focus-visible:after:ring-red-400">
-                              Web dizajn & razvoj: <br class="block lg:hidden xl:block"> Sajtovi i web aplikacije
+                              Web razvoj: <br class="block lg:hidden xl:block"> Sajtovi i web aplikacije
                             </a>
                           </h3>
                         </div>
@@ -1035,11 +1030,11 @@
                             <span class="font-normal xl:font-light text-[length:inherit]">Pretvaramo ideje u</span> stvarnost
                         </h2>
                         <span class="block bg-secondary-red w-12 h-[3px] rounded-full mb-5"></span>
-                        <p class="text-sm lg:text-base text-gray-600 mb-3 lg:mb-4 leading-relaxed">
+                        <p class="text-[15px] lg:text-base text-gray-600 mb-3 lg:mb-4 leading-relaxed">
                             Razvijamo digitalna rešenja prilagođena specifičnim potrebama vašeg poslovanja. Od početne ideje do finalne realizacije,
                              povezujemo tehničku ekspertizu i promišljen pristup kako bismo vaše zahteve pretvorili u funkcionalne digitalne proizvode.
                         </p>
-                        <p class="text-sm lg:text-base text-gray-600 mb-7 leading-relaxed">
+                        <p class="text-[15px] lg:text-base text-gray-600 mb-7 leading-relaxed">
                             Bilo da vam je potreban savremen web sajt, mobilna aplikacija, digitalni proizvod ili rešenje za e-trgovinu, pružamo podršku u razvoju
                              tehnologije koja prati vaše poslovne ciljeve. Naš pristup usmeren je na funkcionalnost, pouzdanost i mogućnost daljeg unapređenja.
                         </p>
@@ -1088,7 +1083,7 @@
                 </h2>
                 <i class="fal fa-trophy text-secondary-red text-[24px] lg:text-[34px] xl:text-[40px]" aria-hidden="true"></i>
               </div>
-              <p class="text-sm lg:text-base text-gray-600 text-center mt-4 leading-relaxed">Iskustvo, raznovrsnost i posvećenost — vrednosti koje stoje iza svakog našeg projekta.</p>
+              <p class="text-[15px] lg:text-base text-gray-600 text-center mt-4 leading-relaxed">Iskustvo, raznovrsnost i posvećenost — vrednosti koje stoje iza svakog našeg projekta.</p>
             </div>
             <div class="text-center mt-12 space-y-5 2xl:w-5/6 mx-auto">
               <p class="text-[18px] lg:text-[24px] text-secondary-red">
@@ -1367,12 +1362,12 @@
                   <h3 class="media-title mt-4 xl:py-2 text-lg md:text-[22px] lg:text-[28px] xl:text-[38px] font-semibold leading-tight text-[#333333]">
                     <a href="/resursi/expo-2027-belgrade.html">HiStack na EXPO 2027 Belgrade</a>
                   </h3>
-                  <p class="mt-3 lg:mt-4 max-w-xl text-sm md:text-base text-gray-600 leading-relaxed md:mb-5 lg:mb-0">
+                  <p class="mt-3 lg:mt-4 max-w-xl text-[15px] md:text-base text-gray-600 leading-relaxed md:mb-5 lg:mb-0">
                     HiStack posećuje EXPO 2027 Belgrade: razmena znanja i razgovori o web razvoju, digitalnim proizvodima, mobilnim aplikacijama, e-trgovini i primeni AI.
                   </p>
                   <div class="mt-6 md:mt-auto lg:mt-8 flex items-center justify-between gap-4 border-t border-red-200 pt-5 lg:pt-7">
                     <span class="flex items-center gap-2 text-sm xl:text-base text-gray-500"><i class="fal fa-clock"></i>3 minuta čitanja</span>
-                    <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Pročitaj više <i class="far fa-long-arrow-right"></i></span>
+                    <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Pročitajte više <i class="far fa-long-arrow-right"></i></span>
                   </div>
                 </div>
               </article>
@@ -1402,11 +1397,11 @@
                     <h3 class="media-title mt-4 text-lg md:text-[22px] lg:text-xl xl:text-2xl font-semibold leading-tight text-[#333333]">
                       <a href="/resursi/fondacija.html">HiStack Fondacija</a>
                     </h3>
-                    <p class="mt-3 text-sm md:text-base text-gray-600 leading-relaxed">Kroz program HiStack Fondacija izrađujemo sajtove bez naknade za neprofitne organizacije i humanitarne inicijative...</p>
+                    <p class="mt-3 text-[15px] md:text-base text-gray-600 leading-relaxed">Kroz program HiStack Fondacija izrađujemo sajtove bez naknade za neprofitne organizacije i humanitarne inicijative...</p>
                     <div class="mt-auto pt-5">
                       <div class="flex items-center justify-between gap-3 border-t border-red-100 pt-4">
                         <span class="flex items-center gap-2 text-sm xl:text-base text-gray-500"><i class="fal fa-clock"></i>3 minuta čitanja</span>
-                        <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Pročitaj više <i class="far fa-long-arrow-right"></i></span>
+                        <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Pročitajte više <i class="far fa-long-arrow-right"></i></span>
                       </div>
                     </div>
                   </div>
@@ -1437,11 +1432,11 @@
                     <h3 class="media-title mt-4 text-lg md:text-[22px] lg:text-xl xl:text-2xl font-semibold leading-tight text-[#333333]">
                       <a href="/resursi/proces-saradnje.html">Vodič kroz saradnju sa HiStack timom</a>
                     </h3>
-                    <p class="mt-3 text-sm md:text-base text-gray-600 leading-relaxed">Od prvog kontakta i pripreme materijala, preko dizajna i razvoja, do isporuke i podrške nakon lansiranja...</p>
+                    <p class="mt-3 text-[15px] md:text-base text-gray-600 leading-relaxed">Od prvog kontakta i pripreme materijala, preko dizajna i razvoja, do isporuke i podrške nakon lansiranja...</p>
                     <div class="mt-auto pt-5">
                       <div class="flex items-center justify-between gap-3 border-t border-red-100 pt-4">
                         <span class="flex items-center gap-2 text-sm xl:text-base text-gray-500"><i class="fal fa-clock"></i>4 minuta čitanja</span>
-                        <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Pročitaj više <i class="far fa-long-arrow-right"></i></span>
+                        <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Pročitajte više <i class="far fa-long-arrow-right"></i></span>
                       </div>
                     </div>
                   </div>
@@ -1461,11 +1456,11 @@
                     <h3 class="media-title mt-4 text-lg md:text-[22px] lg:text-xl xl:text-2xl font-semibold leading-tight text-[#333333]">
                       <a href="/digi-svet/digitalna-srbija-it-revolucija-u-e-trgovini.html">Digitalna Srbija: IT revolucija u e-trgovini</a>
                     </h3>
-                    <p class="mt-3 text-sm md:text-base text-gray-600 leading-relaxed">Kako tehnološka rešenja menjaju e-trgovinu u Srbiji i otvaraju nove prilike za razvoj...</p>
+                    <p class="mt-3 text-[15px] md:text-base text-gray-600 leading-relaxed">Kako tehnološka rešenja menjaju e-trgovinu u Srbiji i otvaraju nove prilike za razvoj...</p>
                     <div class="mt-auto pt-5">
                       <div class="flex items-center justify-between gap-3 border-t border-red-100 pt-4">
                         <span class="flex items-center gap-2 text-sm xl:text-base text-gray-500"><i class="fal fa-clock"></i>5 minuta čitanja</span>
-                        <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Pročitaj više <i class="far fa-long-arrow-right"></i></span>
+                        <span aria-hidden="true" class="media-more flex items-center gap-2 text-sm xl:text-base font-semibold text-secondary-red">Pročitajte više <i class="far fa-long-arrow-right"></i></span>
                       </div>
                     </div>
                   </div>
@@ -1501,12 +1496,12 @@
                 <!-- Text -->
                 <div>
                     <h2 class="text-[28px] lg:text-[36px] xl:text-[44px] font-semibold leading-tight mb-4">Imate projekat na umu?</h2>
-                    <p class="text-sm lg:text-base max-w-xl text-white/90">Kontaktirajte nas da razgovaramo o detaljima projekta, istražimo opcije i predložimo pristup koji odgovara vašim ciljevima.</p>
+                    <p class="text-[15px] lg:text-base max-w-xl text-white/90">Kontaktirajte nas da razgovaramo o detaljima projekta, istražimo opcije i predložimo pristup koji odgovara vašim ciljevima.</p>
                 </div>
 
                 <!-- Action panel -->
                 <div class="rounded-2xl bg-white/10 backdrop-blur-sm border border-white/25 p-5 lg:p-6">
-                    <p class="flex items-center gap-2 text-sm lg:text-base text-white/90 mb-4">
+                    <p class="flex items-center gap-2 text-[15px] lg:text-base text-white/90 mb-4">
                         Zaštita podataka u skladu sa GDPR-om.
                     </p>
                     <div class="flex flex-col gap-3">
@@ -1531,10 +1526,14 @@
                     Prijavite se na newsletter
                     <span class="block w-6 h-0.5 mt-2 rounded-full bg-secondary-red" aria-hidden="true"></span>
                 </h3>
-                <p class="mt-3 text-sm lg:text-base text-gray-500">Budite u toku sa najnovijim vestima, promocijama i događanjima.</p>
+                <p class="mt-3 text-[15px] lg:text-base text-gray-500">Budite u toku sa najnovijim vestima, promocijama i događanjima.</p>
             </div>
             <div class="w-full lg:w-[48%] xl:w-[40%]">
                 <form action="https://formsubmit.co/histackdev@gmail.com" method="POST" class="flex flex-col sm:flex-row gap-3">
+                    <input type="hidden" name="_next" value="https://www.histack.rs/uspesno-poslato.html?newsletter=1">
+                    <input type="hidden" name="_subject" value="Nova prijava na newsletter (histack.rs)">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
                     <input type="email" name="email" required placeholder="Unesite email adresu" aria-label="Email adresa" autocomplete="email"
                       class="flex-1 min-w-0 bg-transparent border-2 border-secondary-red rounded-full py-3.5 px-6 text-sm lg:text-base text-[#333333] placeholder:text-gray-400 outline-none focus:outline-none focus:ring-4 focus:ring-[#D81535]/15 transition-shadow duration-200">
                     <button type="submit" class="inline-flex items-center justify-center bg-secondary-red text-white text-sm lg:text-base font-semibold rounded-full py-3.5 px-7 transition duration-300 hover:bg-red-400 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[#D81535]/25">
@@ -1551,7 +1550,7 @@
             <!-- Brand + contact -->
             <div class="col-span-2 lg:col-span-12 xl:col-span-3 text-[#333333]">
                 <img src="/wp-content/uploads/2025/01/histack-red-logo-v2.png" loading="lazy" alt="HiStack" class="h-12 w-auto">
-                <p class="mt-4 text-sm lg:text-base text-gray-500 max-w-xs">Digitalni partner za razvoj sajtova, digitalnih proizvoda, mobilnih aplikacija i online prodavnica.</p>
+                <p class="mt-4 text-[15px] lg:text-base text-gray-500 max-w-xs">Digitalni partner za razvoj sajtova, digitalnih proizvoda, mobilnih aplikacija i online prodavnica.</p>
                 <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-1 gap-x-8 gap-y-3 lg:gap-y-4">
                     <li class="flex items-center gap-3 text-sm lg:text-base">
                         <span class="flex shrink-0 items-center justify-center w-10 h-10 rounded-full bg-[#FDEFF1] text-secondary-red text-[18px]"><i class="fal fa-envelope text-lg" aria-hidden="true"></i></span>
@@ -1633,7 +1632,7 @@
                                 <span class="block text-sm lg:text-base font-semibold text-[#333333] leading-tight">Interni standard</span>
                                 <span class="block text-xs lg:text-[13px] text-gray-500">PDF dokument</span>
                             </span>
-                            <i class="fal fa-arrow-down-to-line hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
+                            <i class="fal fa-arrow-to-bottom hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
                         </a>
                     </li>
                     <li class="text-sm lg:text-base">
@@ -1643,7 +1642,7 @@
                                 <span class="block text-sm lg:text-base font-semibold text-[#333333] leading-tight">Tehnička usaglašenost</span>
                                 <span class="block text-xs lg:text-[13px] text-gray-500">PDF dokument</span>
                             </span>
-                            <i class="fal fa-arrow-down-to-line hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
+                            <i class="fal fa-arrow-to-bottom hidden sm:block text-gray-400 group-hover:text-[#D81535] transition-colors duration-200" aria-hidden="true"></i>
                         </a>
                     </li>
                 </ul>

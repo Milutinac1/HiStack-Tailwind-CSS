@@ -30,6 +30,9 @@
  * 18. Global functions called from inline HTML (onclick / onsubmit)
  * 19. Image preloading for sliders, filters and scroll stories
  * 20. Portal login demo (home page card and Usluge mega menu)
+ * 21. Build demo (home page)
+ * 22. Hero background: WebGL planet at sunrise (full-height heroes, SR and EN)
+ * 23. Thank-you page after a newsletter signup
  *
  * Every block checks that its elements exist before using them, so one missing
  * element on a page can no longer stop the rest of the script.
@@ -228,7 +231,6 @@ window.addEventListener('load', function () {
     { name: 'Razvoj digitalnih proizvoda', url: '/usluge/razvoj-digitalnih-proizvoda.html' },
     { name: 'Razvoj mobilnih aplikacija', url: '/usluge/razvoj-mobilnih-aplikacija.html' },
     { name: 'Rešenja za e-trgovinu', url: '/usluge/resenja-za-e-trgovinu.html' },
-    { name: 'Cene i paketi', url: '/cene-i-paketi.html' },
     { name: 'O nama', url: '/o-nama.html' },
     { name: 'Projekti', url: '/projekti/' },
     { name: 'Digi svet', url: '/digi-svet/' },
@@ -1387,5 +1389,311 @@ document.addEventListener('DOMContentLoaded', function () {
       });
     }, { threshold: 0.15 });
     io.observe(root);
+  });
+})();
+
+
+/* ==========================================================================
+   21. Build demo ([data-build-demo]: home page, "Pretvaramo ideje u stvarnost")
+   Builds a site in four steps: wireframe, design, code, launch. Then fades
+   out and starts again. Runs only while visible; with reduced motion the
+   finished, launched frame stays.
+   ========================================================================== */
+
+(function () {
+  var demos = document.querySelectorAll('[data-build-demo]');
+  if (!demos.length) return;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var W = 1200, H = 860;
+
+  Array.prototype.forEach.call(demos, function (root) {
+    var fit = root.querySelector('.bd-fit');
+    var resize = function () {
+      var w = root.clientWidth, h = root.clientHeight, s = Math.min(w / W, h / H);
+      fit.style.transform = 'translate(' + (w - W * s) / 2 + 'px,' + (h - H * s) / 2 + 'px) scale(' + s + ')';
+    };
+    resize();
+    if ('ResizeObserver' in window) new ResizeObserver(resize).observe(root);
+    else window.addEventListener('resize', resize);
+
+    var steps = root.querySelectorAll('.bd-steps li');
+    var pre = root.querySelector('.bd-pre');
+    var src = root.querySelector('.bd-src');
+    var lines = src ? Array.prototype.slice.call(src.content.children) : [];
+    function setStep(n) {
+      Array.prototype.forEach.call(steps, function (li, i) {
+        li.classList.toggle('is-done', i < n - 1);
+        li.classList.toggle('is-active', i === n - 1);
+      });
+    }
+
+    if (reduce || !('IntersectionObserver' in window)) {
+      root.classList.add('is-wire', 'is-design', 'is-live');
+      setStep(4);
+      return;
+    }
+
+    var timers = [];
+    var running = false;
+    function at(ms, fn) { timers.push(setTimeout(fn, ms)); }
+    function stop() { timers.forEach(clearTimeout); timers = []; running = false; }
+    function clear() {
+      root.classList.add('is-reset');
+      root.classList.remove('is-wire', 'is-design', 'is-code', 'is-live', 'is-out');
+      pre.innerHTML = '';
+      setStep(0);
+      void root.offsetWidth;
+      requestAnimationFrame(function () { root.classList.remove('is-reset'); });
+    }
+
+    function cycle() {
+      running = true;
+      var t = 150;
+      at(t, function () { root.classList.add('is-wire'); setStep(1); });
+      t += 2600;
+      at(t, function () { root.classList.add('is-design'); setStep(2); });
+      t += 2800;
+      at(t, function () { root.classList.add('is-code'); setStep(3); });
+      lines.forEach(function (line, i) {
+        at(t + 600 + i * 330, function () { pre.appendChild(line.cloneNode(true)); });
+      });
+      t += 600 + lines.length * 330 + 1000;
+      at(t, function () { root.classList.remove('is-code'); root.classList.add('is-live'); setStep(4); });
+      t += 3800;
+      at(t, function () { root.classList.add('is-out'); });
+      t += 600;
+      at(t, clear);
+      t += 400;
+      at(t, function () { timers = []; cycle(); });
+    }
+
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting && !running) cycle();
+        else if (!entry.isIntersecting && running) { stop(); clear(); }
+      });
+    }, { threshold: 0.15 });
+    io.observe(root);
+  });
+})();
+
+
+/* ==========================================================================
+   22. Hero background ([data-hero-bg]: full-height heroes on the home, about and service
+   pages, SR and EN, until the brand video is ready)
+   A night-side planet seen from orbit at sunrise, drawn with one WebGL fragment
+   shader (no library): the surface has continents, drifting clouds and city
+   lights, the red atmosphere lights up as the sun rises over the horizon, and the
+   sky has a slowly flowing nebula, three layers of twinkling stars and an
+   occasional shooting star. The camera drifts slowly and follows the pointer
+   (parallax). About 30 fps, paused when the hero is off screen or the tab is
+   hidden; with reduced motion a single still frame is drawn. The render size is
+   capped so large and mobile screens stay light. Without WebGL the canvas keeps
+   its CSS gradient (style.css, .hero-bg).
+   ========================================================================== */
+
+(function () {
+  var canvas = document.querySelector('[data-hero-bg]');
+  if (!canvas) return;
+  var gl = canvas.getContext('webgl', { antialias: false, alpha: false, depth: false, powerPreference: 'low-power' });
+  if (!gl) return;
+
+  var VERT = 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+  var FRAG = [
+    '#ifdef GL_FRAGMENT_PRECISION_HIGH',
+    'precision highp float;',
+    '#else',
+    'precision mediump float;',
+    '#endif',
+    'uniform vec2 r;uniform float t;uniform float u;uniform vec2 m;uniform float k;',
+    'float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
+    'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);',
+    '  return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+1.),f.x),f.y);}',
+    'float fbm(vec2 p){float v=0.,a=.5;for(int k=0;k<5;k++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}',
+    'float fb3(vec2 p){float v=0.,a=.5;for(int k=0;k<3;k++){v+=a*n(p);p=p*2.03+vec2(1.7,9.2);a*=.5;}return v;}',
+    // one star layer: sc = density, th = rarity, k = seed
+    'float stars(vec2 p,float sc,float th,float k){',
+    '  vec2 g=p*sc+k;vec2 id=floor(g);float s=h(id);',
+    '  vec2 o=vec2(h(id+3.1),h(id+7.7))-.5;',
+    '  float d=length(fract(g)-.5-o*.6);',
+    '  float tw=.6+.4*sin(t*(.8+2.*h(id+1.9))+s*60.);',
+    '  return step(th,s)*smoothstep(.12+.1*h(id+5.3),0.,d)*tw;}',
+    'void main(){',
+    '  vec2 p=(gl_FragCoord.xy-.5*r)/r.y;',
+    '  float asp=r.x/r.y;',
+    '  float e=smoothstep(0.,1.,clamp(u/5.,0.,1.));',    // sunrise intro, 0 -> 1 over 5 s
+    '  vec2 cam=vec2(sin(t*.07),cos(t*.053))*.012+m*.02;', // slow drift + pointer parallax
+    '  vec2 pp=p+cam;',
+    '  vec2 c=vec2(mix(min(.3*asp,.5),0.,k),mix(-3.8,-4.22-.12*(1.-min(asp,1.)),k));', // planet centre below the frame (k = 1: centred layout, horizon between the buttons and the logos)
+    '  float R=4.;',
+    '  vec2 q=pp-c;float len=length(q);float d=len-R;vec2 nr=q/len;',
+    '  float a=mix(-.2,.03,e)+.05*sin(t*.045)*e;',      // the sun rises, then drifts along the horizon
+    '  vec2 L=vec2(sin(a),cos(a));',
+    '  vec3 L3=normalize(vec3(L*.42,-1.));',                // the sun is behind the planet
+    '  float face=dot(nr,L);',
+    '  float lit=smoothstep(-.35,1.,face);',
+    '  vec3 red=vec3(.85,.08,.21),hot=vec3(1.,.36,.43),wht=vec3(1.,.87,.89);',
+    '  vec3 col=vec3(.010,.010,.014);',
+    '  if(d>0.){',
+    // sky: nebula, stars, shooting star, atmosphere
+    '    vec2 np=(p+cam*.3)*1.7+vec2(t*.004,0.);',
+    '    float w=fb3(np*1.2+vec2(0.,t*.012));',
+    '    float nb=fbm(np+w*1.6-vec2(t*.009,t*.004));',
+    '    float side=mix(.25+.75*smoothstep(-.1,.7,p.x/max(asp*.5,.5)-p.y*.4),.35+.65*smoothstep(.08,.45,abs(p.x)/max(asp,1.)),k);', // keep the text area calmer
+    '    float hz=exp(-d*2.2);',
+    '    col+=mix(vec3(.16,.012,.04),vec3(.5,.05,.12),nb)*smoothstep(.42,.9,nb)*(.3+.6*hz*lit)*side;',
+    '    col+=vec3(.03,.02,.05)*smoothstep(.5,.95,w)*side;',
+    '    float sf=smoothstep(0.,.25,d);',
+    '    col+=vec3(.75,.78,.9)*stars(p+cam*.1,70.,.982,0.)*.55*sf;',
+    '    col+=vec3(.9,.9,1.)*stars(p+cam*.22,130.,.986,11.)*.7*sf;',
+    '    col+=vec3(1.,.9,.92)*stars(p+cam*.4,230.,.991,23.)*.9*sf;',
+    '    float P=9.,kk=floor(t/P),ph=fract(t/P)/.1;',       // a shooting star every 9 s, lasting 0.9 s
+    '    if(ph<1.){',
+    '      vec2 s0=vec2(mix(-.05,.48,h(vec2(kk,3.7)))*asp,mix(.3,.48,h(vec2(kk,9.1))));',
+    '      vec2 dr=normalize(vec2(-1.,-.42-.25*h(vec2(kk,5.3))));',
+    '      vec2 hd=s0+dr*ph*.55;',
+    '      vec2 v=p-hd;float al=dot(v,-dr);float pe=length(v+dr*al);',
+    '      float tl=smoothstep(.22,0.,al)*step(0.,al)+smoothstep(.006,0.,length(v));',
+    '      col+=wht*exp(-pe*600.)*tl*sin(ph*3.1416)*1.2*sf;',
+    '    }',
+    '    float sh=.85+.3*fb3(vec2(atan(q.y,q.x)*18.,t*.05)+pp*3.);',
+    '    float gw=(exp(-d*5.)*.55+exp(-d*24.)*.9)*lit*sh*(.25+.75*e);',
+    '    col+=red*gw+hot*gw*gw*.6;',
+    '  }else{',
+    // planet: surface, clouds, city lights, limb
+    '    float z=sqrt(max(R*R-len*len,0.));',
+    '    vec3 N=vec3(q,z)/R;',
+    '    vec2 uv=vec2(atan(N.x,N.y)+t*.0025,atan(N.z,N.y))*13.;',
+    '    float ld=fbm(uv*1.1+3.);',
+    '    float land=smoothstep(.5,.56,ld);',
+    '    float det=fb3(uv*6.);',
+    '    vec3 alb=mix(vec3(.015,.02,.03),vec3(.06,.05,.05)*(.6+.8*det),land);',
+    '    float cl=smoothstep(.5,.78,fbm(uv*1.6+vec2(t*.006,0.)+ld*.8));',
+    '    float nl=dot(N,L3);',
+    '    float dif=clamp(nl*3.5,0.,1.);',
+    '    float term=smoothstep(-.04,.06,nl);',
+    '    vec3 day=alb*dif*2.6+vec3(.92,.82,.84)*cl*dif*1.05;',
+    '    day+=red*.25*term*(1.-term)*4.*(1.-cl*.5);',       // red scattering along the terminator
+    '    vec2 cg=uv*40.;vec2 cid=floor(cg);',
+    '    float ct=step(.8,h(cid))*smoothstep(.36,0.,length(fract(cg)-.5-(vec2(h(cid+2.),h(cid+5.))-.5)*.3));',
+    '    float city=ct*land*(1.-cl*.8)*(1.-term)*smoothstep(.5,.66,fb3(uv*2.2+7.))*smoothstep(.06,.22,N.z);',
+    '    vec3 night=vec3(1.,.5,.36)*city*(.75+.25*sin(t*2.+h(cid)*50.))*2.2;',
+    '    col=mix(night,day,term)+vec3(.004,.004,.006);',
+    '    col+=red*pow(1.-N.z,5.)*lit*.55*(.3+.7*e);',      // atmosphere seen through the limb
+    '    col*=.55+.45*e;',
+    '  }',
+    '  vec2 fd=pp-(c+L*R);',                             // glare where the sun meets the horizon
+    '  float rim=exp(-abs(d)*210.)*(.25+1.5*pow(max(face,0.),3.))*(.2+.8*e);',
+    '  col+=mix(hot,wht,exp(-length(fd)*5.))*rim;',
+    '  float sun=e*smoothstep(-.12,.03,a);',
+    '  col+=(wht*exp(-length(fd)*9.)*.45+hot*exp(-length(fd)*3.)*.18)*sun;',
+    '  col+=hot*exp(-abs(fd.y)*70.)*exp(-abs(fd.x)*1.2)*.22*sun;',
+    '  col*=1.-.35*dot(p*vec2(.6,1.),p*vec2(.6,1.));',
+    '  col*=smoothstep(0.,1.2,u)*.6+.4;',               // fade in from dark
+    '  col+=(h(gl_FragCoord.xy+fract(t))-.5)*.015;',
+    '  gl_FragColor=vec4(col,1.);',
+    '}'
+  ].join('\n');
+
+  function shader(type, src) {
+    var s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return gl.getShaderParameter(s, gl.COMPILE_STATUS) ? s : null;
+  }
+  var vs = shader(gl.VERTEX_SHADER, VERT), fs = shader(gl.FRAGMENT_SHADER, FRAG);
+  if (!vs || !fs) return;
+  var prog = gl.createProgram();
+  gl.attachShader(prog, vs);
+  gl.attachShader(prog, fs);
+  gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return;
+  gl.useProgram(prog);
+
+  // One triangle that covers the whole canvas
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  var loc = gl.getAttribLocation(prog, 'a');
+  gl.enableVertexAttribArray(loc);
+  gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  var uR = gl.getUniformLocation(prog, 'r'), uT = gl.getUniformLocation(prog, 't'),
+      uU = gl.getUniformLocation(prog, 'u'), uM = gl.getUniformLocation(prog, 'm'),
+      uK = gl.getUniformLocation(prog, 'k');
+  // data-hero-bg="center": composition for a centred hero layout
+  var centred = canvas.getAttribute('data-hero-bg') === 'center' ? 1 : 0;
+
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var last = 0, raf = 0, visible = true;
+  var time = 20, intro = reduce ? 10 : 0;
+  var mx = 0, my = 0, tx = 0, ty = 0;
+
+  // Render size: device pixels up to 1.25x, capped at about 1.6 MP (0.7 MP on small screens)
+  function size() {
+    var w = canvas.clientWidth, h = canvas.clientHeight;
+    var cap = (w < 768 ? 0.7e6 : 1.6e6);
+    var s = Math.min(window.devicePixelRatio || 1, 1.25, Math.sqrt(cap / Math.max(1, w * h)));
+    canvas.width = Math.max(1, Math.round(w * s));
+    canvas.height = Math.max(1, Math.round(h * s));
+    gl.viewport(0, 0, canvas.width, canvas.height);
+  }
+  function draw() {
+    gl.uniform2f(uR, canvas.width, canvas.height);
+    gl.uniform1f(uT, time);
+    gl.uniform1f(uU, intro);
+    gl.uniform2f(uM, mx, my);
+    gl.uniform1f(uK, centred);
+    gl.drawArrays(gl.TRIANGLES, 0, 3);
+  }
+  function frame(now) {
+    raf = 0;
+    if (!visible || document.hidden) return;
+    if (now - last >= 33) {
+      var dt = last ? Math.min(now - last, 100) / 1000 : 0;
+      last = now;
+      time += dt;
+      intro += dt;
+      mx += (tx - mx) * 0.06;
+      my += (ty - my) * 0.06;
+      draw();
+    }
+    raf = requestAnimationFrame(frame);
+  }
+  function play() {
+    if (!reduce && !raf && visible && !document.hidden) { last = 0; raf = requestAnimationFrame(frame); }
+  }
+
+  size();
+  draw();
+  if ('ResizeObserver' in window) new ResizeObserver(function () { size(); draw(); }).observe(canvas);
+  else window.addEventListener('resize', function () { size(); draw(); });
+  if (reduce) return;
+
+  // Pointer parallax (mouse only; touch screens keep the slow drift)
+  window.addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    tx = (e.clientX / window.innerWidth) * 2 - 1;
+    ty = -((e.clientY / window.innerHeight) * 2 - 1);
+  }, { passive: true });
+
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (entries) {
+      visible = entries[0].isIntersecting;
+      play();
+    }).observe(canvas);
+  }
+  document.addEventListener('visibilitychange', play);
+  play();
+})();
+
+/* ==========================================================================
+   23. Thank-you page after a newsletter signup
+   Newsletter forms redirect to the thank-you page with ?newsletter=1; elements
+   with data-newsletter-text then show the signup text instead of the message text.
+   ========================================================================== */
+
+(function () {
+  if (!/[?&]newsletter=1(&|$)/.test(window.location.search)) return;
+  Array.prototype.forEach.call(document.querySelectorAll('[data-newsletter-text]'), function (el) {
+    el.textContent = el.getAttribute('data-newsletter-text');
   });
 })();
