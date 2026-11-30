@@ -1505,7 +1505,7 @@ document.addEventListener('DOMContentLoaded', function () {
     '#else',
     'precision mediump float;',
     '#endif',
-    'uniform vec2 r;uniform float t;uniform float u;uniform vec2 m;uniform float k;',
+    'uniform vec2 r;uniform float t;uniform float u;uniform vec2 m;uniform float k;uniform float s;',
     'float h(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}',
     'float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);',
     '  return mix(mix(h(i),h(i+vec2(1.,0.)),f.x),mix(h(i+vec2(0.,1.)),h(i+1.),f.x),f.y);}',
@@ -1525,9 +1525,13 @@ document.addEventListener('DOMContentLoaded', function () {
     '  vec2 cam=vec2(sin(t*.07),cos(t*.053))*.012+m*.02;', // slow drift + pointer parallax
     '  vec2 pp=p+cam;',
     '  vec2 c=vec2(mix(min(.3*asp,.5),0.,k),mix(-3.8,-4.22-.12*(1.-min(asp,1.)),k));', // planet centre below the frame (k = 1: centred layout, horizon between the buttons and the logos)
-    '  float R=4.;',
+    '  float R=4.,US=13.,a0=0.;',
+    '  float ls=smoothstep(.7,1.3,asp);',
+    '  if(s>.5){',
+    '    c=mix(vec2(.22,.6),vec2(asp*.5-.02+max(0.,1.75-asp)*.3,-.36),ls);R=mix(.42,.8,ls);US=3.4;a0=mix(-1.9,-.8,ls);',
+    '  }',
     '  vec2 q=pp-c;float len=length(q);float d=len-R;vec2 nr=q/len;',
-    '  float a=mix(-.2,.03,e)+.05*sin(t*.045)*e;',      // the sun rises, then drifts along the horizon
+    '  float a=a0+mix(-.2,.03,e)+.05*sin(t*.045)*e;',      // the sun rises, then drifts along the horizon
     '  vec2 L=vec2(sin(a),cos(a));',
     '  vec3 L3=normalize(vec3(L*.42,-1.));',                // the sun is behind the planet
     '  float face=dot(nr,L);',
@@ -1539,8 +1543,9 @@ document.addEventListener('DOMContentLoaded', function () {
     '    vec2 np=(p+cam*.3)*1.7+vec2(t*.004,0.);',
     '    float w=fb3(np*1.2+vec2(0.,t*.012));',
     '    float nb=fbm(np+w*1.6-vec2(t*.009,t*.004));',
-    '    float side=mix(.25+.75*smoothstep(-.1,.7,p.x/max(asp*.5,.5)-p.y*.4),.35+.65*smoothstep(.08,.45,abs(p.x)/max(asp,1.)),k);', // keep the text area calmer
-    '    float hz=exp(-d*2.2);',
+    '    float side=s>.5?mix(.2+.8*smoothstep(-.05,.35,p.y),.15+.85*smoothstep(-.35*asp,.15*asp,p.x),ls):mix(.25+.75*smoothstep(-.1,.7,p.x/max(asp*.5,.5)-p.y*.4),.35+.65*smoothstep(.08,.45,abs(p.x)/max(asp,1.)),k);', // keep the text area calmer
+    '    float gs=s>.5?.8/R:1.;',
+    '    float hz=exp(-d*2.2*gs);',
     '    col+=mix(vec3(.16,.012,.04),vec3(.5,.05,.12),nb)*smoothstep(.42,.9,nb)*(.3+.6*hz*lit)*side;',
     '    col+=vec3(.03,.02,.05)*smoothstep(.5,.95,w)*side;',
     '    float sf=smoothstep(0.,.25,d);',
@@ -1557,13 +1562,13 @@ document.addEventListener('DOMContentLoaded', function () {
     '      col+=wht*exp(-pe*600.)*tl*sin(ph*3.1416)*1.2*sf;',
     '    }',
     '    float sh=.85+.3*fb3(vec2(atan(q.y,q.x)*18.,t*.05)+pp*3.);',
-    '    float gw=(exp(-d*5.)*.55+exp(-d*24.)*.9)*lit*sh*(.25+.75*e);',
+    '    float gw=(exp(-d*5.*gs)*.55+exp(-d*24.*gs)*.9)*lit*sh*(.25+.75*e);',
     '    col+=red*gw+hot*gw*gw*.6;',
     '  }else{',
     // planet: surface, clouds, city lights, limb
     '    float z=sqrt(max(R*R-len*len,0.));',
     '    vec3 N=vec3(q,z)/R;',
-    '    vec2 uv=vec2(atan(N.x,N.y)+t*.0025,atan(N.z,N.y))*13.;',
+    '    vec2 uv=vec2(atan(N.x,N.y)+t*.0025,atan(N.z,N.y))*US;',
     '    float ld=fbm(uv*1.1+3.);',
     '    float land=smoothstep(.5,.56,ld);',
     '    float det=fb3(uv*6.);',
@@ -1585,7 +1590,7 @@ document.addEventListener('DOMContentLoaded', function () {
     '  vec2 fd=pp-(c+L*R);',                             // glare where the sun meets the horizon
     '  float rim=exp(-abs(d)*210.)*(.25+1.5*pow(max(face,0.),3.))*(.2+.8*e);',
     '  col+=mix(hot,wht,exp(-length(fd)*5.))*rim;',
-    '  float sun=e*smoothstep(-.12,.03,a);',
+    '  float sun=e*smoothstep(-.12,.03,a-a0);',
     '  col+=(wht*exp(-length(fd)*9.)*.45+hot*exp(-length(fd)*3.)*.18)*sun;',
     '  col+=hot*exp(-abs(fd.y)*70.)*exp(-abs(fd.x)*1.2)*.22*sun;',
     '  col*=1.-.35*dot(p*vec2(.6,1.),p*vec2(.6,1.));',
@@ -1618,9 +1623,11 @@ document.addEventListener('DOMContentLoaded', function () {
   gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
   var uR = gl.getUniformLocation(prog, 'r'), uT = gl.getUniformLocation(prog, 't'),
       uU = gl.getUniformLocation(prog, 'u'), uM = gl.getUniformLocation(prog, 'm'),
-      uK = gl.getUniformLocation(prog, 'k');
+      uK = gl.getUniformLocation(prog, 'k'), uS = gl.getUniformLocation(prog, 's');
   // data-hero-bg="center": composition for a centred hero layout
   var centred = canvas.getAttribute('data-hero-bg') === 'center' ? 1 : 0;
+  // data-hero-bg="side": the whole planet on the right (top on portrait screens), dark space behind the text
+  var side = canvas.getAttribute('data-hero-bg') === 'side' ? 1 : 0;
 
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var last = 0, raf = 0, visible = true;
@@ -1642,6 +1649,7 @@ document.addEventListener('DOMContentLoaded', function () {
     gl.uniform1f(uU, intro);
     gl.uniform2f(uM, mx, my);
     gl.uniform1f(uK, centred);
+    gl.uniform1f(uS, side);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
   }
   function frame(now) {

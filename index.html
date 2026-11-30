@@ -617,13 +617,15 @@
         <!-- Hero 'id_hero-t1' section start -->
         <section class="w-full p-2 md:p-5">
             <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
-            <div class="relative isolate overflow-hidden rounded-3xl w-full h-[calc(100svh-5rem)] md:h-[calc(100svh-7.5rem)] 2xl:h-[calc(100svh-7.8rem)] md:[@media(orientation:portrait)]:h-[min(calc(100svh-7.5rem),90vw)] min-h-[480px] flex flex-col justify-end shadow-2xl">
+            <div class="relative isolate overflow-hidden rounded-3xl w-full h-[min(calc(100svh-5rem),780px)] md:h-[calc(100svh-7.5rem)] 2xl:h-[calc(100svh-7.8rem)] md:[@media(orientation:portrait)]:h-[min(calc(100svh-7.5rem),90vw)] min-h-[480px] flex flex-col justify-end shadow-2xl">
                 <!-- Hero background -->
-                <canvas data-hero-bg data-reveal="zoom" aria-hidden="true" class="hero-bg absolute inset-0 -z-20 w-full h-full"></canvas>
+                <canvas data-hero-bg="side" data-reveal="zoom" aria-hidden="true" class="hero-bg absolute inset-0 -z-20 w-full h-full"></canvas>
                 <!-- Background overlay -->
                 <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/50 to-black/20" aria-hidden="true"></div>
 
-                <div class="container mx-auto px-5 pt-10 pb-6 sm:pb-8 lg:pb-12">
+                <div class="container mx-auto px-5 pt-10 pb-6 sm:pb-8 lg:pb-12 flex-1 flex flex-col">
+                    <!-- Hero text: at the bottom on phones and tablets, vertically centred on large screens -->
+                    <div class="mt-auto lg:my-auto">
 
                     <span data-reveal data-reveal-delay="150" class="inline-block bg-white/15 backdrop-blur-sm border border-white/25 text-white text-[13px] md:text-sm lg:text-base font-semibold px-4 py-1.5 md:px-5 md:py-2 rounded-full mb-4 sm:mb-5">
                        Vaš pouzdan digitalni partner
@@ -632,8 +634,8 @@
                         Kreiramo digitalnu <br> budućnost vašeg biznisa
                     </h1>
                     
-                    <p data-reveal data-reveal-delay="390" class="max-w-[34rem] lg:max-w-xl text-white/85 font-normal text-[15px] lg:text-lg leading-relaxed mt-[clamp(14px,4vw,18px)] sm:mt-6 lg:mt-8 max-md:[@media(max-height:700px)]:text-sm">
-                        Razvijamo sajtove, digitalne proizvode, mobilne aplikacije i rešenja za <span class="whitespace-nowrap text-[length:inherit]">e-trgovinu</span>, prilagođene vašem poslovanju – od ideje do realizacije.
+                    <p data-reveal data-reveal-delay="390" class="max-w-[34rem] lg:max-w-xl text-white/85 font-normal text-[15px] lg:text-lg leading-relaxed mt-[clamp(14px,4vw,18px)] sm:mt-6 lg:mt-8">
+                        Razvijamo sajtove, mobilne aplikacije, digitalne proizvode i online prodavnice po evropskim standardima – od ideje do realizacije.
                     </p>
 
                     <div data-reveal data-reveal-delay="510" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 lg:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4 lg:gap-7 w-full sm:w-auto">
@@ -645,6 +647,8 @@
                             <img src="/wp-content/uploads/2025/01/favicon-red.png" alt="" class="w-5">
                             Kontaktirajte nas
                         </a>
+                    </div>
+
                     </div>
 
                     <!-- Client logos slider -->
@@ -881,26 +885,8 @@
           <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
           <div class="flex flex-wrap lg:flex-nowrap mx-auto gap-7 lg:gap-12 justify-center items-center">
               <div class="basis-full lg:basis-1/2">
-                  <div class="aspect-[5/4] sm:aspect-auto lg:aspect-[5/4] xl:aspect-auto relative rounded-3xl shadow-lg overflow-hidden">
-                    <picture class="block w-full h-full">
-                      <source media="(min-width: 1280px)" srcset="/wp-content/uploads/2026/11/digitalna-resenja-za-preduzeca.webp" width="1200" height="800">
-                      <source media="(min-width: 1024px)" srcset="/wp-content/uploads/2026/11/digitalna-resenja-za-preduzeca-mobile.webp" width="1000" height="800">
-                      <source media="(min-width: 640px)" srcset="/wp-content/uploads/2026/11/digitalna-resenja-za-preduzeca.webp" width="1200" height="800">
-                      <img src="/wp-content/uploads/2026/11/digitalna-resenja-za-preduzeca-mobile.webp" loading="lazy" alt="Žena u crvenoj jakni koristi telefon – brza, kvalitetna i prilagođena digitalna rešenja" width="1000" height="800" class="w-full h-full object-cover object-[85%]">
-                    </picture>
-                    <!-- Highlight badge -->
-                    <svg class="absolute inset-0 w-full h-full sm:hidden lg:block xl:hidden pointer-events-none select-none" viewBox="0 0 1000 800" aria-hidden="true" focusable="false">
-                      <circle cx="779.5" cy="213" r="161" fill="#FFFFFF"/>
-                      <text x="779.5" y="145" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">Brzo,</text>
-                      <text x="779.5" y="225" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">kvalitetno</text>
-                      <text x="779.5" y="305" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">i po meri</text>
-                    </svg>
-                    <svg class="absolute inset-0 w-full h-full hidden sm:block lg:hidden xl:block pointer-events-none select-none" viewBox="0 0 1200 800" aria-hidden="true" focusable="false">
-                      <circle cx="959.5" cy="239.5" r="161" fill="#FFFFFF"/>
-                      <text x="959.5" y="171" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">Brzo,</text>
-                      <text x="959.5" y="251" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">kvalitetno</text>
-                      <text x="959.5" y="331" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">i po meri</text>
-                    </svg>
+                  <div class="aspect-square min-[500px]:aspect-[5/4] sm:aspect-auto lg:aspect-[5/4] xl:aspect-auto relative rounded-3xl shadow-lg overflow-hidden">
+                    <img src="/wp-content/uploads/2026/12/zena-crveni-sako-portret.webp" loading="lazy" alt="Samouverena žena u crvenom sakou i crvenim naočarima" width="2100" height="1400" class="w-full h-full object-cover">
                   </div>
               </div>
               <div class="basis-full lg:basis-1/2 text-[#333333]">
@@ -918,8 +904,7 @@
                           i ožive inovativna rešenja kroz naše tehničko znanje i iskustvo u različitim industrijama.
                       </p>
                       <p class="text-[15px] lg:text-base text-gray-600 mb-7 leading-relaxed">
-                          Web razvoj, razvoj digitalnih proizvoda, mobilne aplikacije i rešenja za e-trgovinu. Bilo da razvijate novi digitalni
-                           proizvod ili unapređujete postojeće poslovanje, pružamo tehničku stručnost i kapacitete potrebne za realizaciju vaših ciljeva.
+                          Rešenja razvijamo prema evropskim standardima i dobrim praksama u zaštiti podataka, informacionoj bezbednosti i pristupačnosti. Za preduzeća u Srbiji i regionu to znači digitalni proizvod koji može da prati njihovo poslovanje i na tržištu Evropske unije.
                       </p>
                       <a href="/usluge/" class="inline-flex items-center gap-2 bg-secondary-red text-white text-sm lg:text-base py-4 px-8 rounded-full font-semibold hover:bg-red-400 transition duration-300 shadow-xl">
                           Saznajte više 
@@ -1045,25 +1030,20 @@
                     </div>
                 </div>
                 <div class="basis-full lg:basis-1/2">
-                  <div class="aspect-[5/4] sm:aspect-auto lg:aspect-[5/4] xl:aspect-auto relative rounded-3xl shadow-lg overflow-hidden">
-                    <picture class="block w-full h-full">
-                      <source media="(min-width: 1280px)" srcset="/wp-content/uploads/2026/11/ekskluzivne-ponude-za-mala-i-srednja-preduzeca.webp" width="1200" height="800">
-                      <source media="(min-width: 1024px)" srcset="/wp-content/uploads/2026/11/ekskluzivne-ponude-za-mala-i-srednja-preduzeca-mobile.webp" width="1000" height="800">
-                      <source media="(min-width: 640px)" srcset="/wp-content/uploads/2026/11/ekskluzivne-ponude-za-mala-i-srednja-preduzeca.webp" width="1200" height="800">
-                      <img src="/wp-content/uploads/2026/11/ekskluzivne-ponude-za-mala-i-srednja-preduzeca-mobile.webp" loading="lazy" alt="Žena sa telefonom – ekskluzivne ponude za mala i srednja preduzeća" width="1000" height="800" class="w-full h-full object-cover object-left">
-                    </picture>
-                    <!-- Offer label -->
-                    <svg class="absolute top-0 left-0 h-full w-auto aspect-[560/800] pointer-events-none select-none" viewBox="0 0 560 800" aria-hidden="true" focusable="false">
-                      <g transform="scale(1.0833)">
-                        <defs><clipPath id="offer-label-white"><rect x="27" y="0" width="560" height="800"/><rect x="0" y="240" width="560" height="560"/></clipPath></defs>
-                        <polygon points="32,191 467.4,191 401.6,373 32,373" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" clip-path="url(#offer-label-white)"/>
-                        <polygon points="32,34 491.5,34 405.3,235 32,235" fill="#D81535" stroke="#D81535" stroke-width="20" stroke-linejoin="round"/>
-                        <text x="50" y="82" fill="#FFFFFF" style="font-size:46px;font-weight:400">Ekskluzivne ponude</text>
-                        <text x="50" y="147" fill="#FFFFFF" style="font-size:46px;font-weight:400">za mala i srednja</text>
-                        <text x="50" y="212" fill="#FFFFFF" style="font-size:46px;font-weight:400">preduzeća</text>
-                        <text x="50" y="297" fill="#000000" style="font-size:39px;font-weight:600">Rešenja prilagođena</text>
-                        <text x="50" y="353" fill="#000000" style="font-size:39px;font-weight:600">vašem budžetu</text>
-                      </g>
+                  <div class="aspect-square min-[500px]:aspect-[5/4] sm:aspect-auto lg:aspect-[5/4] xl:aspect-auto relative rounded-3xl shadow-lg overflow-hidden">
+                    <img src="/wp-content/uploads/2026/12/zena-u-snegu.webp" loading="lazy" alt="Nasmejana žena u crvenoj kapi i rukavicama leži u snegu" width="1800" height="1200" class="w-full h-full object-cover">
+                    <!-- Highlight badge -->
+                    <svg class="absolute inset-0 w-full h-full sm:hidden lg:block xl:hidden pointer-events-none select-none" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+                      <circle cx="779.5" cy="213" r="161" fill="#FFFFFF"/>
+                      <text x="779.5" y="145" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">Brzo,</text>
+                      <text x="779.5" y="225" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">kvalitetno</text>
+                      <text x="779.5" y="305" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">i po meri</text>
+                    </svg>
+                    <svg class="absolute inset-0 w-full h-full hidden sm:block lg:hidden xl:block pointer-events-none select-none" viewBox="0 0 1200 800" aria-hidden="true" focusable="false">
+                      <circle cx="959.5" cy="239.5" r="161" fill="#FFFFFF"/>
+                      <text x="959.5" y="171" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">Brzo,</text>
+                      <text x="959.5" y="251" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">kvalitetno</text>
+                      <text x="959.5" y="331" text-anchor="middle" fill="#D81535" style="font-size:52px;font-weight:400">i po meri</text>
                     </svg>
                   </div>
                 </div>
@@ -1382,10 +1362,12 @@
                     <!-- Foundation label -->
                     <svg class="absolute inset-0 w-full h-full pointer-events-none select-none media-img" viewBox="0 0 1920 1280" aria-hidden="true" focusable="false">
                       <g transform="scale(1.05) translate(0 -115)">
+                        <g transform="translate(69 189) scale(1.0606) translate(-69 -189)">
                         <polygon points="69,189 816.6,189 757.7,409.9 69,502" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="40" stroke-linejoin="round" transform="matrix(1 -0.02267 0 1.01765 0 15.98)"/>
                         <polygon points="69,189 816.6,189 757.7,409.9 69,502" fill="#D81535" stroke="#D81535" stroke-width="40" stroke-linejoin="round"/>
                         <text x="105" y="275" fill="#FFFFFF" style="font-size:66px;font-weight:600">Besplatna web rešenja</text>
                         <text x="105" y="368" fill="#FFFFFF" style="font-size:66px;font-weight:600">za humanitarne svrhe</text>
+                        </g>
                       </g>
                     </svg>
                   </div>
@@ -1416,8 +1398,8 @@
                     <svg class="absolute inset-0 w-full h-full pointer-events-none select-none media-img" viewBox="0 0 1920 1280" aria-hidden="true" focusable="false">
                       <g transform="translate(1920 0) scale(1.05) translate(-1920 -115)">
                         <g transform="matrix(-1 0 0 1 1920 0)">
-                          <polygon points="69,189 670,189 614,395 69,480" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="40" stroke-linejoin="round" transform="matrix(1 -0.02591 0 1.02208 0 13.19)"/>
-                          <polygon points="69,189 670,189 614,395 69,480" fill="#D81535" stroke="#D81535" stroke-width="40" stroke-linejoin="round"/>
+                          <polygon points="69,189 620,189 676,395 69,480" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="40" stroke-linejoin="round" transform="matrix(1 -0.02591 0 1.02208 0 13.19)"/>
+                          <polygon points="69,189 620,189 676,395 69,480" fill="#D81535" stroke="#D81535" stroke-width="40" stroke-linejoin="round"/>
                         </g>
                         <text x="1815" y="277" text-anchor="end" fill="#FFFFFF" style="font-size:70px;font-weight:600">Korak po korak</text>
                         <text x="1815" y="376" text-anchor="end" fill="#FFFFFF" style="font-size:70px;font-weight:600">sa našim timom</text>

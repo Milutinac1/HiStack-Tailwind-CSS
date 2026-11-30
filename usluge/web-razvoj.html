@@ -661,25 +661,27 @@
         <!-- Hero 'id_hero-sl1' section start -->
         <section class="w-full p-2 md:p-5">
             <!-- Content dynamically loaded by: 'loading-pattern-id_9b3e.php' -->
-            <div class="relative isolate overflow-hidden rounded-3xl w-full h-[calc(100svh-5rem)] md:h-[calc(100svh-7.5rem)] 2xl:h-[calc(100svh-7.8rem)] md:[@media(orientation:portrait)]:h-[min(calc(100svh-7.5rem),90vw)] min-h-[480px] flex flex-col justify-end shadow-2xl">
+            <div class="relative isolate overflow-hidden rounded-3xl w-full h-[min(calc(100svh-5rem),780px)] md:h-[calc(100svh-7.5rem)] 2xl:h-[calc(100svh-7.8rem)] md:[@media(orientation:portrait)]:h-[min(calc(100svh-7.5rem),90vw)] min-h-[480px] flex flex-col justify-end shadow-2xl">
                 <!-- Hero background -->
-                <canvas data-hero-bg data-reveal="zoom" aria-hidden="true" class="hero-bg absolute inset-0 -z-20 w-full h-full"></canvas>
+                <canvas data-hero-bg="side" data-reveal="zoom" aria-hidden="true" class="hero-bg absolute inset-0 -z-20 w-full h-full"></canvas>
                 <!-- Background overlay -->
                 <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/50 to-black/20" aria-hidden="true"></div>
 
-                <div class="container mx-auto px-5 pt-10 pb-6 sm:pb-8 lg:pb-12">
+                <div class="container mx-auto px-5 pt-10 pb-6 sm:pb-8 lg:pb-12 flex-1 flex flex-col">
+                    <!-- Hero text: at the bottom on phones and tablets, vertically centred on large screens -->
+                    <div class="mt-auto lg:my-auto">
 
                     <span data-reveal data-reveal-delay="150" class="inline-block bg-white/15 backdrop-blur-sm border border-white/25 text-white text-[13px] md:text-sm lg:text-base font-semibold px-4 py-1.5 md:px-5 md:py-2 rounded-full mb-4 sm:mb-5">
                         Web razvoj
                     </span>
-                    <h1 data-reveal data-reveal-delay="270" class="max-w-3xl text-[clamp(28px,calc(29px_+_(100vw_-_375px)_*_0.1),35px)] sm:text-[35px] lg:text-[48px] xl:text-[56px] text-white font-semibold leading-[1.2]">
+                    <h1 data-reveal data-reveal-delay="270" class="max-w-3xl text-[clamp(28px,calc(29px_+_(100vw_-_375px)_*_0.1),35px)] sm:text-[35px] md:text-[37px] lg:text-[48px] xl:text-[56px] text-white font-semibold leading-[1.2] [text-wrap:balance]">
                         Sajtovi, portali i web <br class="hidden sm:block"> aplikacije po meri
                     </h1>
-                    <p data-reveal data-reveal-delay="390" class="mt-[clamp(14px,4vw,18px)] sm:mt-5 max-w-2xl text-[15px] lg:text-lg text-white/85 leading-relaxed max-md:[@media(max-height:700px)]:text-sm">
-                        Projektujemo, dizajniramo i razvijamo web rešenja koja su brza, bezbedna i spremna da rastu sa vašim poslovanjem.
+                    <p data-reveal data-reveal-delay="390" class="mt-[clamp(14px,4vw,18px)] sm:mt-6 lg:mt-8 max-w-[34rem] lg:max-w-xl text-[15px] lg:text-lg text-white/85 font-normal leading-relaxed">
+                        Od prve skice do objave razvijamo web rešenja koja su brza, bezbedna, pristupačna i spremna da rastu sa vašim poslovanjem.
                     </p>
 
-                    <div data-reveal data-reveal-delay="510" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 lg:gap-7">
+                    <div data-reveal data-reveal-delay="510" class="mt-[clamp(20px,6vw,28px)] sm:mt-8 lg:mt-10 flex flex-col sm:flex-row gap-3 sm:gap-4 lg:gap-7">
                         <a href="/kontakt.html" class="inline-flex items-center justify-center gap-2 bg-white text-secondary-red text-sm lg:text-base py-3.5 sm:py-4 px-8 rounded-full font-semibold hover:bg-red-100 transition duration-300 shadow-xl">
                           <img src="/wp-content/uploads/2025/01/favicon-red.png" alt="" class="w-5">  
                           Kontaktirajte nas
@@ -688,6 +690,8 @@
                             Resursi
                             <i class="far fa-long-arrow-right ml-2" aria-hidden="true"></i>
                         </a>
+                    </div>
+
                     </div>
 
                     <!-- Client logos slider -->
