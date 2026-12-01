@@ -913,3 +913,9 @@ video[data-reveal="zoom"] { background-color: #111111; }
     --splash-mask: radial-gradient(70% 30% at 30% 30%, #000 30%, transparent 74%), radial-gradient(60% 26% at 78% 38%, #000 26%, transparent 74%), linear-gradient(to top, transparent 0, #000 14%, #000 60%, transparent 88%);
   }
 }
+
+/* Portal guide demos: square on phones (up to 499px), like the other images on the site */
+@media (max-width: 499px) { .pd.pd--wide { aspect-ratio: 1 / 1; } }
+
+/* Header: a hairline plus a soft shadow, so the header stays clearly separated from the page even at the very top */
+header.sticky { box-shadow: 0 1px 0 rgba(0, 0, 0, .06), 0 8px 24px rgba(0, 0, 0, .06); }
